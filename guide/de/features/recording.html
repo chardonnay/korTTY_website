@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Terminalaufzeichnung · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/recording.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="current" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="terminalaufzeichnung">Terminalaufzeichnung<a class="headerlink" href="#terminalaufzeichnung" title="Permanent link">&para;</a></h1>
+<p>KorTTY zeichnet Terminalsitzungen als kompakte Wiedergabedateien mit optionaler Farberfassung und Videoexport auf. Sitzungsaufzeichnungen erfassen Änderungen des Bildschirmzustands und Zeitereignisse ohne kontinuierliche Pixelerfassung, wodurch sie effizient und portabel sind.</p>
+<h2 id="aufnahmeformat-und-speicherung">Aufnahmeformat und Speicherung<a class="headerlink" href="#aufnahmeformat-und-speicherung" title="Permanent link">&para;</a></h2>
+<p>Die Terminalaufzeichnung speichert Sitzungsdaten in komprimierten JSONL-Wiedergabedateien, eine pro Terminal-Tab-Sitzung:</p>
+<ul>
+<li><strong>Wiedergabedateiformat</strong>: <code>.korttyrec.jsonl.gz</code> (JDK/GZIP-Streaming-komprimiert)</li>
+<li><strong>Legacy-Format</strong>: <code>.korttyrec.jsonl</code>-Dateien bleiben lesbar (unkomprimiert)</li>
+<li><strong>Standardspeicher</strong>: <code>~/.kortty/recordings</code></li>
+<li><strong>Inhalt</strong>: Änderungen des Bildschirmstatus, Zeitereignisse und optionale Farbläufe</li>
+<li><strong>Video</strong>: Nie direkt aufgezeichnet; WebM/VP9 und MKV/FFV1 Dateien stammen nur aus <a href="#videos-exportieren">Ein Replay exportieren</a></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Aufnahmen erfassen nicht kontinuierlich Pixel und werden nicht über das Netzwerk gestreamt. Die Dateigröße hängt von der Aktivitätsstufe ab und davon, ob die Farberfassung aktiviert ist.</p>
+</div>
+<h2 id="konfiguration">Konfiguration<a class="headerlink" href="#konfiguration" title="Permanent link">&para;</a></h2>
+<h3 id="aufnahme-aktivieren">Aufnahme aktivieren<a class="headerlink" href="#aufnahme-aktivieren" title="Permanent link">&para;</a></h3>
+<p>Um die Aufzeichnung nach jedem App-Neustart verfügbar zu machen:</p>
+<ol>
+<li>Öffnen Sie <strong>Einstellungen &gt; Video</strong></li>
+<li>Aktivieren Sie <strong>Terminalaufzeichnung nach App-Neustart aktivieren</strong></li>
+<li>Klicken Sie auf <strong>Speichern</strong></li>
+</ol>
+<p>Klappen Sie oben in der Videoverwaltung <strong>Einstellungen</strong> auf, um die Aufnahme zu konfigurieren und den ffmpeg-Status zu prüfen. So aktivieren Sie die Aufnahme bis zum Beenden von korTTY.</p>
+<ol>
+<li>Öffnen Sie <strong>Tools &gt; Video-Manager</strong></li>
+<li>Wählen Sie <strong>Terminalaufzeichnung für diese App-Sitzung aktivieren</strong></li>
+<li>Klicken Sie auf <strong>Speichern</strong></li>
+</ol>
+<h3 id="speicher-und-verhalten-konfigurieren">Speicher und Verhalten konfigurieren<a class="headerlink" href="#speicher-und-verhalten-konfigurieren" title="Permanent link">&para;</a></h3>
+<p>Legen Sie unter <strong>Tools &gt; Video Manager</strong> die folgenden Optionen fest:</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Speicherpfad</strong></td>
+<td>Verzeichnis, in dem Wiedergabedateien gespeichert werden (Standard: <code>~/.kortty/recordings</code>)</td>
+</tr>
+<tr>
+<td><strong>Standardbereich</strong></td>
+<td>Aufzeichnung des aktiven Splits nur oder des gesamten Tabs</td>
+</tr>
+<tr>
+<td><strong>Bei inaktivem Terminal automatisch pausieren</strong></td>
+<td>Aufzeichnung anhalten, wenn das Terminal inaktiv ist</td>
+</tr>
+<tr>
+<td><strong>Inaktivitätsschwelle (Sekunden)</strong></td>
+<td>Sekunden Inaktivität vor Pausieren (Standard: 20)</td>
+</tr>
+<tr>
+<td><strong>Terminalfarben in neuen Aufnahmen erfassen</strong></td>
+<td>Terminalstil pro Zelle in neue Aufnahmen einbeziehen</td>
+</tr>
+<tr>
+<td><strong>ffmpeg-Pfad</strong></td>
+<td>Pfad zur lokalen <code>ffmpeg</code>-Binärdatei für den Videoexport</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Aktivieren Sie die Farberfassung <em>vor</em> der Aufnahme, wenn Sie möchten, dass exportierte Videos die Terminalfarben genau wiedergeben. Vorhandene Aufnahmen ohne Farbdaten können weiterhin exportiert werden, die Farben bleiben jedoch nicht erhalten.</p>
+</div>
+<h3 id="ffmpeg-konfiguration">ffmpeg-Konfiguration<a class="headerlink" href="#ffmpeg-konfiguration" title="Permanent link">&para;</a></h3>
+<p>Der Videoexport erfordert eine lokale <code>ffmpeg</code>-Installation:</p>
+<ol>
+<li>Geben Sie unter <strong>Tools &gt; Video Manager</strong> den vollständigen Pfad zu <code>ffmpeg</code> ein (oder lassen Sie das Feld leer, um die automatische Erkennung zu ermöglichen).</li>
+<li>Klicken Sie auf <strong>Prüfen</strong>, um die Verfügbarkeit zu überprüfen</li>
+<li>Wenn <code>ffmpeg</code> nicht gefunden wird, bleibt der Videoexport deaktiviert, aber die Wiedergabewiedergabe und andere Funktionen funktionieren normal</li>
+</ol>
+<p>Wenn sich <code>ffmpeg</code> unter macOS und Linux in Ihrem PATH befindet, erkennt KorTTY es automatisch. Unter Windows müssen Sie möglicherweise den vollständigen Pfad angeben.</p>
+<h2 id="eine-sitzung-aufzeichnen">Eine Sitzung aufzeichnen<a class="headerlink" href="#eine-sitzung-aufzeichnen" title="Permanent link">&para;</a></h2>
+<h3 id="aufnahme-starten">Aufnahme starten<a class="headerlink" href="#aufnahme-starten" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Öffnen oder fokussieren Sie eine SSH-Terminal-Registerkarte</li>
+<li>Wenn die Aufzeichnung aktiviert ist, klicken Sie in der Terminalleiste auf <strong>Aufzeichnung starten</strong> oder:</li>
+<li>Wählen Sie <strong>Extras &gt; Terminalaufzeichnung starten/stoppen</strong>, oder</li>
+<li>Press <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-e">E</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-e">E</kbd></span> auf macOS)</li>
+<li>Wenn die Registerkarte geteilte Anschlüsse enthält, wählen Sie:</li>
+<li><strong>Aktive Teilung</strong> – Nur den fokussierten Terminalbereich aufzeichnen</li>
+<li><strong>Whole tab</strong> — alle sichtbaren Aufteilungen aufzeichnen</li>
+</ol>
+<p>Das Steuerelement in der Terminalleiste ist ausgeblendet, bis die Aufzeichnung aktiviert oder der Menüpunkt/die Verknüpfung verwendet wird.</p>
+<p>Eine <a href="session-isolation.html#inkognito-sitzungen">Inkognito-Sitzung</a> wird nie aufgezeichnet: Wenn man in einer startet, erscheint die Meldung <em>Incognito-Sitzungen werden nicht aufgezeichnet.</em> stattdessen.</p>
+<h3 id="stoppen-sie-die-aufnahme">Stoppen Sie die Aufnahme<a class="headerlink" href="#stoppen-sie-die-aufnahme" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Klicken Sie in der Terminalleiste auf <strong>Aufnahme beenden</strong>, oder</li>
+<li>Press <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-e">E</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-e">E</kbd></span> auf macOS)</li>
+</ul>
+<h3 id="mehrere-segmente">Mehrere Segmente<a class="headerlink" href="#mehrere-segmente" title="Permanent link">&para;</a></h3>
+<p>Starten und stoppen Sie die Aufnahme so oft wie nötig auf derselben Registerkarte. Alle Segmente werden an dieselbe Wiedergabedatei angehängt, bis die Registerkarte geschlossen wird. Bei jedem Aufnahmestart/-stopp wird ein neues Segment in der Datei erstellt.</p>
+<h2 id="videos-exportieren">Videos exportieren<a class="headerlink" href="#videos-exportieren" title="Permanent link">&para;</a></h2>
+<p>Das Standardformat <strong>HTML</strong> erstellt eine einzelne Offline-Datei mit Browserplayer, Zeitleiste, Wiedergabegeschwindigkeit und anklickbaren Abschnitten. Die Datei enthält komprimierten Terminaltext und die Beschriftungen überlappender Abschnitte. Ziehen Sie in einem aktuellen Browser mit der Maus über den Text, um die Wiedergabe anzuhalten und den Text zu kopieren. Das Terminal passt sich automatisch dem Browserfenster an. Wählen Sie <strong>Vollbild</strong>, um den gesamten Bildschirm zu nutzen, und drücken Sie Esc zur Rückkehr. Sie können <strong>Pausen überspringen</strong> im Browser jederzeit umschalten. Zeitleiste und Abschnitte verwenden die ursprünglichen Zeiten relativ zum Schnittbeginn. Öffnen Sie die Datei direkt in einem Browser mit aktiviertem JavaScript. WebM und MKV benötigen ffmpeg.</p>
+<h3 id="exportoptionen">Exportoptionen<a class="headerlink" href="#exportoptionen" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Öffnen Sie <strong>Tools &gt; Video-Manager</strong></li>
+<li>Wählen Sie eine <code>.korttyrec.jsonl.gz</code>-Wiedergabedatei aus</li>
+<li>Prüfen Sie, ob ffmpeg den gewünschten Encoder unterstützt</li>
+<li>Klicken Sie auf <strong>Exportieren</strong>. Wählen Sie für ein ZIP-Archiv mit AES-256 einen gespeicherten Zugang mit Passwort oder für eine .gpg-Datei einen gespeicherten GPG-Empfänger. GPG erfordert eine lokale gpg-Installation. Entschlüsseln oder entpacken Sie die Datei vor der Wiedergabe. Lassen Sie die Verschlüsselung für die direkte Wiedergabe ausgeschaltet.</li>
+<li>Im Exportdialog:</li>
+<li>Wählen Sie <strong>Gesamte Aufzeichnung exportieren</strong> oder geben Sie einen benutzerdefinierten Zeitraum an</li>
+<li>Ziehen Sie die beiden Marken unter der Vorschau oder klicken Sie an der Abspielposition auf <strong>Start</strong> und <strong>Ende</strong>. Geben Sie genaue Zeiten im Format MM:SS.mmm ein. Spielen Sie den Abschnitt zur Kontrolle ab. <strong>Pausen überspringen</strong> begrenzt die Dauer jedes Bildes nach dem Schnitt auf zwei Sekunden. Die Auswahl gilt nur für diesen Export.</li>
+<li>Werte, die über die Wiedergabedauer hinausgehen, werden abgelehnt</li>
+<li>Wählen Sie, ob <strong>Terminalfarben einbezogen werden</strong> (nur verfügbar, wenn die Wiedergabe Farbdaten enthält)</li>
+<li>Wählen Sie das Ausgabeformat: <strong>WebM/VP9</strong> oder <strong>MKV/FFV1</strong></li>
+<li>Wählen Sie den Ausgabeort</li>
+</ol>
+<h3 id="exportfortschritt">Exportfortschritt<a class="headerlink" href="#exportfortschritt" title="Permanent link">&para;</a></h3>
+<p>Während des Exports wird in einem Fortschrittsdialog Folgendes angezeigt:</p>
+<ul>
+<li>Aktuelle Phase (Frame-Rendering, Videokodierung)</li>
+<li>Fortschrittsbalken</li>
+<li>Geschätzte verbleibende Zeit</li>
+</ul>
+<p>Beim Export wird die aufgezeichnete Terminalgeometrie verwendet, um das Zuschneiden breiter Terminalbildschirme zu vermeiden. Wenn die Geometrie nicht verfügbar ist, berechnet KorTTY eine Legacy-Fallback-Größe.</p>
+<h2 id="aufnahmen-ansehen-und-verwalten">Aufnahmen ansehen und verwalten<a class="headerlink" href="#aufnahmen-ansehen-und-verwalten" title="Permanent link">&para;</a></h2>
+<h3 id="sehen-sie-sich-eine-wiederholung-an">Sehen Sie sich eine Wiederholung an<a class="headerlink" href="#sehen-sie-sich-eine-wiederholung-an" title="Permanent link">&para;</a></h3>
+<p>Suchen Sie über der Liste nach Namen, Kategorien oder Text in den Notizen. Auch Teile eines Begriffs werden gefunden. Groß- und Kleinschreibung spielt keine Rolle. Leeren Sie das Suchfeld, um alle Aufnahmen zu sehen. Wählen Sie links eine Aufnahme aus, um rechts die Vorschau zu sehen. Ziehen Sie die Trennlinie, um die Größe der Vorschau anzupassen. Ziehen Sie den Regler auf der Zeitleiste vor oder zurück, um die Terminalausgabe zu prüfen. Beim Loslassen läuft die Wiedergabe weiter, wenn sie vorher lief. War sie angehalten, bleibt das gewählte Bild stehen. Ein Doppelklick auf eine Aufnahme öffnet den Player und startet die Wiedergabe. Die Vorschau funktioniert ohne ffmpeg. Aktivieren Sie <strong>Pausen überspringen</strong> in der Vorschau oder im Player, um jedes Bild bei normaler Geschwindigkeit höchstens zwei Sekunden anzuzeigen. Die Zeitleiste zeigt die ursprünglichen Zeitangaben. korTTY speichert die Auswahl sofort für beide Ansichten. Die Option ist standardmäßig ausgeschaltet.</p>
+<p>So öffnen Sie ein separates Fenster für genaue Zeitsprünge.</p>
+<ol>
+<li>Öffnen Sie <strong>Tools &gt; Video-Manager</strong></li>
+<li>Wählen Sie eine <code>.korttyrec.jsonl.gz</code>-Wiedergabedatei aus</li>
+<li>Klicken Sie auf <strong>Anzeigen</strong>, um die Wiedergabe im integrierten Viewer zu öffnen</li>
+<li>Verwenden Sie die Timeline-Steuerelemente:</li>
+<li><strong>Timeline-Schieberegler</strong> – Ziehen Sie ihn, um zu einer beliebigen Position zu springen</li>
+<li><strong>Zeitsprung</strong> – Geben Sie <code>5</code> für Minute 5 und <code>5:30</code> für 5 Minuten 30 Sekunden ein</li>
+<li><strong>Geschwindigkeit</strong> – Stellen Sie die Wiedergabegeschwindigkeit zwischen 1x und 20x ein</li>
+</ol>
+<h3 id="markierte-abschnitte">Markierte Abschnitte<a class="headerlink" href="#markierte-abschnitte" title="Permanent link">&para;</a></h3>
+<p>Klappen Sie <strong>Markierte Abschnitte</strong> unter der Vorschau auf. Ziehen Sie die Marken oder wählen Sie <strong>Start</strong> und <strong>Ende</strong> an der Abspielposition. Geben Sie bei Bedarf eine Notiz ein und klicken Sie auf <strong>Hinzufügen</strong>. Wählen Sie einen gespeicherten Abschnitt aus, um ihn anzuspringen. <strong>Speichern</strong> aktualisiert den Abschnitt und <strong>Löschen</strong> entfernt ihn. Klappen Sie den Bereich zu, um die gesamte Aufnahme abzuspielen. Im Exportdialog übernimmt die Auswahl eines Abschnitts beide Schnittmarken.</p>
+<h3 id="notizen-und-kategorien">Notizen und Kategorien<a class="headerlink" href="#notizen-und-kategorien" title="Permanent link">&para;</a></h3>
+<p>Wählen Sie eine Aufnahme und klicken Sie auf <strong>Notizen und Kategorien</strong>. Suchen Sie nach Kategorien und markieren Sie beliebig viele. Die Auswahl bleibt beim Filtern erhalten. Geben Sie einen neuen Namen ein und wählen Sie <strong>Hinzufügen</strong>, um ihn zu markieren. Geben Sie Notizen ein und klicken Sie auf <strong>Speichern</strong>. Entfernen Sie das Häkchen und speichern Sie, um eine Zuordnung aufzuheben. <strong>Löschen</strong> entfernt eine Kategorie sofort aus dem Katalog des Ordners. Ist sie noch zugewiesen, zeigt der Dialog alle betroffenen Aufnahmen an. Die Kategorien erscheinen unter dem Namen der Aufnahme. Bewegen Sie den Mauszeiger über den Eintrag, um die Notizen zu lesen. Leeren Sie beide Felder und speichern Sie, um die Angaben zu entfernen.</p>
+<p>korTTY speichert die Angaben in einer lokalen .metadata.json-Datei neben der Aufnahme. Beim Umbenennen oder Löschen in der Videoverwaltung wird die Begleitdatei ebenfalls umbenannt oder gelöscht. Kopieren Sie bei einer manuellen Übertragung beide Dateien zusammen.</p>
+<h3 id="eine-wiederholung-umbenennen">Eine Wiederholung umbenennen<a class="headerlink" href="#eine-wiederholung-umbenennen" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Wählen Sie unter <strong>Tools &gt; Video-Manager</strong> eine Wiedergabe aus.</li>
+<li>Klicken Sie auf <strong>Umbenennen</strong></li>
+<li>Geben Sie einen neuen Dateinamen ein</li>
+<li>Die Datei wird im Speicherordner umbenannt</li>
+</ol>
+<h3 id="eine-wiederholung-loschen">Eine Wiederholung löschen<a class="headerlink" href="#eine-wiederholung-loschen" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Wählen Sie unter <strong>Tools &gt; Video-Manager</strong> eine Wiedergabe aus.</li>
+<li>Klicken Sie auf <strong>Löschen</strong></li>
+<li>Bestätigen Sie den Löschvorgang</li>
+</ol>
+<h2 id="aufzeichnung-von-ereignissen-und-jsonl-format">Aufzeichnung von Ereignissen und JSONL-Format<a class="headerlink" href="#aufzeichnung-von-ereignissen-und-jsonl-format" title="Permanent link">&para;</a></h2>
+<p>Wiedergabedateien enthalten zeitgestempelte Ereignisse im JSONL-Format (ein Ereignis pro Zeile, gzip-komprimiert). Das dekomprimierte JSONL kann Folgendes enthalten:</p>
+<table>
+<thead>
+<tr>
+<th>Veranstaltung</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>recording_start</code></td>
+<td>Aufnahmesitzung hat begonnen</td>
+</tr>
+<tr>
+<td><code>screen</code></td>
+<td>Änderung des Bildschirmstatus (kann <code>styleRuns</code> mit Vordergrund-/Hintergrundwerten umfassen)</td>
+</tr>
+<tr>
+<td><code>auto_pause</code></td>
+<td>Aufnahme wegen Inaktivität pausiert</td>
+</tr>
+<tr>
+<td><code>auto_resume</code></td>
+<td>Aufnahme nach Inaktivität fortgesetzt</td>
+</tr>
+<tr>
+<td><code>recording_stop</code></td>
+<td>Aufnahme manuell gestoppt</td>
+</tr>
+<tr>
+<td><code>session_closed</code></td>
+<td>Terminal-Tab geschlossen</td>
+</tr>
+</tbody>
+</table>
+<p>Jedes Bildschirmereignis umfasst Terminalinhalte, Abmessungen und optionale Farbstilläufe. Text innerhalb eines anklickbaren OSC-8-Links wird mit den Farben, dem Fettdruck und der invertierten Darstellung aufgezeichnet, mit denen er ausgegeben wurde, auch wenn sie sich mitten im Link ändern.</p>
+<h2 id="tipps-und-best-practices">Tipps und Best Practices<a class="headerlink" href="#tipps-und-best-practices" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Große Terminalfenster</strong>: Die Terminalgeometrie wird aufgezeichnet, sodass Breitbildschirme ohne Beschneiden korrekt exportiert werden</li>
+<li><strong>Farbgenauigkeit</strong>: Aktivieren Sie die Farberfassung vor der Aufnahme, wenn Sie Videos mit Terminalfarben exportieren möchten</li>
+<li><strong>Leerlaufpause</strong>: Die automatische Pause hilft, die Dateigröße bei langen Leerlaufzeiten zu reduzieren; Aktivieren Sie es, es sei denn, Sie müssen das genaue Timing beibehalten</li>
+<li><strong>Split-Scope-Auswahl</strong>: Wählen Sie bei jedem Aufzeichnungstart Ihren Aufnahmebereich (aktiver Split vs. ganzer Tab), um Ihrem Arbeitsablauf zu entsprechen.</li>
+<li><strong>Legacy-Dateien</strong>: Alte <code>.korttyrec.jsonl</code>-Wiedergabedateien (unkomprimiert) sind im Video-Manager weiterhin lesbar</li>
+</ul>
+<footer><a href="backup.html">← Sichern und wiederherstellen</a><a href="session-journal.html">Sitzungsjournal →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#aufnahmeformat-und-speicherung">Aufnahmeformat und Speicherung</a><a href="#konfiguration">Konfiguration</a><a href="#eine-sitzung-aufzeichnen">Eine Sitzung aufzeichnen</a><a href="#videos-exportieren">Videos exportieren</a><a href="#aufnahmen-ansehen-und-verwalten">Aufnahmen ansehen und verwalten</a><a href="#aufzeichnung-von-ereignissen-und-jsonl-format">Aufzeichnung von Ereignissen und JSONL-Format</a><a href="#tipps-und-best-practices">Tipps und Best Practices</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/recording.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

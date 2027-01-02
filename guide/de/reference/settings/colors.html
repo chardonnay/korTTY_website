@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../favicon.svg"><title>Farben · korTTY</title>
+<link rel="stylesheet" href="../../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../../extra.css"><link rel="stylesheet" href="../../walkthrough.css"><link rel="stylesheet" href="../../favorites.css"></head>
+
+
+<body data-topic="reference/settings/colors.html" data-root="../../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../../index.html" class="">Übersicht</a><a href="../../getting-started/installation.html">Erste Schritte</a><a href="../menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../../getting-started/installation.html">Installation</a>
+
+<a class="" href="../../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../menu.html">Menüreferenz</a>
+
+<a class="" href="../keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../architecture.html">Architektur</a>
+
+<a class="" href="../config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../control-api.html">Steuerungs-API</a>
+
+<a class="" href="../cli.html">Steuerungs-CLI</a>
+
+<details open><summary>Einstellungen</summary>
+<a class="" href="index.html">Einstellungsreferenz</a>
+
+<a class="" href="appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="current" href="colors.html">Farben</a>
+
+<a class="" href="terminal.html">Terminal</a>
+
+<a class="" href="messaging.html">Messaging</a>
+
+<a class="" href="window.html">Fenster</a>
+
+<a class="" href="keyboard.html">Tastatur</a>
+
+<a class="" href="resources.html">Ressourcen</a>
+
+<a class="" href="logging.html">Protokollierung</a>
+
+<a class="" href="export.html">Exportieren</a>
+
+<a class="" href="backup.html">Sicherung</a>
+
+<a class="" href="updates.html">Aktualisierungen</a>
+
+<a class="" href="security.html">Sicherheit</a>
+
+<a class="" href="language.html">Sprache</a>
+
+<a class="" href="translation.html">Übersetzung</a>
+
+<a class="" href="video.html">Video</a>
+
+<a class="" href="ai.html">KI</a>
+
+<a class="" href="ai-skills.html">KI-Skills</a>
+
+<a class="" href="sftp.html">SFTP-Manager</a>
+
+<a class="" href="editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../../features/connections.html">Verbindungen</a>
+
+<a class="" href="../../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Einstellungen</small>
+<h1 id="farben">Farben<a class="headerlink" href="#farben" title="Permanent link">&para;</a></h1>
+<p>Konfigurieren Sie die Anzeigefarben des Terminals, einschließlich Text, Hintergrund, Cursor, Auswahl und der 16-Farben-ANSI-Palette. Öffnen über <strong>Konfiguration → Globale Einstellungen → Farben</strong>; in <code>~/.kortty/global-settings.xml</code> gespeichert.</p>
+<table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Geben Sie</th>
+<th>ein Werte</th>
+<th>Standard</th>
+<th>Gespeichert als</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Farbprofil</td>
+<td>Dropdown</td>
+<td>Themennamen (z. B. GitHub Dark, Dracula usw.)</td>
+<td>GitHub Dark</td>
+<td><code>themeId</code></td>
+</tr>
+<tr>
+<td>Textfarbe</td>
+<td>Farbe</td>
+<td>RGB-Hex-Farbe</td>
+<td>#FFFFFF</td>
+<td><code>foregroundColor</code></td>
+</tr>
+<tr>
+<td>Hintergrund</td>
+<td>Farbe</td>
+<td>RGB-Hex-Farbe</td>
+<td>#1E1E1E</td>
+<td><code>backgroundColor</code></td>
+</tr>
+<tr>
+<td>Cursor</td>
+<td>Farbe</td>
+<td>RGB-Hex-Farbe</td>
+<td>#FFFFFF</td>
+<td><code>cursorColor</code></td>
+</tr>
+<tr>
+<td>Cursor blinkt</td>
+<td>umschalten</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>terminalCursorBlink</code> (gespiegelt in <code>cursorStyle</code>)</td>
+</tr>
+<tr>
+<td>Auswahl</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>#3399FF (inverses Video bis angepasst)</td>
+<td><code>selectionColor</code></td>
+</tr>
+<tr>
+<td>Terminalfarben aktivieren</td>
+<td>umschalten</td>
+<td>–</td>
+<td>Ein</td>
+<td><code>terminalColorsEnabled</code></td>
+</tr>
+<tr>
+<td>Normal: Schwarz</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBlack</code></td>
+</tr>
+<tr>
+<td>Normal: Rot</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiRed</code></td>
+</tr>
+<tr>
+<td>Normal: Grün</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiGreen</code></td>
+</tr>
+<tr>
+<td>Normal: Gelb</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiYellow</code></td>
+</tr>
+<tr>
+<td>Normal: Blau</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBlue</code></td>
+</tr>
+<tr>
+<td>Normal: Magenta</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiMagenta</code></td>
+</tr>
+<tr>
+<td>Normal: Cyan</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiCyan</code></td>
+</tr>
+<tr>
+<td>Normal: Weiß</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiWhite</code></td>
+</tr>
+<tr>
+<td>Hell: Schwarz</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightBlack</code></td>
+</tr>
+<tr>
+<td>Hell: Rot</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightRed</code></td>
+</tr>
+<tr>
+<td>Hell: Grün</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightGreen</code></td>
+</tr>
+<tr>
+<td>Hell: Gelb</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightYellow</code></td>
+</tr>
+<tr>
+<td>Hell: Blau</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightBlue</code></td>
+</tr>
+<tr>
+<td>Hell: Magenta</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightMagenta</code></td>
+</tr>
+<tr>
+<td>Hell: Cyan</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightCyan</code></td>
+</tr>
+<tr>
+<td>Hell: Weiß</td>
+<td>Farbe</td>
+<td>RGB Hex-Farbe</td>
+<td>integrierte Palette</td>
+<td><code>ansiBrightWhite</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notizen">Notizen<a class="headerlink" href="#notizen" title="Permanent link">&para;</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Farbprofile</p>
+<p>Mit dem <strong>Farbprofil</strong> können Sie ein voreingestelltes Design auswählen, das die Einstellungen für Vordergrund, Hintergrund, Cursor und Cursorform gleichzeitig anwendet. Beim Wechseln der Profile werden die einzelnen Farbsteuerungen aktualisiert. Wenn <strong>Profil anwenden</strong> verfügbar ist, werden die Farben auf die Standardeinstellungen des ausgewählten Themas zurückgesetzt.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Cursor blinkt</p>
+<p><strong>Cursor blinkt</strong> ist Ihre eigene Präferenz und wird beibehalten, wenn Sie das Farbprofil wechseln: Ein Profil steuert die <em>Form</em> des Cursors (Block, Unterstreichung, vertikaler Balken), während der blinkende Ein-/Aus-Status so bleibt, wie Sie ihn festgelegt haben. Das Terminal liest die Flagge als Teil von <code>cursorStyle</code> (z. B. <code>STEADY_BLOCK</code>, wenn das Blinken ausgeschaltet ist), aber Ihre Auswahl wird separat als <code>terminalCursorBlink</code> gespeichert und hat Vorrang vor dem Stil, den ein Profil, ein Thema oder eine verbindungsspezifische Einstellung trägt – so kann das Wechseln von Profilen das Blinken nicht wieder einschalten und die Einstellung überlebt Neustarts. Eine vor der Existenz dieses Feldes geschriebene Einstellungsdatei funktioniert weiterhin: Die Auswahl wird dann aus dem gespeicherten <code>cursorStyle</code> ausgelesen.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">ANSI Farben</p>
+<p>Die Farbpaletten <strong>Normal</strong> und <strong>Hell</strong> definieren die 16 ANSI-Farben (0–7 normal, 8–15 hell), die verwendet werden, wenn <strong>Terminalfarben aktivieren</strong> aktiviert ist. Jeder Satz von 8 Farben entspricht Schwarz, Rot, Grün, Gelb, Blau, Magenta, Cyan und Weiß. Wenn Terminalfarben deaktiviert sind, werden nur die konfigurierten <strong>Textfarben</strong> und <strong>Hintergrund</strong> verwendet, alle ANSI- und TrueColor-Sequenzen werden ignoriert.</p>
+<p>Solange Sie die Palette und die <strong>Auswahl</strong>-Farbe unverändert lassen, behält das Terminal seine integrierte Palette bei – die xterm-Farben oder die Windows-Konsolefarben unter Windows – und die Picker zeigen genau diese Farben. Ändern Sie eine der 16 Farben oder die Auswahlfarbe und klicken Sie auf <strong>Speichern</strong>: alle 16 Farben und die Auswahlfarbe werden dann sofort auf jedes offene Terminal angewendet, ohne neu verbinden zu müssen, und korTTY merkt sich, dass Sie sie angepasst haben (<code>ansiPaletteCustomized</code>). Setzen Sie jede Farbe auf ihren integrierten Wert und die Auswahlfarbe auf #3399FF zurück, kehren Sie zum Standard-Look zurück. Terminalaufzeichnungen mit <a href="video.html">Terminalfarben in Aufnahmen erfassen</a> verwenden dieselben Farben wie der Bildschirm, und fetter Text folgt <a href="terminal.html">Fetter Text</a> auf dem Bildschirm und in Aufzeichnungen gleichermaßen. Farbprofile ändern die ANSI-Palette nicht.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Auswahl</p>
+<p>Während die Palette und die Auswahlfarbe unverändert bleiben, wird ausgewählter Text im inversen Video dargestellt. Sobald Sie diese angepasst haben, wird die Auswahl in der <strong>Auswahl</strong>-Farbe mit schwarzem oder weißem Text gezeichnet, je nachdem, was leichter lesbar ist.</p>
+</div>
+<footer><a href="appearance.html">← Aussehen, Themen und Schriftart</a><a href="terminal.html">Terminal →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#notizen">Notizen</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../../index-data.js" defer></script><script src="../../app.js" defer></script>
+<script defer src="../../favorites.js"></script>
+<script defer src="../../assets/ui/flows.js"></script>
+
+<script src="../../assets/ui/colors.js" defer></script>
+<script src="../../walkthrough.js" defer></script><script src="../../zoom.js" defer></script></body></html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../favicon.svg"><title>Sicherheit · korTTY</title>
+<link rel="stylesheet" href="../../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../../extra.css"><link rel="stylesheet" href="../../walkthrough.css"><link rel="stylesheet" href="../../favorites.css"></head>
+
+
+<body data-topic="reference/settings/security.html" data-root="../../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../../index.html" class="">Übersicht</a><a href="../../getting-started/installation.html">Erste Schritte</a><a href="../menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../../getting-started/installation.html">Installation</a>
+
+<a class="" href="../../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../menu.html">Menüreferenz</a>
+
+<a class="" href="../keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../architecture.html">Architektur</a>
+
+<a class="" href="../config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../control-api.html">Steuerungs-API</a>
+
+<a class="" href="../cli.html">Steuerungs-CLI</a>
+
+<details open><summary>Einstellungen</summary>
+<a class="" href="index.html">Einstellungsreferenz</a>
+
+<a class="" href="appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="colors.html">Farben</a>
+
+<a class="" href="terminal.html">Terminal</a>
+
+<a class="" href="messaging.html">Messaging</a>
+
+<a class="" href="window.html">Fenster</a>
+
+<a class="" href="keyboard.html">Tastatur</a>
+
+<a class="" href="resources.html">Ressourcen</a>
+
+<a class="" href="logging.html">Protokollierung</a>
+
+<a class="" href="export.html">Exportieren</a>
+
+<a class="" href="backup.html">Sicherung</a>
+
+<a class="" href="updates.html">Aktualisierungen</a>
+
+<a class="current" href="security.html">Sicherheit</a>
+
+<a class="" href="language.html">Sprache</a>
+
+<a class="" href="translation.html">Übersetzung</a>
+
+<a class="" href="video.html">Video</a>
+
+<a class="" href="ai.html">KI</a>
+
+<a class="" href="ai-skills.html">KI-Skills</a>
+
+<a class="" href="sftp.html">SFTP-Manager</a>
+
+<a class="" href="editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../../features/connections.html">Verbindungen</a>
+
+<a class="" href="../../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Einstellungen</small>
+<h1 id="sicherheit">Sicherheit<a class="headerlink" href="#sicherheit" title="Permanent link">&para;</a></h1>
+<p>Auf dieser Registerkarte werden die Optionen für die Sicherheit des Passwort-Tresors und die SSH-Schlüsselauthentifizierung verwaltet. Öffnen über <strong>Konfiguration → Globale Einstellungen → Sicherheit</strong>; in <code>~/.kortty/global-settings.xml</code> gespeichert.</p>
+<table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Typ</th>
+<th>Werte</th>
+<th>Standard</th>
+<th>Gespeichert als</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Master-Passwort ändern</td>
+<td>Schaltfläche</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Master-Passwort beim Programmstart anfordern</td>
+<td>Schalter</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>requireMasterPasswordOnStartup</code></td>
+</tr>
+<tr>
+<td>Master-Passwort-Aufforderung beim Programmstart deaktivieren (automatischer Login)</td>
+<td>Schalter</td>
+<td>—</td>
+<td>Aus</td>
+<td><code>skipMasterPasswordPrompt</code></td>
+</tr>
+<tr>
+<td>Siehe Betriebssystem-Schlüsselspeicher</td>
+<td>Schalten</td>
+<td>—</td>
+<td>Für neue Auto-Login-Einstellungen</td>
+<td><code>nativeAutoUnlock</code></td>
+</tr>
+<tr>
+<td>Temporäre SSH-Schlüsseloption aktivieren</td>
+<td>umschalten</td>
+<td>–</td>
+<td>Aus</td>
+<td><code>temporarySshKeyEnabled</code></td>
+</tr>
+<tr>
+<td>Virenschutz</td>
+<td>Schaltfläche</td>
+<td>Virenschutz einrichten…</td>
+<td>Aus bis zur Einrichtung oder bis eine Richtlinie den Schutz vorschreibt</td>
+<td><code>antivirus</code></td>
+</tr>
+<tr>
+<td>Standard-Isolation</td>
+<td>dropdown</td>
+<td>Keine, Eigener Prozess, Eigener Prozess + Sandbox</td>
+<td>Keine</td>
+<td><code>connectionIsolationDefault</code></td>
+</tr>
+</tbody>
+</table>
+<p>Die vier Abschnitte verweisen auf die jeweiligen Anleitungen für das Master-Passwort, temporäre SSH-Schlüssel, die Sitzungsisolation und den <a href="../../features/antivirus.html">Virenschutz</a>.</p>
+<h2 id="master-password">Master-Passwort<a class="headerlink" href="#master-password" title="Permanent link">&para;</a></h2>
+<p>Das Tresor, das Ihre Passwörter, SSH-Schlüssel-Passphrasen und API-Schlüssel schützt, ist mit dem Master-Passwort gesperrt. Die drei Optionen und der <strong>Master-Passwort ändern</strong>-Button steuern, wann korTTY danach fragt.</p>
+<div class="admonition warning">
+<p class="admonition-title">Master-Passwort beim Start</p>
+<p>Wenn "Master-Passwort beim Programmstart anfordern" deaktiviert ist, startet korTTY mit dem Tresor gesperrt: verschlüsselte Passwörter und SSH-Schlüssel können nicht entschlüsselt werden, bis Sie ihn mit <strong>Konfiguration → Sicherheit → Tresor entsperren…</strong> oder dem <strong>Tresor entsperren…</strong>-Button einer beliebigen "Tresor gesperrt"-Nachricht entsperren. Dies ist ein Sicherheitsrisiko und sollte nur deaktiviert werden, wenn Sie die Konsequenzen verstehen.</p>
+</div>
+<p>Beim Aktivieren der automatischen Anmeldung müssen Sie <strong>Betriebssystem-Schlüsselspeicher verwenden</strong> ausgewählt halten, um den Meisterpasswort in Windows Credential Manager, macOS Keychain oder dem Linux Secret Service (<code>secret-tool</code> muss installiert und eine Dienststelle läuft) zu speichern. Das Profil-<code>master.autounlock</code>-Datei enthält nur einen Marker. Ein neues Profil erfordert immer noch ein Initialmeisterpasswort. Wenn der Speicher nicht verfügbar ist oder das gespeicherte Kreditwort abgelehnt wird, fragt korTTY nach dem Meisterpasswort. Die Deaktivierung der automatischen Anmeldung entfernt das gespeicherte Kreditwort. Auch die Organisationspolitik bestimmt diese Wahl.</p>
+<div class="admonition danger">
+<p class="admonition-title">Die Erbeziehung von Auto-Login-Speichern speichert Ihr Meister-Passwort auf dem Festplattensieht </p>
+<p>Mit der Einstellung "Master-Passwort beim Programmstart anfordern" deaktivieren und die Speicherung von korTTY mit dem Betriebssystem-Kreditor nicht ausgewählt, wird korTTY Ihr Master-Passwort — im <code>~/.kortty/master.autounlock</code> gespeichert, mit AES-256-GCM verschlüsselt, aber mit einem in korTTY integrierten Schlüssel, was es eher verschleiert als geheim macht, mit Besitzrechten für den Eigentümer nur — und automatisch die Tresorkiste bei jedem Start öffnen, ohne Dialog. Im Gegensatz dazu bleibt verschlüsselter Daten (KI-Profilien, SSH-Passwörter, Kredenzen) nutzbar, weil die Tresorkiste tatsächlich entschlüsselt ist. Der Handelsvorteil: Jemand, der den Ordner <code>~/.kortty</code> liest oder einen Backup kann, kann dann alle gespeicherten Passwörter, SSH-Schlüssel und API-Schlüssel <strong>alle</strong> entschlüsseln — die Dateipräzedenz sind die einzige verbleibende Schutzmaßnahme. Bei einem neuen Profil stellt korTTY automatisch einen Standard-Passwort ab, sodass der App kein Input erforderlich ist. KorTTY fragt Sie zuerst nach Zustimmung, bevor es aktiviert wird, und es ist nur für Entwurfs- oder Testumgebungen wie eine VM gedacht. Während das Auto-Login aktiviert ist, wird <strong>Master-Passwort beim Programmstart anfordern</strong> ausgeschaltet und grau gestrichen — die beiden Optionen sind gegensätzlich. Eine Unternehmenspolitik, die ein Master-Passwort erfordert, überdeckt diese Option.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Unbeaufsichtigter erster Start (Automatisierungs-/Test-VMs)</p>
+<p>Um korTTY ohne Dialog aufzurufen – selbst bei einem brandneuen Profil, das noch nie freigeschaltet wurde – erstellen Sie <code>~/.kortty/global-settings.xml</code> vor dem ersten Start mit bereits aktivierter Option:</p>
+<div class="language-xml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="cp">&lt;?xml version="1.0" encoding="UTF-8" standalone="yes"?&gt;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nt">&lt;globalSettings&gt;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="nt">&lt;skipMasterPasswordPrompt&gt;</span>true<span class="nt">&lt;/skipMasterPasswordPrompt&gt;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nt">&lt;/globalSettings&gt;</span>
+</span></code></pre></div>
+<p>Bei dem ersten Start legt korTTY das Standard-Master-Passwort <code>kortty-auto</code> automatisch fest und entsperrt den Tresor, sodass skriptbasierte oder CI-Abläufe keine Interaktion erfordern. Wenn Sie später den automatischen Login auf einem solchen Profil deaktivieren, ist <code>kortty-auto</code> das Passwort, das eingegeben werden muss — ändern Sie es sofort über <strong>Master-Passwort ändern</strong>, falls das Profil langfristig verwendet werden soll. Dies ist ausschließlich für kurzlebige oder Testumgebungen vorgesehen — siehe die Sicherheitswarnung oben.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Schaltfläche „Master-Passwort ändern“</p>
+<p>Öffnet einen Dialog, der nach dem <strong>Aktuellen Passwort</strong>, dem <strong>Neuen Passwort (mindestens 6 Zeichen)</strong> und einer Wiederholung des <strong>Neuen Passworts bestätigen</strong> fragt; <strong>Ändern</strong> wendet es an. korTTY lehnt ein falsches aktuelles Passwort, ein neues Passwort unter sechs Zeichen und eine Diskrepanz zwischen den beiden neuen Eingaben ab, jeweils mit einer eigenen Meldung. Bei Erfolg meldet es, wie viele Geheimnisse neu verschlüsselt wurden: jedes mit Master-Passwort geschützte Geheimnis wird mit dem alten Passwort entschlüsselt und mit dem neuen verschlüsselt — Verbindungs-Passwörter und Schlüsselpassphrasen, Jump-Server-Passwörter, SSH-Schlüsselpassphrasen, gespeicherte Anmeldedaten, KI-Profil API-Schlüssel, KI-Skill-Provider-Geheimnisse und die anderen KI/Übersetzungsschlüssel sowie RAG- und Job Scheduler-Geheimnisse — sodass nichts nach der Änderung unlesbar wird.</p>
+<p>Die neue Passwort-Einstellung wird erst einmal nach der Migration aller Speicher übernommen, sodass ein Fehler während des Prozesses die alte Passwort-Einstellung stattdessen vorbehalten bleibt und Sie nicht aus der Hälfte Ihrer Daten ausgeschlossen werden. Wenn ein einzelnes geheimes Passwort nicht migriert werden kann (z.B. eines, das mit einem anderen Passwort verschlüsselt wurde), überlässt korTTY dieses Wert ohne Veränderung, meldet die Anzahl der betroffenen Elemente an und notiert sie in der Log-Datei – diese geheimen Passwörter behalten die alte Passwort-Einstellung und müssen manuell eingegeben werden. Mit aktiviertem Auto-Login wird das erinnernde Passwort im gewählten Kreditorenspeicher auf das neue Master-Passwort aktualisiert, sodass automatisches Entschlüsseln nach dem Ändern weiterhin funktioniert.</p>
+</div>
+<h2 id="temporary-ssh-keys">Temporäre SSH-Schlüssel<a class="headerlink" href="#temporary-ssh-keys" title="Permanent link">&para;</a></h2>
+<p>Ein temporärer SSH-Schlüssel ist ein privater Schlüssel, den Sie für eine Sitzung einfügen, anstatt eine Schlüsseldatei auszuwählen. <strong>Temporären SSH-Schlüssel aktivieren</strong> zeigt oder verbirgt diese Option überall; sie ist unabhängig von den oben genannten Master-Passwort-Optionen.</p>
+<div class="admonition note">
+<p class="admonition-title">Temporäre SSH-Schlüssel und der Temp-Ordner</p>
+<p>Mit dieser Option aktiviert, bietet der Connection-Manager und die Schnellverbindung einen temporären SSH-Schlüssel: einen privaten Schlüssel, den Sie für die Sitzung einfügen statt einer Schlüsseldatei. Für Terminal-Tabs, Aufteilungen und SFTP liest korTTY einen temporären Schlüssel im Speicher und schreibt ihn niemals in eine Schlüsseldatei; eine gespeicherte Verbindung behält den Schlüssel nur verschlüsselt mit Ihrem Master-Passwort in <code>connections.xml</code>. Geplante Aufgaben authentifizieren sich ebenfalls im Speicher, mit einer Ausnahme: weil ein Rsync-Job den Schlüssel an das externe <code>ssh</code> übergibt, schreibt der JobScheduler den temporären Schlüssel eines Rsync-Jobs in eine nur für den Besitzer lesbare Datei im Systemtemp-Ordner und löscht ihn, wenn die Verbindung des Jobs geschlossen oder fehlschlägt. Schlüsseldateien, die frühere Versionen im Temp-Ordner zurückgelassen haben (<code>kortty_temp_key_*.key</code>, <code>kortty_scheduler_key_*.key</code>), werden beim nächsten Start gelöscht, sofern sie Ihnen gehören und älter als fünf Minuten sind.</p>
+</div>
+<h2 id="session-isolation">Sitzungs-Isolation<a class="headerlink" href="#session-isolation" title="Permanent link">&para;</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Standard-Isolation</p>
+<p><strong>Standard-Isolation:</strong> im Abschnitt <strong>Sitzungs-Isolation</strong> ist die Isolation jeder Verbindung, die selbst keine festlegt und deren Ordner keine festlegen; eine Verbindung und ein Ordner können im Connection-Manager eine eigene wählen, die Ordnerstufen werden als <code>connectionGroupIsolation</code> gespeichert. Der Abschnitt zeigt, ob dieser Computer eine funktionierende Sandbox hat oder warum nicht, und welche Verbindungsarten in dieser Version isoliert werden können. Mit einem Minimum der Organisation werden die Stufen darunter nicht angeboten, und der Abschnitt nennt das Minimum. Siehe <a href="../../features/session-isolation.html">Sitzungs-Isolation</a>.</p>
+</div>
+<footer><a href="updates.html">← Aktualisierungen</a><a href="language.html">Sprache →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#master-password">Master-Passwort</a><a href="#temporary-ssh-keys">Temporäre SSH-Schlüssel</a><a href="#session-isolation">Sitzungs-Isolation</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../../index-data.js" defer></script><script src="../../app.js" defer></script>
+<script defer src="../../favorites.js"></script>
+<script defer src="../../assets/ui/flows.js"></script>
+
+
+<script src="../../walkthrough.js" defer></script><script src="../../zoom.js" defer></script></body></html>

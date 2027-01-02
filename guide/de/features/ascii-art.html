@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>ASCII-Art · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/ascii-art.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="current" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="ascii-art">ASCII-Art<a class="headerlink" href="#ascii-art" title="Permanent link">&para;</a></h1>
+<p>Erstellen Sie ASCII-Art auf drei Arten: Rendern Sie Text als FIGlet-Banner, lassen Sie die KI ein Bild von einem Thema wie „Haus im Wald“ zeichnen oder konvertieren Sie eine vorhandene Bilddatei. Alle drei befinden sich in einem Dialog hinter ihrer eigenen Registerkarte, teilen eine zoombare Vorschau und kopieren sie in die Zwischenablage – einfach, als Codekommentar oder als vorgefertigte Druckanweisungen – zur Verwendung in Terminalskripten, Anmeldebannern oder Dokumentation.</p>
+<h2 id="zugriff-auf-das-tool">Zugriff auf das Tool<a class="headerlink" href="#zugriff-auf-das-tool" title="Permanent link">&para;</a></h2>
+<p>Öffnen Sie den Dialog über <strong>Extras &gt; ASCII Art...</strong> in der Menüleiste oder drücken Sie <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-a">A</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-a">A</kbd></span> unter macOS).</p>
+<h2 id="registerkarte-textbanner">Registerkarte „Textbanner“.<a class="headerlink" href="#registerkarte-textbanner" title="Permanent link">&para;</a></h2>
+<h3 id="stil">Stil<a class="headerlink" href="#stil" title="Permanent link">&para;</a></h3>
+<p>Wählen Sie im Dropdown-Menü einen FIGlet-Schriftstil aus. <strong>Standard</strong> und <strong>Slant</strong> stammen aus der jfiglet-Bibliothek; <strong>3-D</strong>, <strong>Banner</strong>, <strong>big</strong>, <strong>block</strong>, <strong>cosmic</strong>, <strong>Digital</strong>, <strong>Lean</strong>, <strong>roman</strong>, <strong>script</strong> und <strong>small</strong> sind gebündelte FIG-Schriftarten. Ein Stil, dessen Schriftartdatei nicht geladen werden kann, wird aus der Liste ausgeschlossen.</p>
+<p>Wechseln Sie zwischen Stilen mit dem Dropdown-Menü, mit den Pfeiltasten (<span class="keys"><kbd class="key-arrow-left">Left</kbd></span>, <span class="keys"><kbd class="key-arrow-right">Right</kbd></span>, <span class="keys"><kbd class="key-arrow-up">Up</kbd></span>, <span class="keys"><kbd class="key-arrow-down">Down</kbd></span>), während das Dropdown-Menü den Fokus hat, oder mit den Tasten ◀ und ▶ daneben.</p>
+<h3 id="text">Text<a class="headerlink" href="#text" title="Permanent link">&para;</a></h3>
+<p>Geben Sie den zu konvertierenden Text in das Feld <strong>Text</strong> ein oder fügen Sie ihn ein. Die mehrzeilige Eingabe wird unterstützt – jede Zeile wird einzeln konvertiert und leere Zeilen bleiben leer.</p>
+<p>Die <strong>Vorschau</strong> wird während der Eingabe und bei jeder Änderung des Stils neu gerendert.</p>
+<h2 id="ai-registerkarte-bild">AI Registerkarte „Bild“.<a class="headerlink" href="#ai-registerkarte-bild" title="Permanent link">&para;</a></h2>
+<p>Anstelle von Buchstaben fordert diese Registerkarte ein Modell auf, das Motiv als kleine Vektorzeichnung (eine eingeschränkte SVG-Datei) zu zeichnen, die korTTY dann selbst in ASCII-Zeichen umwandelt – ein Modell kann Formen weitaus besser beschreiben als ausgerichtete Zeichen eingeben.</p>
+<table>
+<thead>
+<tr>
+<th>Steuerung</th>
+<th>Was es tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Thema</strong></td>
+<td>Das Ding zum Zeichnen zum Beispiel <code>house in the forest</code>. Drücken <span class="keys"><kbd class="key-enter">Enter</kbd></span> startet die Generation.</td>
+</tr>
+<tr>
+<td><strong>Größe</strong></td>
+<td>Das Zeichenraster, in das das Bild eingepasst wird: Klein (40 × 20), Mittel (60 × 30), Groß (80 × 40) oder Extragroß (100 × 50). Zwischen den Sitzungen erinnert.</td>
+</tr>
+<tr>
+<td><strong>Generieren</strong></td>
+<td>Fordert ein Bild für den Betreff an.</td>
+</tr>
+<tr>
+<td><strong>KI-Profil</strong></td>
+<td>Welches Profil verarbeitet diesen Lauf? Die Auswahl ist vorübergehend und ändert Ihr Standardprofil nicht.</td>
+</tr>
+<tr>
+<td><strong>Neue Variante</strong></td>
+<td>Zeichnet dasselbe Motiv mit einer anderen Behandlung neu – Blickwinkel, Detaillierungsgrad, Szenenkontext, geometrischer Stil, Proportionen, Kontrast oder Farbtöne – und fragt bei jedem Wiederholungsversuch erneut nach etwas anderem.</td>
+</tr>
+<tr>
+<td><strong>Abbrechen</strong></td>
+<td>Stoppt die laufende Generierung; Das vorherige Bild bleibt erhalten.</td>
+</tr>
+</tbody>
+</table>
+<p>Für die Registerkarte ist mindestens ein konfiguriertes KI-Profil und der aktivierte KI-Features-Schalter erforderlich. andernfalls bleiben die Steuerelemente deaktiviert und die Statuszeile zeigt dies an.</p>
+<p>Die Statuszeile benennt den aktuellen Schritt: die KI nach einer Zeichnung fragen, sie in Zeichen umwandeln, noch einmal fragen oder die KI bitten, das Bild direkt einzugeben. Wenn eine Antwort keine brauchbare Zeichnung enthält, fragt korTTY noch einmal nach und teilt dem Modell mit, was falsch war; Wenn auch dies fehlschlägt, wird das Modell wieder aufgefordert, das ASCII-Bild direkt einzugeben, und dies wird in der Statuszeile angezeigt. Dort werden auch Fehler, eine abgeschnittene Antwort und „Kein brauchbares Bild“-Antworten zusammen mit dem Grund gemeldet.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Das Modell gibt eine Zeichnung anstelle von Zeichen zurück: korTTY zeichnet sie außerhalb des Bildschirms, passt sie in die gewählte Größe ein und wählt ein druckbares ASCII-Zeichen pro Zelle aus, sodass das Ergebnis immer einfaches ASCII ist, das in das Raster passt, mit beschnittenen Zeilen und Spalten am leeren Rand. Eine Zeichnung wird überprüft, bevor sie angezeigt wird – sie muss Formen enthalten, innerhalb der Leinwand liegen, weder leer noch ein fester Block sein und groß genug sein. Nur der Direkteingabe-Fallback zeigt die eigenen Zeichen des Modells an, wie zuvor bereinigt und auf die gewählte Größe zugeschnitten: Ein eingezäunter Codeblock wird entpackt, Reasoning-Blöcke und Steuerzeichen werden entfernt, Tabulatoren werden zu Leerzeichen und leere Anfangs- und Endzeilen werden abgeschnitten. Für diese Aktion schaltet korTTY Reasoning des Modells dort ab, wo das Profil dies zulässt, begrenzt die Antwortlänge und überspringt Wissensspeicher, da ein Bild von beidem nichts profitiert.</p>
+</div>
+<h2 id="registerkarte-bilddatei">Registerkarte „Bilddatei“.<a class="headerlink" href="#registerkarte-bilddatei" title="Permanent link">&para;</a></h2>
+<p>Diese Registerkarte konvertiert ein vorhandenes Bild – ein Foto, ein Logo, ein Symbol – in ASCII-Grafik auf Ihrem Computer; Es ist kein KI-Profil beteiligt. Öffnen Sie eine Datei mit <strong>Bild öffnen…</strong> oder legen Sie sie auf der Registerkarte ab. Es werden PNG, JPEG, GIF und BMP gelesen.</p>
+<table>
+<thead>
+<tr>
+<th>Steuerung</th>
+<th>Was es tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Größe</strong></td>
+<td>Das Zeichenraster, in das das Bild eingepasst wird, wobei das Seitenverhältnis beibehalten wird: Ein Landschaftsfoto verwendet weniger Zeilen, ein Porträtfoto eine Spalten weniger. Zwischen den Sitzungen erinnert.</td>
+</tr>
+<tr>
+<td><strong>Helligkeit</strong></td>
+<td>Verschiebt alle Töne heller oder dunkler.</td>
+</tr>
+<tr>
+<td><strong>Kontrast</strong></td>
+<td>Verbreitert oder glättet die Töne um mittleres Grau.</td>
+</tr>
+<tr>
+<td><strong>Invertieren</strong></td>
+<td>Vertauscht hell und dunkel. ASCII-Tinte ist auf hellem Hintergrund dunkel, sodass ein helles Motiv auf dunklem Hintergrund nur dann richtig gelesen wird, wenn es invertiert wird.</td>
+</tr>
+<tr>
+<td><strong>Zurücksetzen</strong></td>
+<td>Die Helligkeit, Kontrast und Inversion werden auf neutral gesetzt.</td>
+</tr>
+</tbody>
+</table>
+<p>Jede Änderung wird sofort wieder konvertiert und in der Statuszeile wird die Quellgröße in Pixel und die Ergebnisgröße in Zeichen angezeigt.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Bevor Ihre Anpassungen angewendet werden, streckt korTTY den eigenen Tonwertbereich des Bildes auf den vollen Kontrast (wobei der dunkelste und hellste Prozentsatz der Pixel ignoriert wird), da sich Fotos in den Mitteltönen anhäufen und andernfalls zu einem einzigen Graublock würden. Transparente Pixel zählen als weißes Papier. Sehr große Dateien werden beim Öffnen am langen Rand auf 1600 Pixel verkleinert; Mehr Details kann das Zeichenraster ohnehin nicht erreichen. Freistehende Motive, Logos und Icons lassen sich gut konvertieren; Aufwendige Fotos benötigen ein großes Format und in der Regel einen gewissen Kontrast.</p>
+</div>
+<h2 id="vorschauzoom">Vorschauzoom<a class="headerlink" href="#vorschauzoom" title="Permanent link">&para;</a></h2>
+<p>Alle Registerkarten teilen sich eine Zoomstufe, sodass ein Banner und ein Bild immer in der gleichen Größe angezeigt werden.</p>
+<table>
+<thead>
+<tr>
+<th>Aktion</th>
+<th>Steuert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vergrößern</td>
+<td>*<strong>+</strong>-Taste, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-plus">+</kbd></span>, oder <span class="keys"><kbd class="key-control">Ctrl</kbd></span> und scrollen Sie nach oben über die Vorschau</td>
+</tr>
+<tr>
+<td>Schrumpfen</td>
+<td><strong>−</strong>-Taste, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-minus">-</kbd></span>, oder <span class="keys"><kbd class="key-control">Ctrl</kbd></span> und scrollen Sie nach unten über die Vorschau</td>
+</tr>
+<tr>
+<td>Zurücksetzen</td>
+<td><strong>⟲</strong>-Taste oder <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-0">0</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<p>Der Prozentsatz zwischen den Schaltflächen zeigt den aktuellen Wert an, von 50 % bis 333 %, wobei 100 % die standardmäßige 12-Pixel-Monospace-Größe ist.</p>
+<h2 id="in-die-zwischenablage-kopieren">In die Zwischenablage kopieren<a class="headerlink" href="#in-die-zwischenablage-kopieren" title="Permanent link">&para;</a></h2>
+<p><strong>In die Zwischenablage kopieren</strong> kopiert die Vorschau der aktuell geöffneten Registerkarte, sodass Sie das Banner von der Registerkarte „Textbanner“ und das Bild von der Registerkarte „KI-Bild“ oder „Bilddatei“ erhalten. Die Zeile <strong>Kopieren als</strong> über den Schaltflächen bestimmt die Form dessen, was in der Zwischenablage landet, sodass ein Bild direkt in den Programmcode eingefügt werden kann:</p>
+<table>
+<thead>
+<tr>
+<th>Steuerung</th>
+<th>Was es tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kommentar</strong></td>
+<td>Fügt vor jeder Bildzeile eine Kommentarmarkierung ein oder umschließt das Bild mit einem Blockkommentar, sodass es im Quellcode platziert werden kann, ohne ausgeführt zu werden.</td>
+</tr>
+<tr>
+<td><strong>Ausgabecode</strong></td>
+<td>Wandelt jede Bildzeile in eine Druckanweisung der gewählten Sprache um, mit den Anführungszeichen und Escapezeichen, die diese Sprache benötigt, sodass ein Skript das Bild so druckt, wie es ist.</td>
+</tr>
+<tr>
+<td><strong>Lücke</strong></td>
+<td>Die Anzahl der Leerzeichen vor jeder Bildzeile – zwischen der Kommentarmarkierung und dem Bild oder innerhalb der gedruckten Zeichenfolge –, um das Bild auszurichten. 0 bis 20, Standard 1.</td>
+</tr>
+</tbody>
+</table>
+<p>Kommentar und Ausgabecode schließen sich gegenseitig aus: Wenn Sie das eine auswählen, wird das andere auf <strong>Keine</strong> zurückgesetzt. Alle drei Auswahlmöglichkeiten werden zwischen den Sitzungen gespeichert und im Tooltip der Schaltfläche „Kopieren“ wird die erste Zeile so angezeigt, wie sie kopiert wird.</p>
+<h3 id="kommentarstile">Kommentarstile<a class="headerlink" href="#kommentarstile" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Stil</th>
+<th>Sprachen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>#</code></td>
+<td>Bash, Perl, Python, Ruby, YAML, TOML, PowerShell</td>
+</tr>
+<tr>
+<td><code>//</code></td>
+<td>Java, C, C++, JavaScript, TypeScript, Go, Rust, Kotlin, Swift, PHP</td>
+</tr>
+<tr>
+<td><code>--</code></td>
+<td>SQL, Lua, Haskell, Ada</td>
+</tr>
+<tr>
+<td><code>;</code></td>
+<td>Lisp, Clojure, INI, Assembler</td>
+</tr>
+<tr>
+<td><code>%</code></td>
+<td>LaTeX, MATLAB, Erlang</td>
+</tr>
+<tr>
+<td><code>'</code></td>
+<td>VB, VBA</td>
+</tr>
+<tr>
+<td><code>REM</code></td>
+<td>Charge</td>
+</tr>
+<tr>
+<td><code>/* … */</code></td>
+<td>Blockkommentar im C-Stil; Jeder Bildzeile ist ein vorangestellt <code>*</code></td>
+</tr>
+<tr>
+<td><code>&lt;!-- … --&gt;</code></td>
+<td>XML, HTML, SVG, Markdown</td>
+</tr>
+<tr>
+<td><code>[ "…", … ]</code></td>
+<td>JSON-String-Array – das Bild als Liste von String-Werten</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ausgabecode">Ausgabecode<a class="headerlink" href="#ausgabecode" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Sprache</th>
+<th>Angabe pro Bildzeile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bash / sh Heredoc</td>
+<td><code>cat &lt;&lt;'KORTTY_ASCII_ART'</code> … <code>KORTTY_ASCII_ART</code> – überhaupt kein Escape</td>
+</tr>
+<tr>
+<td>Bash</td>
+<td><code>echo '…'</code></td>
+</tr>
+<tr>
+<td>POSIX sh</td>
+<td><code>printf '%s\n' '…'</code></td>
+</tr>
+<tr>
+<td>Perl</td>
+<td><code>print '…', "\n";</code></td>
+</tr>
+<tr>
+<td>Python</td>
+<td><code>print("…")</code></td>
+</tr>
+<tr>
+<td>Rubin</td>
+<td><code>puts '…'</code></td>
+</tr>
+<tr>
+<td>PHP</td>
+<td><code>echo '…', PHP_EOL;</code></td>
+</tr>
+<tr>
+<td>JavaScript</td>
+<td><code>console.log("…");</code></td>
+</tr>
+<tr>
+<td>Java</td>
+<td><code>System.out.println("…");</code></td>
+</tr>
+<tr>
+<td>C</td>
+<td><code>puts("…");</code></td>
+</tr>
+<tr>
+<td>C#</td>
+<td><code>Console.WriteLine("…");</code></td>
+</tr>
+<tr>
+<td>Los</td>
+<td><code>fmt.Println("…")</code></td>
+</tr>
+<tr>
+<td>Rost</td>
+<td><code>println!("…");</code></td>
+</tr>
+<tr>
+<td>Kotlin</td>
+<td><code>println("…")</code></td>
+</tr>
+<tr>
+<td>Swift</td>
+<td><code>print("…")</code></td>
+</tr>
+<tr>
+<td>Lua</td>
+<td><code>print("…")</code></td>
+</tr>
+<tr>
+<td>PowerShell</td>
+<td><code>Write-Output '…'</code></td>
+</tr>
+<tr>
+<td>Charge</td>
+<td><code>echo(…</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Damit der kopierte Text gültig bleibt, müssen einige Zeichen geändert werden: In einem Blockkommentar im C-Stil wird <code>*/</code> zu <code>+/</code>, in einem XML-Kommentar wird jeder zweite Bindestrich eines <code>--</code>-Laufs zu <code>=</code>, da XML <code>--</code> in Kommentaren verbietet, JSON-Strings entkommen Backslashes und Anführungszeichen, Rust verdoppelt <code>{</code> und <code>}</code>, Kotlin entgeht <code>$</code>, C schreibt <code>??</code> um, sodass es nicht als Trigraph gelesen wird, und Batch maskiert <code>^ &amp; | &lt; &gt; ( ) "</code> und verdoppelt <code>%</code>. Zeilenkommentare und das Bash-Heredoc kopieren das Bild unverändert. Drei Fälle bleiben außerhalb dessen, was durch Escape behoben werden kann: Bei einer Lücke von 0 verschluckt Bashs <code>echo</code> eine Bildzeile, die genau <code>-n</code> oder <code>-e</code> ist (verwenden Sie das Heredoc, <code>printf</code> oder die Standardlücke von 1); eine Batch-Datei mit aktivierter verzögerter Erweiterung interpretiert weiterhin <code>!</code> und eine <code>REM</code>-Zeile erweitert weiterhin <code>%~</code>; und ein <code>//</code>-Kommentar, dessen letzte Bildzeile mit einem Backslash endet, würde in C und C++ die nächste Quellzeile verschlucken, sodass korTTY in diesem Fall eine leere <code>//</code>-Zeile anhängt.</p>
+</div>
+<h2 id="beispiel">Beispiel<a class="headerlink" href="#beispiel" title="Permanent link">&para;</a></h2>
+<p>Der <strong>Banner</strong>-Stil mit dem Eingabetext „Nostromo“:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a> #     #                                                 
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a> ##    #  ####   ####  ##### #####   ####  #    #  ####  
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a> # #   # #    # #        #   #    # #    # ##  ## #    # 
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a> #  #  # #    #  ####    #   #    # #    # # ## # #    # 
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a> #   # # #    #      #   #   #####  #    # #    # #    # 
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a> #    ## #    # #    #   #   #   #  #    # #    # #    # 
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a> #     #  ####   ####    #   #    #  ####  #    #  ####  
+</span></code></pre></div>
+<h2 id="dialogstatus">Dialogstatus<a class="headerlink" href="#dialogstatus" title="Permanent link">&para;</a></h2>
+<p>Der Dialog merkt sich seine Fensterposition, seine Größe, die Vorschau-Zoomstufe, die Bildgrößen der Registerkarten „KI-Bild“ und „Bilddatei“ sowie die Kopiereinstellungen zwischen Sitzungen.</p>
+<footer><a href="session-journal.html">← Sitzungsjournal</a><a href="terminal-effect-plugins.html">Terminaleffekt-Plugins →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#zugriff-auf-das-tool">Zugriff auf das Tool</a><a href="#registerkarte-textbanner">Registerkarte „Textbanner“.</a><a href="#ai-registerkarte-bild">AI Registerkarte „Bild“.</a><a href="#registerkarte-bilddatei">Registerkarte „Bilddatei“.</a><a href="#vorschauzoom">Vorschauzoom</a><a href="#in-die-zwischenablage-kopieren">In die Zwischenablage kopieren</a><a href="#beispiel">Beispiel</a><a href="#dialogstatus">Dialogstatus</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/ascii-art.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

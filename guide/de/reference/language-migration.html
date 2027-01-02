@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Sprachvereinigung · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="reference/language-migration.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="menu.html">Menüreferenz</a>
+
+<a class="" href="keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="architecture.html">Architektur</a>
+
+<a class="" href="config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="control-api.html">Steuerungs-API</a>
+
+<a class="" href="cli.html">Steuerungs-CLI</a>
+
+<details open><summary>Einstellungen</summary>
+<a class="" href="settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="settings/colors.html">Farben</a>
+
+<a class="" href="settings/terminal.html">Terminal</a>
+
+<a class="" href="settings/messaging.html">Messaging</a>
+
+<a class="" href="settings/window.html">Fenster</a>
+
+<a class="" href="settings/keyboard.html">Tastatur</a>
+
+<a class="" href="settings/resources.html">Ressourcen</a>
+
+<a class="" href="settings/logging.html">Protokollierung</a>
+
+<a class="" href="settings/export.html">Exportieren</a>
+
+<a class="" href="settings/backup.html">Sicherung</a>
+
+<a class="" href="settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="settings/security.html">Sicherheit</a>
+
+<a class="" href="settings/language.html">Sprache</a>
+
+<a class="" href="settings/translation.html">Übersetzung</a>
+
+<a class="" href="settings/video.html">Video</a>
+
+<a class="" href="settings/ai.html">KI</a>
+
+<a class="" href="settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="settings/editor.html">Editor</a>
+
+<details open><summary>Snippet-Editor</summary>
+<a class="" href="settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="input-hardening.html">Eingabe-Härtung</a>
+
+<a class="current" href="language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../features/connections.html">Verbindungen</a>
+
+<a class="" href="../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Snippet-Editor</small>
+<h1 id="sprachvereinheitlichung">Sprachvereinheitlichung<a class="headerlink" href="#sprachvereinheitlichung" title="Permanent link">&para;</a></h1>
+<p><strong>Sprachvereinheitlichung</strong> schreibt ein Snippet so um, dass alles in <em>einer</em> Programmiersprache geschrieben ist. Reale Admin-Skripte sind das oft nicht: ein Bash-Frame, der ein Heredoc an Perl weiterleitet, ein Inline-<code>awk</code>-Programm, ein <code>python3 -c</code>-Einzeiler. Ein solches Skript verfügt über keinen einzelnen Formatierer, keinen einzelnen Linter und keine Analyse, die über die Sprachgrenzen hinausblicken kann.</p>
+<p>KorTTY erkennt die Mischung lokal – es ist keine KI-Anfrage erforderlich, um zu entscheiden, ob die Option angeboten wird – und fordert erst dann ein Modell auf, das Umschreiben durchzuführen.</p>
+<div class="admonition warning">
+<p class="admonition-title">Eine Neufassung ist keine Neugestaltung</p>
+<p>Die Migration bewahrt beobachtbares Verhalten und nichts anderes. Alles, was nicht übertragen werden kann, wird als <strong>Notiz</strong> zurückgemeldet, anstatt stillschweigend gelöscht oder durch ein erfundenes Äquivalent ersetzt zu werden. Lesen Sie immer die Hinweise und die Vorher-/Nachher-Vorschau, bevor Sie sich bewerben.</p>
+</div>
+<h2 id="wo-es-erscheint">Wo es erscheint<a class="headerlink" href="#wo-es-erscheint" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Wo</th>
+<th>Was es tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Snippet-Editor → KI-Code → In eine Sprache migrieren…</strong></td>
+<td>Öffnet den Migrationsdialog direkt und zeigt das Ergebnis als Vorher/Nachher-Vorschau an</td>
+</tr>
+<tr>
+<td><strong>Snippet-Editor → KI-Code → Vollständige Code-Analyse</strong></td>
+<td>ein eingerückter <strong>Code-Sprache</strong>-Panel; die Migration wird dann als <strong>erste</strong> Stufe von <em>Auswahl übernehmen</em> ausgeführt, sodass jeder nachfolgende Optimierungs- und Sicherheitsschritt auf dem migrierten Skript basiert</td>
+</tr>
+<tr>
+<td><strong>Snippet-Editor → KI-Code → Security-Check</strong></td>
+<td>Das gleiche Panel; die Migration erfolgt vor den Sicherheitskorrekturen, daher werden die Korrekturen in der Ziel-Sprache geschrieben</td>
+</tr>
+<tr>
+<td><strong>Terminal → Workflow-Skript generieren</strong>, <strong>KI-Schwarm</strong></td>
+<td>Das Kontrollkästchen <strong>Nur Zielsprache</strong>, das eingebettete fremdsprachige Teile im generierten Skript von Anfang an verbietet</td>
+</tr>
+</tbody>
+</table>
+<h2 id="zielsprachen">Zielsprachen<a class="headerlink" href="#zielsprachen" title="Permanent link">&para;</a></h2>
+<p>Bash, Python, Perl, Ruby, PowerShell, Windows-CMD, AppleScript, JavaScript (Node) und Groovy.</p>
+<p>Jedes Ziel bringt seinen eigenen Shebang, seine eigene Dateierweiterung und sein eigenes Kommentarpräfix sowie die gleichen sprachspezifischen Redewendungen mit, die der Workflow-Skript-Generator verwendet. Nach einer Migration des gesamten Skripts aktualisiert KorTTY auch die <strong>Sprache</strong> des Snippets, seine Dateierweiterung und seine automatisch erkannten KI-Skills, sodass das Snippet durchweg der neue Dateityp ist.</p>
+<p>Ansible ist bewusst <strong>kein</strong> Ziel: Die Umwandlung eines imperativen Skripts in ein deklaratives Playbook ist eine Neumodellierung, keine Sprachmigration.</p>
+<h2 id="orchestrierungsformate">Orchestrierungsformate<a class="headerlink" href="#orchestrierungsformate" title="Permanent link">&para;</a></h2>
+<p>Eine Azure DevOps-Pipeline, ein GitHub Actions-Workflow, eine GitLab CI-Datei, eine Jenkins-Datei, ein Ansible-Playbook, ein Puppet-Manifest und eine Docker-Datei rufen Bash oder PowerShell <strong>konstruktionsbedingt</strong> auf. Die eingebettete Shell ist ihr Design und kein Defekt, daher meldet KorTTY ein solches Dokument niemals als „gemischt“ und bietet niemals an, das Dokument selbst zu migrieren. Stattdessen werden zwei engere Dinge angeboten:</p>
+<h4 id="vereinheitlichen-sie-die-skriptschritte">Vereinheitlichen Sie die Skriptschritte<a class="headerlink" href="#vereinheitlichen-sie-die-skriptschritte" title="Permanent link">&para;</a></h4>
+<p>Wird nur angeboten, wenn die eigenen Skriptschritte des Dokuments nicht übereinstimmen – eine Pipeline mit den Schritten <code>- bash:</code> und <code>- pwsh:</code>, eine Jenkins-Datei, die <code>sh</code> und <code>bat</code> mischt. Nur die <strong>Körper</strong> dieser Schritte werden neu geschrieben. Jede zweite Zeile – Struktur, Schlüssel, Einrückung, Anzeigenamen, Bedingungen, Aufgabenaufrufe, Kommentare – muss Zeichen für Zeichen zurückgegeben werden, und der Schritttyp wird dort angepasst, wo das Format dies erfordert (<code>- pwsh:</code> statt <code>- bash:</code>). Ein Ergebnis, das etwas außerhalb der Skriptschritte geändert hat, wird <strong>verworfen</strong> und nicht angeboten. Die Sprache, der Dateiname und die Fähigkeiten des Snippets bleiben unverändert: Es handelt sich immer noch um dieselbe Pipeline.</p>
+<h4 id="auf-eine-andere-plattform-konvertieren">Auf eine andere Plattform konvertieren<a class="headerlink" href="#auf-eine-andere-plattform-konvertieren" title="Permanent link">&para;</a></h4>
+<p>Durch die Auswahl einer <strong>Zielplattform</strong> wird das Hostdokument in das Schema einer anderen Plattform konvertiert – beispielsweise eine Jenkins-Datei in eine Azure DevOps-Pipeline. Dies wird <strong>nie vorgeschlagen und nie vorausgewählt</strong>: Die Auswahl beginnt bei <em>Unverändert</em> und wird nur durch eine explizite Auswahl aktiviert.</p>
+<p>Die Konvertierung erfolgt bewusst verlustbehaftet. Die Plattformsemantik ist nicht gleichwertig, daher übernimmt KorTTY das, was ein echtes Gegenstück hat (Trigger, Agenten- oder Poolauswahl, Variablen, Geheimnisse, Abhängigkeiten, Artefakte, Bedingungen) und meldet alles andere – Genehmigungen, Umgebungen, plattformspezifische Aufgaben, Matrixsemantik, Plugin-Aufrufe – als Notizen, die Sie manuell wiederholen müssen. Ein Ergebnis, das nicht erkennbar ist, da die angeforderte Zielplattform verworfen wird.</p>
+<p>Dockerfiles sind in beide Richtungen von der Plattformkonvertierung ausgeschlossen: Ein Image-Build-Rezept ist keine CI-Pipeline.</p>
+<h2 id="was-erkannt-wird">Was erkannt wird<a class="headerlink" href="#was-erkannt-wird" title="Permanent link">&para;</a></h2>
+<p>Für ein einfaches Skript sucht KorTTY nach Heredocs, die einem anderen Interpreter zugeführt werden (<code>perl &lt;&lt;'EOF'</code>, <code>python3 &lt;&lt;PY</code>, <code>node &lt;&lt;'JS'</code>, …), Inline-Einzeilern (<code>perl -e</code>, <code>python3 -c</code>, <code>node -e</code>, <code>ruby -e</code>, <code>awk '…'</code>) und Shell-<em>Programmen</em>, die an die Prozess-API einer anderen Sprache übergeben werden. Übereinstimmungen innerhalb von Kommentaren werden ignoriert.</p>
+<p><code>sed -e</code>-Ausdrücke werden absichtlich nicht gekennzeichnet: Sie sind in der Shell allgegenwärtig und würden sie als Fremdsprache behandeln, würde dazu führen, dass fast jedes Skript gemischt aussieht. Ein einzelner externer Befehlsaufruf ist ebenfalls keine eingebettete Sprache – er bleibt auch nach der Migration ein einfacher Prozessaufruf.</p>
+<h2 id="wenn-ein-ergebnis-abgelehnt-wird">Wenn ein Ergebnis abgelehnt wird<a class="headerlink" href="#wenn-ein-ergebnis-abgelehnt-wird" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Meldung</th>
+<th>Ursache</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Die KI hat kein verwendbares Skript zurückgegeben.</em></td>
+<td>Die Antwort enthielt überhaupt kein Skript.</td>
+</tr>
+<tr>
+<td><em>Die KI hat ein unvollständiges Skript zurückgegeben.</em></td>
+<td>Das Ergebnis hat den größten Teil des Programms verloren oder enthält eine Auslassungsmarkierung wie „Rest unverändert“</td>
+</tr>
+<tr>
+<td><em>Die KI hat das Dokument außerhalb seiner Skriptschritte geändert.</em></td>
+<td>Eine Schrittvereinheitlichung hat einen Teil des Pipeline-Gerüsts neu geschrieben.</td>
+</tr>
+<tr>
+<td><em>Das Ergebnis ist kein gültiges … Dokument.</em></td>
+<td>Eine Plattformkonvertierung hat das angeforderte Zielformat nicht erreicht</td>
+</tr>
+</tbody>
+</table>
+<p>In jedem Fall bleibt der Ausschnitt unberührt. In der Regel reicht ein erneuter Start mit einem stärkeren Modell oder mit der Profilauswahl im Vorschaufenster aus.</p>
+<footer><a href="input-hardening.html">← Eingabe-Härtung</a><a href="../features/connections.html">Verbindungen →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#wo-es-erscheint">Wo es erscheint</a><a href="#zielsprachen">Zielsprachen</a><a href="#orchestrierungsformate">Orchestrierungsformate</a><a href="#was-erkannt-wird">Was erkannt wird</a><a href="#wenn-ein-ergebnis-abgelehnt-wird">Wenn ein Ergebnis abgelehnt wird</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

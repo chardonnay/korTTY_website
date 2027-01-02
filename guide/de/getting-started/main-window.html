@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Übersicht des Hauptfensters · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="getting-started/main-window.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="installation.html">Installation</a>
+
+<a class="" href="building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="current" href="main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../features/connections.html">Verbindungen</a>
+
+<a class="" href="../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Erste Schritte</small>
+<h1 id="ubersicht-des-hauptfensters">Übersicht des Hauptfensters<a class="headerlink" href="#ubersicht-des-hauptfensters" title="Permanent link">&para;</a></h1>
+<p><img alt="Main window layout" src="../assets/diagrams/mainwindow-layout.svg" /></p>
+<p>Ein neues korTTY-Fenster: die anpassbare Symbolleistenleiste, der Terminalbereich (wo Sitzungs-Tabblätter und optional das Dashboard erscheinen, sobald Sie sich verbinden) sowie die Statusleiste. Das folgende Diagramm zeigt dieselben Bereiche:</p>
+<p><img alt="korTTY architecture" src="../assets/diagrams/architecture.svg" /></p>
+<p>Das Hauptfenster von korTTY hat diese Bereiche:</p>
+<ul>
+<li><strong>Symbolleiste</strong> — direkte Aktionen gruppiert in Terminal, Tools und Einstellungen über der Menüleiste, mit einer separaten Zeile für Ihre gespeicherten Server- und Gruppenschaltflächen. Siehe <a href="#anpassung-der-symbolleiste">Anpassung der Symbolleiste</a>.</li>
+<li><strong>Menüleiste</strong> — standardmäßig in jedem neuen Fenster sichtbar. Klicken Sie mit der rechten Maustaste auf eine der Zeilen der Symbolleiste und wählen Sie <strong>Menüleiste ein/ausblenden</strong>, um sie für dieses Fenster anzuzeigen oder zu verbergen; das Kontrollkästchen zeigt den aktuellen Status wider. Sie können auch <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-l">L</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-l">L</kbd></span> auf macOS) verwenden. Die Sichtbarkeit ist eine Sitzungseinstellung und wird nicht gespeichert. Die Systemmenüleiste von macOS bleibt verfügbar. Die im Fenster angezeigten Menüs sind Datei · Bearbeiten · Verbindungen · Konfiguration · Werkzeuge · KI · Teamarbeit · Plugins · Ansicht · Hilfe. Alle Funktionen sind hier erreichbar und über <a href="../reference/keyboard-shortcuts.html">Tastenkürzel</a>, sowie über die <a href="../features/command-palette.html">Befehlsleiste</a> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> auf macOS) verfügbar, die jedes Menübefehl durch seinen Namen findet und ausführt, auch wenn die Menüleiste ausgeblendet ist. Dabei werden auch Befehle der rechten Maustaste im Terminal wie <strong>Puffer löschen</strong> ausgeführt, der Benutzer kann in einen der offenen Tabs wechseln, wobei die letzten genutzten Tabs zuerst angezeigt werden, eine Verbindung zu einer gespeicherten Verbindung hergestellt und ein beliebiges Snippet im Terminal ausgeführt werden. Nachdem ein geplanter Eintrag aktiv ist, erscheint ein dynamisches Menü mit dem Status des <strong>JobScheduler</strong> direkt nach <em>Hilfe</em>. Während ein <a href="../reference/settings/translation.html">Anleitungsübersetzung</a> ausgeführt wird, bleibt ein Fortschrittsindikator (Stab, Prozent und verbleibende Zeit) am rechten Ende der Menüleistenspalte sichtbar, selbst wenn die Menüleiste selbst ausgeblendet ist.</li>
+<li><strong>Tab-Leiste</strong> — jede SSH/Mosh-Sitzung läuft in ihrem eigenen Tab, benannt nach ihrer Verbindung, nach dem <a href="../features/terminal.html#titel-aus-der-shell">Titel, den ihre Shell setzt</a>, oder nach einem Namen, den Sie dem Tab mit <strong>Tab umbenennen</strong> geben. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-t">T</kbd></span> öffnet die Schnellverbindung für einen neuen Tab; <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> / <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> wechseln zwischen Tabs, in der Reihenfolge der Tab-Leiste oder, wenn Sie es in den <a href="../reference/settings/window.html#tabs">Fenster-Einstellungen</a> einschalten, in der Reihenfolge ihrer letzten Nutzung, und <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-1">1</kbd></span> bis <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-8">8</kbd></span> springen zum ersten bis achten Tab, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-9">9</kbd></span> zum letzten (<span class="keys"><kbd class="key-command">Cmd</kbd></span> auf macOS). Ein farbiger Punkt vor dem Titel eines Tabs und ein Rahmen in derselben Farbe um sein Terminal zeigen die <a href="../features/connections.html#tab-farbe">Tab-Farbe</a> seiner Verbindung oder der <a href="../features/security.html#umgebungen-und-tab-farben">Umgebung</a> seiner Anmeldeinformationen; der Rahmen lässt sich in den <a href="../reference/settings/window.html#tabs">Fenster-Einstellungen</a> ausschalten. Ein bernsteinfarbenes Fork-Symbol hinter dem Titel markiert einen Tab, dessen Eingabe an andere Bereiche geht, über <a href="../features/terminal.html#multi-exec">Multi-Exec</a> oder den <a href="../features/terminal.html#broadcast-modus">Broadcast-Modus</a>; sein Tooltip sagt, über welches von beiden. Mit aktivierter Option <strong>Tool-Fenster als Tabs öffnen</strong> (<a href="../reference/settings/window.html">Fenster-Einstellungen</a>) werden Verwaltungstools wie Snippets, der JobScheduler oder der KI-Manager ebenfalls als Tabs in dem Fenster geöffnet, dessen Menü Sie benutzt haben — anstatt separate Fenster zu öffnen. Der <a href="../features/snippets.html">Snippet-Manager</a> zeigt die von Ihnen bearbeiteten Snippets als eigene Tabs innerhalb seines eigenen Tabs.</li>
+<li><strong>Dashboard</strong> (umschalten <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-d">D</kbd></span>) – ein Seitenbereich, der jede offene Verbindung mit Statuspunkten, Protokollabzeichen und KI-Agent-Abzeichen auflistet. Siehe <a href="#dashboard">Armaturenbrett</a> unten.</li>
+<li><strong>Dateibrowser</strong> (<strong>Ansicht → Dateibrowser ▸ Links anzeigen / Rechts anzeigen</strong>) – ein andockbarer lokaler Dateimanager mit Navigationssymbolleiste, Pfadleiste, Filter, Typsymbolen und einem Ordner-/Datei-/Auswahlzähler. Beim nächsten Start werden Seite, Breite, Status der versteckten Datei und letztes Verzeichnis wiederhergestellt. Siehe <a href="../features/file-browser.html">Dateibrowser</a>.</li>
+<li><strong>Live-Journal-Panel</strong> (<strong>Ansehen → Live-Journal</strong>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span>) — das aktive Tab ist ausgeführt <a href="../features/session-journal.html#das-live-journal-panel">Sitzungsprotokoll</a> wie seine volle Protokoll-Seite, angepflanzt und in Echtzeit aktualisiert; Seiten- und Breite werden beim nächsten Start wiederhergestellt.</li>
+<li><strong>Coding-Agents Panel</strong> (<strong>Ansehen → Coding-Agents</strong>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-g">G</kbd></span>) — hängt an der linken oder rechten Seite des Terminalbereichs an und listet jeden Coding-Agents auf, der in einem beliebigen korTTY-Fenster erkannt wurde. Sie zeigt sich und versteckt sich bei Agentenerkennung, sofern <strong>Automatisch die Coding-Agents-Seitenleiste anzeigen und verbergen</strong> nicht deaktiviert ist, und behält ihre letzte Seite und Breite bei. Siehe <a href="../features/coding-agents.html#das-coding-agents-panel">Coding-Agents</a>.</li>
+<li><strong>Terminalbereich</strong> — das aktive Terminal, mit optionaler geteilten Ansicht und Broadcast-Eingabe.</li>
+<li>
+<p><strong>Statusleiste</strong> — Verbindungsstatus, Host/IP, aktives Protokoll, Countdown für temporäre SSH-Schlüssel und Verbindungsdauer. Die Verbindungsdauer erscheint in Stunden und Minuten (<code>02:35</code>). Ab 24 Stunden kommt die Anzahl der Tage hinzu (<code>1d 00:00</code>). Solange Bereiche an <a href="../features/terminal.html#multi-exec">Multi-Exec</a> teilnehmen, zeigt ein bernsteinfarbener Chip in jedem Fenster die Anzahl der Bereiche, Tabs und Fenster an. Mit <strong>Beenden</strong> stoppen Sie Multi-Exec in allen Fenstern.</p>
+</li>
+<li>
+<p><strong><a href="../features/antivirus.html">Virenschutz</a></strong> – Klicken Sie in der Statusleiste auf den Scanstatus, um einen Scanner einzurichten oder Ihre Einstellungen zu überprüfen.</p>
+</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Nur Terminal-Vollbild</p>
+<p>Drücken Sie <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span> (oder <strong>Ansicht → Nur Terminal-Vollbild</strong>), um das gesamte korTTY-Fenster – Menüs, Registerkarten und Statusleiste inklusive – in seiner vorherigen Fenstergröße und zentriert auf einem leeren Vollbildhintergrund anzuzeigen, sodass der Desktop und andere Fenster nicht mehr um Aufmerksamkeit konkurrieren. <strong>Ansicht → Terminal-Bildlaufleisten im Vollbildmodus ausblenden</strong> entfernt auch die Bildlaufleisten. Ein transparenter Terminalhintergrund wird undurchsichtig, während der Vollbildmodus aktiv ist, und kehrt beim Verlassen auf die gespeicherte Ebene zurück. Drücken Sie erneut <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span>, um die Wiederherstellung durchzuführen.</p>
+<p>Die Umgebung um das Fenster ist immer rein schwarz, unabhängig vom Design des Anwendungsprogramms oder dem Terminalthema. Dies ist ideal für OLED-Anzeigen.</p>
+</div>
+<h2 id="anpassung-der-symbolleiste">Anpassung der Symbolleiste<a class="headerlink" href="#anpassung-der-symbolleiste" title="Permanent link">&para;</a></h2>
+<p>Die Icon-Aktionsleiste ist standardmäßig sichtbar, auch wenn Sie eine Konfiguration aktualisieren, die noch keine Leisten-Einstellungen hat. Ihre ursprünglichen Vektor-Icons verwenden themenfarbige Konturen mit kleinen farbigen Details, sodass sie in hellen und dunklen Designs erkennbar bleiben. <strong>Ansicht → Icon-Aktionsleiste</strong> und <strong>Ansicht → Verbindungsleiste</strong> zeigen die beiden Reihen unabhängig voneinander an oder verbergen sie. Die gleichen Schalter und <strong>Menüleiste ein/ausblenden</strong> sind verfügbar, wenn Sie mit der rechten Maustaste auf eine der Reihen klicken. Wenn die Menüleiste ausgeblendet ist, klicken Sie mit der rechten Maustaste auf die Statusleiste, um eine der Leisten wiederherzustellen. Beide Sichtbarkeitseinstellungen und die Schaltflächenplatzierung werden über Fenster hinweg geteilt und bleiben auch nach Neustarts erhalten. Ältere Konfigurationen behalten ihre vorherige Sichtbarkeit für beide Reihen, bis Sie sie separat ändern.</p>
+<p>Die erste Zeile gruppiert <strong>Neuer Tab</strong> und <strong>Neue lokale Shell</strong> unter Terminal; Connection-Manager, SFTP, Snippet-Manager, Sitzungsjournale, Logdatei-Manager, KI-Manager, JobScheduler und Videoverwaltung unter Werkzeuge; und Schriftart, Farben, Tastatur, Logs, Fenster, Terminal und KI-Tastenkürzel unter Einstellungen, in dieser Reihenfolge. Die Schaltfläche für globale Einstellungen ist im Anpassungskatalog verfügbar, aber nicht im Standardlayout enthalten. <strong>Neuer Tab</strong> öffnet die Schnellverbindung. <strong>Neue lokale Shell</strong> startet sofort einen Tab mit dem bestehenden Plattform-Standard-Shell-Präset. Die Hinweise nennen jede Aktion und den derzeitigen Tastenkürzel, falls vorhanden. Schaltflächen, die nicht passen, bleiben über die Toolbar-Überlaufmenü erreichbar. Die Größe der Toolbar-Icons (px) kann von 16 bis 64 in <a href="../reference/settings/window.html">Globale Einstellungen → Fenster</a> eingestellt werden; der Standardwert beträgt 24, und das Speichern aktualisiert sowohl die beiden Zeilen als auch den Anpassungskatalog in allen Fenstern.</p>
+<p>Auf Windows mit installiertem Git for Windows bietet der Katalog auch <strong>Neue Git Bash</strong> im Terminal-Bereich an. Sein Symbol ist das Terminal von <strong>Neue lokale Shell</strong> mit dem Prompt in Orange, der Farbe des Git-Logos, und die Schaltfläche öffnet sofort Git Bash in einem neuen Tab. Ohne Git Bash wird die Schaltfläche nicht angeboten.</p>
+<p>Ziehen Sie den rechten Rand von Terminal, Werkzeuge oder Einstellungen, um die Anzahl der sichtbaren Symbole zu bestimmen. Ein Doppelklick auf die Trennlinie stellt die automatische Breite dieser Gruppe wieder her. Der Doppelpfeil (») öffnet die übrigen Aktionen. korTTY merkt sich die Breite jeder Gruppe für alle Fenster und nach einem Neustart. Bei Platzmangel rutschen Gruppen in die nächste Zeile. Während der Anpassung der Symbolleiste erhalten die Gruppen automatisch ihre volle Breite, damit Sie die Ablageziele erreichen.</p>
+<p>Auf Windows verfügt der Terminalbereich des Standardlayouts ebenfalls über die Schaltflächen <strong>Neue PowerShell</strong> und <strong>Neue Eingabeaufforderung</strong>, direkt nach der Schaltfläche <strong>Neue lokale Shell</strong>. Beide Schaltflächen haben ihr eigenes Symbol. PowerShell zeigt einen blauen Prompt in einem schrägen Rahmen. Die Eingabeaufforderung zeigt <code>C:\</code> in einem Konsolenfenster.</p>
+<p>Klicken Sie unter Windows mit der rechten Maustaste auf <strong>Neue lokale Shell</strong>, <strong>Neue PowerShell</strong>, <strong>Neue Eingabeaufforderung</strong> oder <strong>Neue Git Bash</strong> und wählen Sie <strong>Als Administrator ausführen</strong>, um die jeweilige Shell nach Bestätigung der Windows-Benutzerkontensteuerung direkt in einem korTTY-Tab mit erhöhten Rechten zu öffnen. Der Tab ist als Administratorsitzung gekennzeichnet.</p>
+<p>Ein gespeichertes Symbolleistenlayout unter Windows erhält beide Schaltflächen einmal, nach <strong>Neue lokale Shell</strong>, oder am Anfang der Symbolleiste, wenn Terminal keine Schaltflächen hat. Die von Ihnen bereits platzierten Schaltflächen bleiben an ihrer Stelle, und das spätere Entfernen wird gespeichert.</p>
+<p>Unter Linux und macOS finden Sie <strong>Neue PowerShell</strong> unter <strong>Icon-Leiste anpassen … → Aktionen</strong>, wenn korTTY eine ausführbare Datei <code>pwsh</code> im <code>PATH</code> oder in einem Standardverzeichnis wie <code>/bin</code>, <code>/usr/local/bin</code> oder <code>/opt/homebrew/bin</code> findet. Fügen Sie die Schaltfläche zur Icon-Leiste hinzu, um PowerShell in einem neuen lokalen Tab zu starten.</p>
+<p>Wenn zum ersten Mal eine ältere gespeicherte Toolbar-Layout geladen wird, fügt korTTY automatisch die Schaltfläche für den Logdatei-Manager nach den Sitzungsjournalen in Werkzeuge hinzu oder am Ende von Werkzeuge, falls Sitzungsjournale nicht vorhanden sind. Bestehende Schaltflächen, Trennungen, ihre Reihenfolge sowie die Sichtbarkeit der beiden Zeilen werden erhalten. Eine bereits platzierte Schaltfläche für den Logdatei-Manager bleibt an ihrem Platz, ohne eine doppelte zu erstellen. Nach dieser Migration wird die Entfernung der Schaltfläche durch Anpassung gespeichert. Auf dieselbe Weise wird die Schaltfläche für den Connection-Manager einmalig am Anfang von Werkzeuge hinzugefügt oder als neue Gruppe Werkzeuge am Ende, falls das Layout keine enthält; eine bereits platzierte Schaltfläche für den Connection-Manager bleibt an ihrem Platz, und eine spätere Entfernung wird ebenfalls gespeichert.</p>
+<p>Wählen Sie <strong>Ansehen → Einsteiger-Werkzeugleiste</strong>, um die Aktionstoolbar auf Terminalanwendungen, den Verbindungs-Manager und SFTP zu beschränken. Die gespeicherten Verbindungsknopfzeichen bleiben nach ihrer bestehenden Vorliebe sichtbar. Schalten Sie das Modus ab, um Ihre personalisierte Anordnung zurückzubekommen.</p>
+<p>Rechtsklicken Sie die Symbolleiste und wählen <strong>Icon-Leiste anpassen…</strong>. Beide Zeilen erscheinen als bearbeitbare Ziele, einschließlich einer von Ihnen ausgeblendeten Zeile, und ein Katalog öffnet sich darunter, gefiltert nach dem Namen, den Sie in dessen Suchfeld eingeben, mit Platz für mindestens zwei vollständige Button-Zeilen, einschließlich umgebrochener Beschriftungen. Katalog-Buttons brechen bei Leerzeichen oder Bindestrichen um und vergrößern sich für Wörter, die sonst abgeschnitten würden. Das Beenden oder Abbrechen der Anpassung stellt jede Zeile auf ihre gespeicherte Sichtbarkeit zurück. Wählen Sie <strong>Aktionen</strong>, <strong>Einstellungen</strong> oder <strong>Verbindungen</strong> in seiner Kategorienliste. Klicken Sie einen Katalog-Button, um ihn seinem Standardbereich hinzuzufügen, oder ziehen Sie ihn an die gewünschte Position. Die Kategorie Einstellungen bietet einen Shortcut für jeden Haupt-Tab der Globalen Einstellungen. <strong>Verbindung hinzufügen</strong> öffnet die Kategorie Verbindungen, gefüllt aus dem Connection-Manager. <strong>Trenner</strong> fügt einen verschiebbaren Teiler hinzu.</p>
+<p>Fügen Sie <strong>Sitzungsprozesse…</strong> aus dem Katalog <strong>Aktionen</strong> hinzu, um die <a href="../features/session-isolation.html#ssh-sitzungen-in-einem-session-worker">Liste der Sitzungsprozesse</a> direkt über die Icon-Leiste zu öffnen.</p>
+<p>Ziehen Sie einen vorhandenen Button, um ihn zu verschieben. Klicken oder rechtsklicken Sie darauf für <strong>Button entfernen</strong>, <strong>Nach links verschieben</strong>, <strong>Nach rechts verschieben</strong> und <strong>In Bereich verschieben</strong>. Mit einem bearbeitbaren Button fokussiert, bewegt <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-left">Left</kbd></span> / <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-right">Right</kbd></span> ihn und <span class="keys"><kbd class="key-delete">Del</kbd></span> oder <span class="keys"><kbd class="key-backspace">Backspace</kbd></span> entfernt ihn. Aktionen können zwischen den drei Aufgabenbereichen verschoben werden; gespeicherte Server- und Gruppen-Buttons bleiben in der Verbindungszeile. In diesem Modus startet das Klicken eines Ziel-Buttons niemals seine Aktion oder eine Verbindung.</p>
+<p><strong>Fertig</strong> speichert das bearbeitete Layout. <strong>Abbrechen</strong> verwirft es. <strong>Standard</strong> stellt das Standard-Layout in der Bearbeitungsansicht wieder her, sodass es noch abgebrochen werden kann. Eine bewusst leere Konfiguration bleibt leer und bietet <strong>Icon-Leiste anpassen…</strong>. Während <strong>Ansicht → Verbindungsleiste</strong> aktiviert ist, die Verbindungszeile aber noch keine Server oder Gruppen enthält, zeigt sie eine <strong>Verbindung hinzufügen</strong>-Schaltfläche, die die Anpassung mit dem Verbindungs-Katalog öffnet; die Zeile ist während der Anpassung immer verfügbar.</p>
+<p>Server-Schaltflächen zeigen den gespeicherten Verbindungsnamen an und verbinden sich über den bestehenden Anmeldefluss. Gruppen-Schaltflächen zeigen den vollständigen Gruppenpfad an und öffnen nur deren direkte Mitglieder, jeweils einen Tab; sie schließen keine Untergruppen ein. Bestehende Richtlinienbeschränkungen bleiben durchgesetzt. Wie bei der Gruppenaktion von Schnellverbindung werden passwortauthentifizierte Gruppenteilnehmer ohne gespeichertes Passwort mit einer Meldung übersprungen. Das Umbenennen einer Gruppe im Connection-Manager aktualisiert die Toolbar-Verweise. Gelöschte oder nicht verfügbare Ziele bleiben deaktiviert und können beim Anpassen entfernt oder ersetzt werden. Die Toolbar-Einstellungen speichern Verweise, niemals Kopien von Passwörtern oder Schlüsseln.</p>
+<h2 id="dashboard">Dashboard<a class="headerlink" href="#dashboard" title="Permanent link">&para;</a></h2>
+<p>Schalten Sie das Dashboard mit <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-d">D</kbd></span> oder <strong>Ansicht → Dashboard anzeigen</strong> um. Es wird auf der linken Seite eingeschoben, passt seine Breite an den längsten Eintrag an und folgt den Farben des aktiven App-Designs.</p>
+<p>Die Kopfzeile zeigt das Paneltitel mit zwei Schaltflächen: ein Auf-/Zuklapp-Schalter (klappt alles zu, solange ein Knoten geöffnet ist, andernfalls klappt alles auf) und eine Aktualisierungs-Schaltfläche. Darunter werden die Verbindungen als Baum organisiert:</p>
+<ul>
+<li><strong>Hauptfenster</strong> – der Stammknoten mit einer aktiven/Gesamtsitzungsanzahl.</li>
+<li><strong>Umgebungen</strong> – Verbindungen, deren gespeicherte Anmeldeinformationen eine Umgebung haben (z. B. <em>Produktion</em> oder <em>Test</em>), werden unter einem Umgebungsknoten geclustert; Anschlüsse ohne einen befinden sich direkt unter dem Hauptfenster.</li>
+<li><strong>Gruppen</strong> – Registerkarten, die einer Verbindungsgruppe zugewiesen sind, werden unter ihrem Gruppenknoten angezeigt. Durch das Speichern einer geänderten Gruppe im Connection-Manager werden geöffnete Registerkarten sofort aktualisiert.</li>
+</ul>
+<p>Baumlinien verbinden Sitzungen mit ihrer Gruppe oder Umgebung. Die aktive Sitzung ist hervorgehoben und hat eine Schließen-Schaltfläche. Jede Verbindungszeile zeigt einen Statuspunkt, den Servernamen und das Protokoll (<code>ssh</code>, <code>mosh</code> oder <code>local</code>). Ein gefüllter grüner Punkt steht für eine aktive Verbindung, ein gefüllter roter für einen unerwarteten Abbruch, auch bei einer Mosh-Netzwerkunterbrechung. Ein leerer Kreis kennzeichnet eine regulär beendete Sitzung. Terminals mit laufenden KI-Agenten zeigen dieselben Symbole ✋/⚡/⏸/✓ wie in den anderen Ansichten. Wenn Sie den Mauszeiger über die Zeile bewegen, sehen Sie <code>user@host</code> und den Verbindungsstatus. Ein Doppelklick oder <span class="keys"><kbd class="key-enter">Enter</kbd></span> aktiviert den zugehörigen Tab.</p>
+<p>Rechtsklick auf eine Verbindung für <strong>Fokussieren</strong>, <strong>Duplizieren</strong>, <strong>Neu verbinden</strong>, <strong>SFTP-Client...</strong> (nur verbundene Sitzungen) und <strong>Schließen</strong>. <strong>Schließen</strong> fragt zuerst, wie der Schließen-Button des Tabs, wenn die Sitzung geteilte Bereiche hat oder ein Befehl noch läuft. <strong>Multi-Exec: Alle Bereiche dieses Tabs einbeziehen</strong> in einer Verbindungszeile und <strong>Multi-Exec: Diesen Bereich einbeziehen</strong> in der Zeile eines einzelnen Bereichs eines geteilten Tabs lassen diese Bereiche von jedem Fenster aus an <a href="../features/terminal.html#multi-exec">Multi-Exec</a> teilnehmen, ohne zu ihnen zu wechseln; das Häkchen zeigt, ob sie teilnehmen, und ein bernsteinfarbenes Fork-Symbol markiert ihre Zeilen. Ein Fußzeilenbereich zeigt einen laufenden „verbunden von insgesamt“-Zähler, und ein leeres Panel zeigt einen Platzhalter, bis die erste Sitzung geöffnet wird.</p>
+<h2 id="macos-dock-menu">macOS Dock-Menü<a class="headerlink" href="#macos-dock-menu" title="Permanent link">&para;</a></h2>
+<p>Klicken Sie unter macOS mit der rechten Maustaste (oder bei gedrückter Ctrl-Taste) auf das korTTY-Symbol im Dock, um schnelle Aktionen auszuführen, ohne zur App wechseln zu müssen. Sie gelten für das aktuelle (fokussierte) Fenster und öffnen zuerst eines, wenn keines geöffnet ist:</p>
+<ul>
+<li><strong>Neues Fenster</strong></li>
+<li><strong>Neuer Tab im aktuellen Fenster</strong></li>
+<li><strong>Verbindungen verwalten…</strong> (Connection-Manager)</li>
+<li><strong>Projekt öffnen…</strong></li>
+<li><strong>Anleitung</strong> (die In-App-Anleitung)</li>
+<li><strong>Über korTTY</strong></li>
+</ul>
+<p>Siehe die <a href="../reference/menu.html">Menüreferenz</a> für jeden Menüpunkt und die <a href="../reference/keyboard-shortcuts.html">Referenz zu Tastaturkürzeln</a> für die vollständige Liste der Beschleuniger.</p>
+<footer><a href="first-launch.html">← Erster Start – Master-Passwort</a><a href="../reference/menu.html">Menüreferenz →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#anpassung-der-symbolleiste">Anpassung der Symbolleiste</a><a href="#dashboard">Dashboard</a><a href="#macos-dock-menu">macOS Dock-Menü</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/main.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

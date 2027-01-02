@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Erster Start – Master-Passwort · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="getting-started/first-launch.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="installation.html">Installation</a>
+
+<a class="" href="building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="current" href="first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../features/connections.html">Verbindungen</a>
+
+<a class="" href="../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Erste Schritte</small>
+<h1 id="erster-start-master-passwort">Erster Start – Master-Passwort<a class="headerlink" href="#erster-start-master-passwort" title="Permanent link">&para;</a></h1>
+<p>Beim ersten Start fordert korTTY Sie auf, ein <strong>Master-Passwort</strong> zu erstellen. Dieses Passwort verschlüsselt alle gespeicherten Verbindungspasswörter, SSH-Schlüsselpassphrasen und Anmeldeinformationen mit <strong>AES-256-GCM</strong>.</p>
+<ol>
+<li>Geben Sie ein Passwort ein (mindestens 6 Zeichen). Der Feldrand wird <strong>grün</strong>, wenn er lang genug ist, und <strong>rot</strong>, wenn er zu kurz ist; Ein Stärkeindikator bewertet die Qualität. Bei einem schwachen oder gebräuchlichen Passwort wird eine Warnung angezeigt, es kann jedoch weiterhin verwendet werden, wenn Sie es bestätigen.</li>
+<li>Bestätigen Sie das Passwort.</li>
+<li>Lassen Sie die Option <strong>Anonyme Nutzungsstatistiken teilen</strong> aktiviert, um korTTY zu verbessern, oder deaktivieren Sie das Kontrollkästchen, wenn Sie lieber nichts teilen möchten. Es ist vorab ausgewählt, aber Sie haben die Wahl, bevor Sie es bestätigen – was erfasst wird, ist vollständig anonym und DSGVO-konform, und die Einstellung kann jederzeit unter <strong>Einstellungen → Datenschutz</strong> geändert werden. Die Schaltfläche <strong>?</strong> öffnet <a href="../about/anonymous-data.html">Anonyme Daten zur Anwendungsoptimierung</a>. Eine Organisationsrichtlinie, die Telemetrie verbietet, sperrt das Kontrollkästchen und lässt es leer.</li>
+<li>Klicken Sie auf <strong>Setup</strong>.</li>
+</ol>
+<p>Mit dem <a href="../features/antivirus.html">Assistenten für den Virenschutz</a> können Sie einen installierten Scanner testen oder ClamAV einrichten. Wählen Sie <strong>Später erinnern</strong>, um beim nächsten Start zu entscheiden.</p>
+<p>Bei nachfolgenden Starts werden Sie aufgefordert, das Master-Passwort einzugeben, um Ihre verschlüsselten Daten zu entsperren.</p>
+<div class="admonition warning">
+<p class="admonition-title">Deaktivieren der Eingabeaufforderung</p>
+<p><strong>Einstellungen → Sicherheit</strong> bietet zwei Möglichkeiten, den Prompt zu überspringen. Das Ausschalten von <strong>Master-Passwort beim Programmstart anfordern</strong> versteckt den Prompt und startet korTTY mit dem Tresor gesperrt: gespeicherte Passwörter und Schlüssel bleiben unzugänglich, bis Sie <strong>Konfiguration → Sicherheit → Tresor entsperren…</strong> wählen oder auf <strong>Tresor entsperren…</strong> in jeder "tresor gesperrt"-Nachricht klicken. <strong>Master-Passwort-Prompt beim Programmstart deaktivieren (Auto-Login)</strong> entsperrt den Tresor stattdessen automatisch aus einer Kopie Ihres Master-Passworts, die auf der Festplatte gespeichert ist. Diese Kopie wird nur mit einem Schlüssel verschlüsselt, der in korTTY eingebaut ist, nicht mit Ihrem Master-Passwort; sie schützt nur vor beiläufiger Offenlegung. Verwenden Sie diese Option ausschließlich für Ein-mal-Verwendung oder Testumgebungen. Siehe die <a href="../reference/settings/security.html">Sicherheitseinstellungen</a> für Details, einschließlich unbemannter Erststarts, die den Setup-Dialog vollständig überspringen.</p>
+</div>
+<h2 id="was-ist-verschlusselt">Was ist verschlüsselt?<a class="headerlink" href="#was-ist-verschlusselt" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Daten</th>
+<th>Datei</th>
+<th>Schutz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verbindungspasswörter</td>
+<td><code>~/.kortty/connections.xml</code></td>
+<td>AES-256-GCM (vom Master-Passwort abgeleiteter Schlüssel)</td>
+</tr>
+<tr>
+<td>Gespeicherte Anmeldeinformationen</td>
+<td><code>~/.kortty/credentials.xml</code></td>
+<td>AES-256-GCM</td>
+</tr>
+<tr>
+<td>SSH-Schlüsselpassphrasen</td>
+<td><code>~/.kortty/ssh-keys.xml</code></td>
+<td>AES-256-GCM</td>
+</tr>
+<tr>
+<td>Master-Passwort</td>
+<td><code>~/.kortty/master.key</code></td>
+<td>Salted Hash (nur Verifizierung)</td>
+</tr>
+<tr>
+<td>Gespeichertes Master-Passwort (nur Auto-Login)</td>
+<td><code>~/.kortty/master.autounlock</code></td>
+<td>AES-256-GCM mit einem Schlüssel, der in korTTY eingebaut ist, nicht Ihr Master-Passwort; Besitzer-nur Dateiberechtigungen</td>
+</tr>
+<tr>
+<td>Terminalausgabe zur Wiederherstellung</td>
+<td><code>~/.kortty/session/scrollback/&lt;ref&gt;.enc</code></td>
+<td>AES-256-GCM mit dem Schlüssel des Master-Passworts. Bei entsperrtem Tresor sichert korTTY die neueste Ausgabe für den Fall eines Absturzes. Sie können sie auch nach regulärem Beenden behalten.</td>
+</tr>
+</tbody>
+</table>
+<p>Das vollständige Verschlüsselungs- und Sicherungsmodell finden Sie in der <a href="../features/connections.html">-Sicherheitsreferenz </a>.</p>
+<p><a class="md-button" href="main-window.html">Weiter: Übersicht über das Hauptfenster →</a></p>
+<footer><a href="building-packages.html">← KorTTY-Pakete erstellen</a><a href="main-window.html">Übersicht des Hauptfensters →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#was-ist-verschlusselt">Was ist verschlüsselt?</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/first-launch.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

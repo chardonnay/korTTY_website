@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../favicon.svg"><title>Fenster · korTTY</title>
+<link rel="stylesheet" href="../../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../../extra.css"><link rel="stylesheet" href="../../walkthrough.css"><link rel="stylesheet" href="../../favorites.css"></head>
+
+
+<body data-topic="reference/settings/window.html" data-root="../../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../../index.html" class="">Übersicht</a><a href="../../getting-started/installation.html">Erste Schritte</a><a href="../menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../../getting-started/installation.html">Installation</a>
+
+<a class="" href="../../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../menu.html">Menüreferenz</a>
+
+<a class="" href="../keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../architecture.html">Architektur</a>
+
+<a class="" href="../config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../control-api.html">Steuerungs-API</a>
+
+<a class="" href="../cli.html">Steuerungs-CLI</a>
+
+<details open><summary>Einstellungen</summary>
+<a class="" href="index.html">Einstellungsreferenz</a>
+
+<a class="" href="appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="colors.html">Farben</a>
+
+<a class="" href="terminal.html">Terminal</a>
+
+<a class="" href="messaging.html">Messaging</a>
+
+<a class="current" href="window.html">Fenster</a>
+
+<a class="" href="keyboard.html">Tastatur</a>
+
+<a class="" href="resources.html">Ressourcen</a>
+
+<a class="" href="logging.html">Protokollierung</a>
+
+<a class="" href="export.html">Exportieren</a>
+
+<a class="" href="backup.html">Sicherung</a>
+
+<a class="" href="updates.html">Aktualisierungen</a>
+
+<a class="" href="security.html">Sicherheit</a>
+
+<a class="" href="language.html">Sprache</a>
+
+<a class="" href="translation.html">Übersetzung</a>
+
+<a class="" href="video.html">Video</a>
+
+<a class="" href="ai.html">KI</a>
+
+<a class="" href="ai-skills.html">KI-Skills</a>
+
+<a class="" href="sftp.html">SFTP-Manager</a>
+
+<a class="" href="editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../../features/connections.html">Verbindungen</a>
+
+<a class="" href="../../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Einstellungen</small>
+<h1 id="fenster">Fenster<a class="headerlink" href="#fenster" title="Permanent link">&para;</a></h1>
+<p>Dieser Tab konfiguriert die Größe der Toolbar-Icons (px), das Verhalten der Fenstergeometrie, die Beibehaltung des Dashboard-Zustands, den Rahmen um das Terminal einer farbigen Verbindung, ob Terminal-Tabblätter den vom Shell gesetzten Titel übernehmen, die Reihenfolge, in der <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> Tabs wechselt, und was korTTY beim Start mit den Fenstern und Tabs tut, die zuvor geöffnet waren. Öffnen Sie über <strong>Konfiguration → Globale Einstellungen → Fenster</strong>; gespeichert in <code>~/.kortty/global-settings.xml</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Geben Sie</th>
+<th>ein Werte</th>
+<th>Standard</th>
+<th>Gespeichert als</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Größe der Toolbar-Icons (px):</td>
+<td>Schieberegler mit Live-Icon-Vorschau</td>
+<td>16–64 px</td>
+<td>24 px</td>
+<td><code>toolbarIconSize</code></td>
+</tr>
+<tr>
+<td>Fenstergeometrie merken</td>
+<td>umschalten</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>rememberWindowGeometry</code></td>
+</tr>
+<tr>
+<td>Dashboard-Status merken</td>
+<td>umschalten</td>
+<td>–</td>
+<td>Ein</td>
+<td><code>rememberDashboardState</code></td>
+</tr>
+<tr>
+<td>Toolfenster als Registerkarten öffnen</td>
+<td>umschalten</td>
+<td>–</td>
+<td>Aus</td>
+<td><code>openToolWindowsAsTabs</code></td>
+</tr>
+<tr>
+<td>Tabs in der Tab-Leiste gruppieren</td>
+<td>Schalter</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>tabGroupingEnabled</code></td>
+</tr>
+<tr>
+<td>Terminal in der Tab-Farbe seiner Verbindung umrahmen</td>
+<td>umschalten</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>connectionColorBorderEnabled</code></td>
+</tr>
+<tr>
+<td>Aktives Split-Terminal umrahmen</td>
+<td>Umschalten</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>splitPaneFocusRingEnabled</code></td>
+</tr>
+<tr>
+<td>Terminal-Tabs nach dem Titel benennen, den die Shell setzt</td>
+<td>umschalten</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>tabTitleFromShellEnabled</code></td>
+</tr>
+<tr>
+<td>Strg+Tab wechselt die Tabs in der Reihenfolge ihrer letzten Nutzung</td>
+<td>umschalten</td>
+<td>—</td>
+<td>Aus</td>
+<td><code>tabSwitchMostRecentFirst</code></td>
+</tr>
+<tr>
+<td>Beim Start:</td>
+<td>Auswahl</td>
+<td>Wiederherstellen der vorherigen Sitzung anbieten / Vorherige Sitzung automatisch wiederherstellen / Nichts tun</td>
+<td>Wiederherstellen der vorherigen Sitzung anbieten</td>
+<td><code>sessionRestoreMode</code> (<code>ask</code> / <code>auto</code> / <code>off</code>)</td>
+</tr>
+<tr>
+<td>Terminalausgabe nach regulärem Beenden behalten (verschlüsselt)</td>
+<td>Schalter</td>
+<td>—</td>
+<td>Ein</td>
+<td><code>sessionRestoreScrollback</code></td>
+</tr>
+<tr>
+<td>Ausgabezeilen pro Bereich:</td>
+<td>Nummer</td>
+<td>100–5000</td>
+<td>1000</td>
+<td><code>sessionRestoreScrollbackLines</code></td>
+</tr>
+<tr>
+<td>Feste Fenstergeometrie verwenden</td>
+<td>umschalten</td>
+<td>–</td>
+<td>Aus</td>
+<td><code>useFixedWindowGeometry</code></td>
+</tr>
+<tr>
+<td>Breite:</td>
+<td>Nummer</td>
+<td>400–4000</td>
+<td>–</td>
+<td><code>fixedWindowGeometry.width</code></td>
+</tr>
+<tr>
+<td>Höhe:</td>
+<td>Nummer</td>
+<td>300–3000</td>
+<td>–</td>
+<td><code>fixedWindowGeometry.height</code></td>
+</tr>
+<tr>
+<td>X Position:</td>
+<td>Nummer</td>
+<td>0–5000</td>
+<td>—</td>
+<td><code>fixedWindowGeometry.x</code></td>
+</tr>
+<tr>
+<td>Y-Position:</td>
+<td>Nummer</td>
+<td>0–3000</td>
+<td>–</td>
+<td><code>fixedWindowGeometry.y</code></td>
+</tr>
+</tbody>
+</table>
+<p>Wenn <strong>Fenstergeometrie merken</strong> aktiviert ist, speichert korTTY die Position und Größe jedes vom Benutzer veränderbaren Anwendungsfensters und benannten Dialogs separat. Beim erneuten Öffnen eines Fensters wird die für diesen Fenstertyp ausgewählte Geometrie wiederhergestellt. Wenn sein vorheriger Monitor nicht mehr angeschlossen ist, verschiebt korTTY das Fenster zurück auf einen verfügbaren Bildschirm, und ein Hauptfenster, das maximiert war, öffnet sich dort maximiert. Unter macOS werden die gespeicherten Grenzen eines Hauptfensters erneut angewendet, nachdem die native einheitliche Titelleiste bereit ist, sodass das System die wiederhergestellte Position beim Öffnen nicht verschieben kann. Eine geänderte Schriftartenskalierung der Benutzeroberfläche behält die gespeicherte Position bei, lässt das Fenster jedoch eine neue Größe berechnen, sodass übersetzte oder vergrößerte Beschriftungen weiterhin passen. Kurzlebige Bestätigungen und Fortschrittsmeldungen behalten ihre vom Inhalt abgeleitete Größe.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Wenn <strong>Feste Fenstergeometrie verwenden</strong> aktiviert ist, hat sie Vorrang vor <strong>Fenstergeometrie speichern</strong> für Hauptfenster des Terminals. Dialoge verwenden weiterhin ihre eigene gespeicherte Geometrie.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Die Einstellung <strong>Dashboard-Status merken</strong> behält bei, ob das Dashboard-Panel beim letzten Schließen der Anwendung geöffnet oder geschlossen war, und stellt diesen Status beim nächsten Start wieder her.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Mit <strong>Tool-Fenster als Tabs öffnen</strong> aktiviert, öffnen sich Verwaltungstools (Snippet-Manager, JobScheduler, KI-Manager, Gespeicherte Chats, Sitzungsjournale, Credential/GPG/SSH-Schlüsselverwaltung, Videoverwaltung, Teamwork-Einstellungen, Terminal-Effekte) als Tabs im Hauptfenster anstelle separater Fenster. Der Tab öffnet sich in dem Fenster, dessen Menü Sie benutzt haben; bei mehreren offenen Hauptfenstern sammelt jedes Fenster seine eigenen Tool-Tabs. Das erneute Öffnen eines Tools fokussiert den bereits vorhandenen Tab. Der Snippet-Manager hat einen Tab pro Hauptfenster und öffnet die von Ihnen bearbeiteten Snippets als Tabs innerhalb des Managers; ein aus einem anderen Ort geöffneter Snippet-Editor (z. B. der SFTP-Manager, der Dateibrowser oder das Terminal) sowie der Sitzungsjournal-Viewer öffnen jedes Mal einen neuen Hauptfenster-Tab, aber ein bereits geöffneter Snippet-Editor wird in den Vordergrund gebracht statt zweimal zu öffnen. Die Vollständige Code-Analyse ist ein Seitenpanel im Snippet-Editor, kein eigener Tab. Die Einstellung tritt beim nächsten Öffnen eines Tools in Kraft.</p>
+<p>Ein als Registerkarte gehostetes Werkzeug verfügt über keine separate Fenstergeometrie. Seine verfügbare Größe richtet sich nach dem Hauptfenster und seiner gespeicherten Hauptfenstergeometrie.</p>
+</div>
+<p><strong>Größe der Toolbar-Icons (px)</strong> ändert die Vektor-Icons in der Aktions-Toolbar, der Verbindungs-Toolbar und dem Anpassungskatalog. Bewegen Sie den Schieberegler, um das Beispiel-Icon und den Pixelwert sofort zu sehen; diese Vorschau ändert nicht den gespeicherten Wert. Speichern, um es sofort auf jedes geöffnete Fenster anzuwenden; es bleibt auch nach Neustarts erhalten. Bestehende Konfigurationen behalten die 24-px-Standardgröße bei. Die Toolbar und der Katalog passen ihre Schaltflächengrößen an und zeigen mindestens zwei vollständige Katalogzeilen sichtbar.</p>
+<h2 id="tabs">Tabs<a class="headerlink" href="#tabs" title="Permanent link">&para;</a></h2>
+<p><strong>Tabs in der Tab-Leiste gruppieren</strong> ordnet Sitzungen derselben Gruppe nebeneinander an. Eine Klammer darüber zeigt den Gruppennamen. Schalten Sie die Option aus, um die Klammern auszublenden und neue Tabs am Ende anzufügen. Sie können dieselbe Option auch per Rechtsklick auf die Tab-Leiste umschalten. Das Kontextmenü speichert die Auswahl sofort für alle Fenster. Im <a href="../../getting-started/main-window.html#dashboard">Dashboard</a> bleiben die gespeicherten Gruppen sichtbar.</p>
+<p><strong>Terminal in der Tab-Farbe seiner Verbindung umrahmen</strong> zeichnet einen 3 Pixel breiten Rahmen um das Terminal jedes Tabs, dessen Verbindung eine <a href="../../features/connections.html#tab-farbe">Tab-Farbe</a> hat, zusätzlich zum farbigen Punkt auf dem Tab, sodass ein Produktionsserver genau dort auffällt, wo Sie tippen. Der Rahmen umschließt den gesamten Tab-Inhalt — alle geteilten Bereiche und die Statusleisten darunter —, und Verbindungen ohne Tab-Farbe erhalten nie einen. Ein geteilter Bereich, der zu einer Verbindung geöffnet wurde, deren Tab-Farbe von der des Tabs abweicht, erhält an seinem Rand einen Rahmen in seiner eigenen Farbe, der die Größe seines Terminals nicht ändert (siehe <a href="../../features/connections.html#tab-farbe">Tab-Farbe</a>). Schalten Sie die Option aus, um nur den Punkt zu behalten; damit verschwinden auch die Rahmen der Bereiche. Die Änderung gilt für die offenen Tabs aller Fenster, sobald Sie speichern.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Der Rahmen belegt auf jeder Seite des Terminals 3 Pixel. Das Ein- oder Ausschalten ändert daher die Größe der offenen Terminals jeder farbigen Verbindung, und das Zuweisen oder Entfernen einer Tab-Farbe ändert die Größe der Terminals dieser Verbindung: Die Gegenseite erhält die neue Größe, und Vollbildprogramme wie <code>vim</code>, <code>htop</code> oder <code>less</code> zeichnen sich neu.</p>
+</div>
+<p><strong>Aktives Split-Terminal umrahmen</strong> zeigt den <a href="../../features/terminal.html#vorgange-aufteilen">Fokusring</a> in einem Tab mit zwei oder mehr Split-Panes: ein blauer Ring um das Pane, in das Sie tippen, und ein dunklerer Ring um das Pane, auf dem die Menübefehle wirken, während die Tastatur woanders ist. Schalten Sie es aus, um beide Ringe zu entfernen; das aktive Pane wird dann nur noch durch den Cursor angezeigt. Der Ring verändert nie die Größe eines Terminals, und das Abschalten lässt die Rahmen in der Tab-Farbe einer Verbindung unverändert. Die Änderung gilt für die offenen Tabs aller Fenster, sobald Sie speichern.</p>
+<p><strong>Terminal-Tabs nach dem Titel benennen, den die Shell setzt</strong> lässt einen Terminal-Tab statt des Verbindungsnamens den Titel anzeigen, den die Shell oder ein anderes Programm darin mit der Escape-Sequenz OSC 0 oder OSC 2 setzt, etwa <code>user@host: directory</code>; ein Tab mit geteilten Bereichen zeigt den Titel seines fokussierten Bereichs. Ein Name, den Sie einem Tab mit <a href="../../features/terminal.html#arbeiten-mit-tabs">Tab umbenennen</a> gegeben haben, hat weiterhin Vorrang. Diesen Titel bestimmt der Server, daher wird er von Steuer- und Bidi-Zeichen bereinigt, auf 80 Zeichen gekürzt und ändert nie die Tab-Farbe; wenn Sie auf einen solchen Tab zeigen, sehen Sie die Verbindung, zu der er gehört. Schalten Sie die Option aus, um auf jedem Tab die Verbindungsnamen zu behalten. Die Änderung gilt für die offenen Tabs aller Fenster, sobald Sie speichern. Siehe <a href="../../features/terminal.html#titel-aus-der-shell">Titel aus der Shell</a>.</p>
+<p><strong>Strg+Tab wechselt die Tabs in der Reihenfolge ihrer letzten Nutzung</strong> ändert, was <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> und <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> tun (<span class="keys"><kbd class="key-control">Ctrl</kbd></span> auch unter macOS). Ist die Option aus, gehen sie zum nächsten bzw. vorherigen Tab der Tab-Leiste. Ist sie an, springt <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> zu dem Tab zurück, den Sie vor dem aktuellen benutzt haben, sodass ein Tastendruck zwischen Ihren beiden zuletzt benutzten Tabs wechselt. Halten Sie <span class="keys"><kbd class="key-control">Ctrl</kbd></span> gedrückt und drücken Sie erneut <span class="keys"><kbd class="key-tab">Tab</kbd></span>, um weiter durch die Tabs zurückzugehen, vom zuletzt bis zum am längsten nicht benutzten, nehmen Sie <span class="keys"><kbd class="key-shift">Shift</kbd></span> hinzu, um in die andere Richtung zu gehen, und lassen Sie <span class="keys"><kbd class="key-control">Ctrl</kbd></span> beim gewünschten Tab los; <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> allein beginnt bei dem Tab, den Sie am längsten nicht benutzt haben. Nur der Tab, bei dem Sie anhalten, zählt als benutzt, sodass die Tabs, die Sie unterwegs passieren, ihren Platz in der Reihenfolge behalten. Eine andere Taste, die Auswahl eines Tabs mit der Maus oder der Wechsel in ein anderes Fenster beendet das Durchblättern ebenfalls bei dem erreichten Tab, und die gedrückte Taste wirkt dann auf diesen Tab. Es ist dieselbe Reihenfolge, in der die <a href="../../features/command-palette.html#tabs-wechseln">Befehlspalette</a> die Tabs auflistet: Sie gilt, solange das Fenster besteht, und wird nie gespeichert. Die Änderung gilt für alle Fenster, sobald Sie speichern; auch <strong>Nächster Tab</strong> und <strong>Vorheriger Tab</strong> der Palette folgen ihr.</p>
+<h2 id="sitzungswiederherstellung">Sitzungswiederherstellung<a class="headerlink" href="#sitzungswiederherstellung" title="Permanent link">&para;</a></h2>
+<p><strong>Beim Start:</strong> legt fest, was korTTY mit den Fenstern und Tabs macht, die vor diesem Start geöffnet waren und die es während des Betriebs im <a href="../../features/projects.html#vorherige-sitzung">Sitzungs-Snapshot</a> aufbewahrt:</p>
+<ul>
+<li><strong>Wiederherstellen der vorherigen Sitzung anbieten</strong> (der Standard) zeigt über der Statuszeile des Fensters eine Leiste mit <strong>Wiederherstellen</strong> und <strong>Verwerfen</strong>, zum Beispiel <em>Fenster und Tabs von vor diesem Start wiederherstellen? Fenster: 2, Tabs: 6</em>. Sie blockiert das Fenster nie, und nichts öffnet sich, bevor Sie <strong>Wiederherstellen</strong> wählen.</li>
+<li><strong>Vorherige Sitzung automatisch wiederherstellen</strong> öffnet sie von selbst wieder, sobald kein Dialog offen ist, damit die Fragen, die ihre Verbindungen stellen können, nie über einem anderen Dialog erscheinen; bleibt ein Dialog eine Minute lang offen, bietet korTTY sie stattdessen in der Leiste an.</li>
+<li><strong>Nichts tun</strong> zeigt beim Start nichts an.</li>
+</ul>
+<p><em>Datei → Vorherige Sitzung wiederherstellen</em> öffnet die vorherige Sitzung in jedem Modus. In beiden Fällen öffnen sich die Tabs ohne Nachfrage: Ein Tab, der ein Passwort, einen neuen temporären SSH-Schlüssel oder den gesperrten Tresor braucht, wartet in der <a href="../../features/projects.html#tabs-die-auf-sie-warten">Wiederherstellungsleiste</a>. Endet korTTY innerhalb einer Minute nach einer Wiederherstellung unerwartet, bietet der nächste Start die Sitzung an, statt sie automatisch wiederherzustellen, sodass eine Sitzung, die korTTY abstürzen lässt, das nicht bei jedem Start tun kann. Ein fehlender oder unbekannter Wert in <code>global-settings.xml</code> bedeutet <strong>Wiederherstellen der vorherigen Sitzung anbieten</strong>, sodass eine beschädigte Datei nie von selbst Verbindungen öffnet. Ihre Organisation kann den Modus mit dem Schlüssel <code>session-restore</code> ihrer <a href="../enterprise-policy.html#ruleterminal">Unternehmensrichtlinie</a> festlegen; das Auswahlfeld ist dann mit dem Hinweis „Verwaltet von Ihrer Organisation“ gesperrt. Die Einstellung wird beim nächsten Start wirksam. Siehe <a href="../../features/projects.html#beim-start">Beim Start</a>.</p>
+<p>Bei entsperrtem Tresor sichert korTTY die Terminalausgabe automatisch für den Fall eines Absturzes. Mit <strong>Terminalausgabe nach regulärem Beenden behalten (verschlüsselt)</strong> bleibt der Puffer auch beim regulären Beenden erhalten. <strong>Ausgabezeilen pro Bereich</strong> gilt in beiden Fällen. Ihre Organisation kann beides über die <a href="../enterprise-policy.html#ruleterminal">Unternehmensrichtlinie</a> deaktivieren. Siehe <a href="../../features/projects.html#die-ausgabe-wiederherstellen">Ausgabe wiederherstellen</a>.</p>
+<footer><a href="messaging.html">← Messaging</a><a href="keyboard.html">Tastatur →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#tabs">Tabs</a><a href="#sitzungswiederherstellung">Sitzungswiederherstellung</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../../index-data.js" defer></script><script src="../../app.js" defer></script>
+<script defer src="../../favorites.js"></script>
+<script defer src="../../assets/ui/flows.js"></script>
+
+
+<script src="../../walkthrough.js" defer></script><script src="../../zoom.js" defer></script></body></html>

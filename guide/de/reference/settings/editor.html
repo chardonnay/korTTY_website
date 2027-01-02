@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../favicon.svg"><title>Editor · korTTY</title>
+<link rel="stylesheet" href="../../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../../extra.css"><link rel="stylesheet" href="../../walkthrough.css"><link rel="stylesheet" href="../../favorites.css"></head>
+
+
+<body data-topic="reference/settings/editor.html" data-root="../../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../../index.html" class="">Übersicht</a><a href="../../getting-started/installation.html">Erste Schritte</a><a href="../menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../../getting-started/installation.html">Installation</a>
+
+<a class="" href="../../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../menu.html">Menüreferenz</a>
+
+<a class="" href="../keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../architecture.html">Architektur</a>
+
+<a class="" href="../config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../control-api.html">Steuerungs-API</a>
+
+<a class="" href="../cli.html">Steuerungs-CLI</a>
+
+<details open><summary>Einstellungen</summary>
+<a class="" href="index.html">Einstellungsreferenz</a>
+
+<a class="" href="appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="colors.html">Farben</a>
+
+<a class="" href="terminal.html">Terminal</a>
+
+<a class="" href="messaging.html">Messaging</a>
+
+<a class="" href="window.html">Fenster</a>
+
+<a class="" href="keyboard.html">Tastatur</a>
+
+<a class="" href="resources.html">Ressourcen</a>
+
+<a class="" href="logging.html">Protokollierung</a>
+
+<a class="" href="export.html">Exportieren</a>
+
+<a class="" href="backup.html">Sicherung</a>
+
+<a class="" href="updates.html">Aktualisierungen</a>
+
+<a class="" href="security.html">Sicherheit</a>
+
+<a class="" href="language.html">Sprache</a>
+
+<a class="" href="translation.html">Übersetzung</a>
+
+<a class="" href="video.html">Video</a>
+
+<a class="" href="ai.html">KI</a>
+
+<a class="" href="ai-skills.html">KI-Skills</a>
+
+<a class="" href="sftp.html">SFTP-Manager</a>
+
+<a class="current" href="editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../../features/connections.html">Verbindungen</a>
+
+<a class="" href="../../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Einstellungen</small>
+<h1 id="editor">Editor<a class="headerlink" href="#editor" title="Permanent link">&para;</a></h1>
+<p>Cursordarstellung für die Dateieditor-Registerkarten von korTTY. Öffnen über <strong>Konfiguration → Globale Einstellungen → Editor</strong>; in <code>~/.kortty/global-settings.xml</code> gespeichert.</p>
+<table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Typ</th>
+<th>Werte</th>
+<th>Standard</th>
+<th>Gespeichert als</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cursorstil</td>
+<td>Dropdown-Liste</td>
+<td>BLOCK, ZEILE, UNTERstrich</td>
+<td>BLOCK</td>
+<td><code>editorCursorStyle</code></td>
+</tr>
+<tr>
+<td>Cursorfarbe</td>
+<td>Farbe</td>
+<td>–</td>
+<td><code>#FF0000</code></td>
+<td><code>editorCursorColor</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Cursor-Stile</p>
+<p><strong>BLOCK</strong> ist ein breiter Cursor (2 px), <strong>LINE</strong> eine dünne vertikale Linie (1 px), <strong>UNDERSCORE</strong> eine mittlere Breite (1,5 px).</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Alles andere wird vererbt</p>
+<p>Der Editor verwendet dieselbe Schriftfamilie, Schriftgröße sowie dieselben Vordergrund- und Hintergrundfarben wie Terminals, sodass diese auf dem konfiguriert werden <a href="appearance.html">Aussehen</a> Und <a href="colors.html">Farben</a> Tabs statt hier. Der <a href="snippet-editor/index.html">Snippet-Editor</a> Tab kann sie für Snippet-Fenster überschreiben.</p>
+</div>
+<footer><a href="sftp.html">← SFTP-Manager</a><a href="snippet-editor/index.html">Snippet-Editor →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../../index-data.js" defer></script><script src="../../app.js" defer></script>
+<script defer src="../../favorites.js"></script>
+<script defer src="../../assets/ui/flows.js"></script>
+
+
+<script src="../../walkthrough.js" defer></script><script src="../../zoom.js" defer></script></body></html>

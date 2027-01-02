@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Sprachen und dynamische Übersetzung · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/i18n.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="current" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="sprachen-und-dynamische-ubersetzung">Sprachen und dynamische Übersetzung<a class="headerlink" href="#sprachen-und-dynamische-ubersetzung" title="Permanent link">&para;</a></h1>
+<p>KorTTY unterstützt acht integrierte Sprachen und kann über Übersetzungs-APIs Übersetzungen für jede weitere Sprache generieren, sodass Sie die Schnittstelle in Ihrer bevorzugten Sprache verwenden können.</p>
+<h2 id="eingebaute-sprachen">Eingebaute Sprachen<a class="headerlink" href="#eingebaute-sprachen" title="Permanent link">&para;</a></h2>
+<p>KorTTY enthält vollständige Übersetzungen für die folgenden Sprachen:</p>
+<ul>
+<li>Englisch (Standard)</li>
+<li>Deutsch</li>
+<li>Italienisch</li>
+<li>Spanisch</li>
+<li>Portugiesisch</li>
+<li>Französisch</li>
+<li>Kroatisch</li>
+<li>Niederländisch</li>
+</ul>
+<p>Die Anwendung erkennt beim ersten Start automatisch Ihre Systemsprache und lädt die passende Übersetzung, falls verfügbar. Wenn Ihre Systemsprache nicht in der integrierten Liste enthalten ist, wird Englisch als Ersatz verwendet.</p>
+<h2 id="sprache-andern">Sprache ändern<a class="headerlink" href="#sprache-andern" title="Permanent link">&para;</a></h2>
+<p>So wechseln Sie zu einer anderen integrierten Sprache:</p>
+<ol>
+<li>Öffnen Sie <strong>Einstellungen → Sprache</strong></li>
+<li>Wählen Sie im Dropdown-Menü die gewünschte Sprache aus</li>
+<li>Starten Sie die Anwendung neu, damit die Änderung wirksam wird</li>
+</ol>
+<p>So verwenden Sie automatisch Ihre Systemsprache:</p>
+<ul>
+<li>Wählen Sie <strong>Automatische Erkennung (Systemsprache)</strong> in <strong>Einstellungen → Sprache</strong></li>
+<li>Die Anwendung erkennt beim Start Ihr Systemgebietsschema</li>
+</ul>
+<h2 id="dynamische-ubersetzung-zusatzliche-sprachen">Dynamische Übersetzung (zusätzliche Sprachen)<a class="headerlink" href="#dynamische-ubersetzung-zusatzliche-sprachen" title="Permanent link">&para;</a></h2>
+<p>Sie können Sprachdateien für jede Sprache generieren, die von einer Übersetzungs-API unterstützt wird. Dadurch kann KorTTY seine Benutzeroberfläche in Sprachen anzeigen, die über die acht integrierten Optionen hinausgehen.</p>
+<h3 id="ubersetzungsanbieter">Übersetzungsanbieter<a class="headerlink" href="#ubersetzungsanbieter" title="Permanent link">&para;</a></h3>
+<p>KorTTY unterstützt die folgenden Übersetzungsdienste:</p>
+<table>
+<thead>
+<tr>
+<th>Anbieter</th>
+<th>API-Schlüssel erforderlich</th>
+<th>verwendete API</th>
+<th>Hinweise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Translate</td>
+<td>Ja</td>
+<td>Cloud Translation v2 (Basic)</td>
+<td>Standard, allgemein verfügbar; ein einfacher API-Schlüssel reicht aus</td>
+</tr>
+<tr>
+<td>DeepL</td>
+<td>Ja</td>
+<td>DeepL API v2</td>
+<td>Hochwertige Übersetzungen; Kostenlose und Pro-Endpunkte werden automatisch ausgewählt</td>
+</tr>
+<tr>
+<td>LibreTranslate</td>
+<td>Optional</td>
+<td>LibreTranslate <code>/translate</code></td>
+<td>Optional für öffentliche Instanzen; Selbst gehostete Option verfügbar</td>
+</tr>
+<tr>
+<td>Microsoft Translator</td>
+<td>Ja</td>
+<td>Azure AI Translator v3.0</td>
+<td>Übersetzungen auf Unternehmensniveau</td>
+</tr>
+<tr>
+<td>Yandex</td>
+<td>Ja</td>
+<td>Yandex Cloud Translate v2</td>
+<td>Benötigt einen <strong>Dienstkonto-API-Schlüssel</strong> von Yandex Cloud, nicht den veralteten v1.5-Schlüssel</td>
+</tr>
+<tr>
+<td>Lokales KI-Textprofil</td>
+<td>Nein, das Profil bringt seinen eigenen Endpunkt und seine eigenen Anmeldeinformationen</td>
+<td>Das <strong>KI-Profil</strong> ausgewählt daneben</td>
+<td>Übersetzt über ein KI-Profil, zum Beispiel ein lokales Modell, statt einer Übersetzungs-API. Siehe <a href="../reference/settings/translation.html#local-translation">Lokale Übersetzung</a>.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Yandex-Schlüssel, die von einer früheren korTTY-Version gespeichert wurden</p>
+<p>Yandex stellt die Ausgabe von Schlüsseln für die alte Translate API v1.5 ein und schaltet die kostenlosen Schlüssel ab
+bereits ausgestellt, sodass kein verfügbarer v1.5-Schlüssel mehr authentifiziert werden kann. korTTY spricht jetzt mit dem
+Stattdessen Yandex Cloud Translate v2-Endpunkt und ein v1.5-Schlüssel, der in einer früheren korTTY-Version gespeichert ist
+wird nicht funktionieren: Erstellen Sie ein Dienstkonto in der Yandex Cloud-Konsole und geben Sie es ein
+<code>ai.translate.user</code>-Rolle, geben Sie einen API-Schlüssel dafür aus und fügen Sie diesen Schlüssel ein
+<strong>Einstellungen → Übersetzung</strong>. Wenn Sie auch das Feld <strong>API-URL</strong> mit der alten ausgefüllt haben
+<code>translate.yandex.net/api/v1.5/...</code>-Adresse, löschen Sie sie – korTTY ignoriert diese Adresse und protokolliert a
+Warnung, bis Sie es tun.</p>
+</div>
+<h3 id="erzeugen-einer-ubersetzung">Erzeugen einer Übersetzung<a class="headerlink" href="#erzeugen-einer-ubersetzung" title="Permanent link">&para;</a></h3>
+<p>So erstellen Sie Übersetzungen für eine neue Sprache:</p>
+<ol>
+<li>Öffnen <strong>Einstellungen → Übersetzung</strong></li>
+<li>Erstellen Sie ein <a href="../reference/settings/translation.html#translation-profiles">Übersetzungsprofil</a> mit <strong>Einrichten…</strong> (eine Übersetzungsschnittstelle mit ihrem Schlüssel, oder eines Ihrer KI-Profile) und lassen Sie den Assistenten es testen; der Schlüssel wird verschlüsselt mit Ihrem Master-Passwort gespeichert.</li>
+<li>Klicken Sie auf <strong>Jetzt übersetzen…</strong>, aktivieren Sie <strong>Interface strings</strong>, wählen Sie die <strong>Zielsprache</strong> und das Profil.</li>
+<li>Optionally click <strong>Dauer abschätzen</strong> to see how long the run will take</li>
+<li>Klicken Sie auf <strong>Starten</strong>; das Dialogfeld zeigt den Fortschritt an und bietet <strong>Pause</strong> sowie <strong>Abbrechen</strong></li>
+</ol>
+<p>Die generierte Sprachdatei wird unter <code>~/.kortty/i18n/messages_XX.properties</code> gespeichert, wobei <code>XX</code> der aus zwei Buchstaben bestehende Sprachcode ist. Starten Sie die Anwendung nach der Generierung neu, um die neue Sprache unter <strong>Einstellungen → Sprache</strong> verfügbar zu machen.</p>
+<p>Bei deutscher Benutzeroberfläche zeigen die interaktiven Anleitungen Dialoge und Schritte auf Deutsch. Für alle anderen Sprachen bleiben die Anleitungen auf Englisch, auch wenn Sie das übrige Anleitung übersetzen. Die Anleitungen funktionieren offline.</p>
+<p>Der gleiche Assistent übersetzt auch die eingebaute Anleitung in die gewählte Sprache, wenn Sie <strong>Eingebaute Anleitung</strong> aktivieren, sodass <strong>Hilfe → Eingebaute Anleitung</strong> und dessen Suche in dieser Sprache gelesen werden können. Dieser Vorgang läuft im Hintergrund und kann pausiert oder abgebrochen werden; siehe <a href="../reference/settings/translation.html#anleitung-ubersetzen">Anleitungsübersetzung</a>.</p>
+<h3 id="nach-app-upgrades">Nach App-Upgrades<a class="headerlink" href="#nach-app-upgrades" title="Permanent link">&para;</a></h3>
+<p>Wenn KorTTY auf eine neue Version aktualisiert wird, werden zuvor generierte Sprachdateien automatisch als veraltet erkannt, wenn sie mit einer älteren App-Version erstellt wurden. Unter <strong>Einstellungen → Übersetzung</strong> wird ein Hinweis angezeigt, der angibt, welche Sprachen aktualisiert werden müssen.</p>
+<p>So aktualisieren Sie alle veralteten Sprachdateien nach einem Upgrade:</p>
+<ol>
+<li>Öffnen <strong>Einstellungen → Übersetzung</strong></li>
+<li>Klicken Sie auf <strong>Veraltet neu generieren</strong></li>
+<li>Alle generierten Sprachen werden neu übersetzt, um neue oder geänderte Schlüssel aus der neuen Version einzuschließen</li>
+</ol>
+<p>Die Neugenerierung ist nicht dringend: Bis Sie dies tun, greift jede nach der Generierung Ihrer Datei hinzugefügte Zeichenfolge auf die gepackte Übersetzung für diese Sprache zurück oder auf Englisch, wenn die Sprache keine gepackte Datei liefert. Sie sehen eine übersetzte oder englische Bezeichnung, niemals einen rohen Schlüsselnamen.</p>
+<h3 id="speicher-und-persistenz">Speicher und Persistenz<a class="headerlink" href="#speicher-und-persistenz" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Erzeugte Sprachdateien werden in gespeichert <code>~/.kortty/i18n/</code></li>
+<li>Jede Datei ist eine Standard-Java-Eigenschaftendatei (messages_XX.properties).</li>
+<li>Dateien bleiben bei Anwendungsneustarts und -aktualisierungen bestehen</li>
+<li>Generierte Sprachdateien sind nicht Teil verschlüsselter Backups (siehe <a href="backup.html#inhalt-der-sicherungsdatei">Backup-Dateiinhalte</a>); auf einem anderen Computer, kopieren Sie <code>~/.kortty/i18n/</code> oder generieren Sie die Dateien erneut</li>
+</ul>
+<h2 id="wie-es-funktioniert">Wie es funktioniert<a class="headerlink" href="#wie-es-funktioniert" title="Permanent link">&para;</a></h2>
+<p>Das Internationalisierungssystem von KorTTY basiert auf einer Ressourcenbündelarchitektur:</p>
+<ul>
+<li><strong>Basissprache</strong>: Englische Zeichenfolgen werden in <code>i18n/messages.properties</code> definiert, das mit der Anwendung gebündelt ist</li>
+<li><strong>Integrierte Sprachen</strong>: Vorübersetzte Eigenschaftendateien werden mit der Anwendung gepackt</li>
+<li><strong>Dynamische Sprachen</strong>: Generierte Eigenschaftendateien werden beim Start von <code>~/.kortty/i18n/</code> geladen</li>
+<li><strong>Platzhaltererhaltung</strong>: Übersetzungs-APIs bewahren parametrisierte Platzhalter wie <code>{0}</code>, <code>{1}</code> und <code>${variable}</code> während der Übersetzung</li>
+<li><strong>Lookup-Fallback</strong>: Zuerst wird eine Datei in <code>~/.kortty/i18n/</code> konsultiert, dann die gepackte Datei für dieselbe Sprache und dann das englische Basispaket – sodass ein Schlüssel, der in der generierten Datei fehlt, trotzdem aufgelöst wird</li>
+</ul>
+<p>Die <code>LanguageManager</code>-Klasse erkennt verfügbare Gebietsschemas sowohl aus integrierten Übersetzungen als auch aus dynamisch generierten Dateien, sodass Sie beide Typen nahtlos kombinieren können.</p>
+<h2 id="plattform-gebietsschemaerkennung">Plattform-Gebietsschemaerkennung<a class="headerlink" href="#plattform-gebietsschemaerkennung" title="Permanent link">&para;</a></h2>
+<p>KorTTY verwendet die Gebietsschemaeinstellungen Ihres Betriebssystems als Standard, wenn die automatische Erkennung aktiviert ist. Die Spracherkennung funktioniert plattformübergreifend:</p>
+<ul>
+<li><strong>macOS</strong>: Liest die Systemsprache aus den Systemeinstellungen</li>
+<li><strong>Windows</strong>: Verwendet Windows-Spracheinstellungen</li>
+<li><strong>Linux</strong>: Berücksichtigt die Umgebungsvariable <code>LANG</code> und die Systemgebietsschemaeinstellungen</li>
+</ul>
+<p>Wenn die Primärsprache Ihres Systems nicht in der integrierten oder generierten Liste enthalten ist, wird automatisch Englisch ausgewählt.</p>
+<h2 id="tipps-fur-die-ubersetzungsqualitat">Tipps für die Übersetzungsqualität<a class="headerlink" href="#tipps-fur-die-ubersetzungsqualitat" title="Permanent link">&para;</a></h2>
+<div class="admonition tip">
+<p class="admonition-title">Übersetzungsergebnisse optimieren</p>
+<ul>
+<li><strong>Kurzere Stücke</strong>: Übersetzungs-APIs funktionieren am besten mit moderat großen Zeichenketten; KorTTY sendet die Zeichenketten in Chargen, deren Größe vom Anbieter abhängt, zum Beispiel 30 Zeichenketten für Google Translate und 25 für LibreTranslate</li>
+<li><strong>Platzhaltersicherheit</strong>: Platzhalter (<code>{0}</code>, <code>${var}</code>) werden während der Übersetzung automatisch geschützt und nie geändert</li>
+<li><strong>Test nach der Generierung</strong>: Überprüfen Sie nach dem Generieren einer neuen Sprache die Schnittstelle auf umständliche Formulierungen und erwägen Sie eine Anpassung der API-Anbieter, wenn die Qualität nicht ausreicht</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">LibreTranslate Eigenbetrieb</p>
+<p>Wenn Sie eine selbstgehostete LibreTranslate-Instanz ausführen, können Sie KorTTY darauf verweisen, indem Sie die benutzerdefinierte API-URL in den Übersetzungseinstellungen eingeben. Dadurch werden API-Schlüsselabhängigkeiten vermieden und Ihre Daten bleiben lokal.</p>
+</div>
+<h2 id="fehlerbehebung">Fehlerbehebung<a class="headerlink" href="#fehlerbehebung" title="Permanent link">&para;</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">API-Verbindungsprobleme</p>
+<p>Wenn <strong>API-Verbindung testen</strong> fehlschlägt, überprüfen Sie Folgendes:
+- Ihr API-Schlüssel ist korrekt und gültig
+- Der Dienst des API-Anbieters weist keine Ausfälle auf
+- Ihr Netzwerk kann den API-Endpunkt erreichen
+- Stellen Sie bei benutzerdefinierten URLs sicher, dass der Endpunkt erreichbar ist und ausgeführt wird</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Fehlende Sprachen nach dem Upgrade</p>
+<p>Wenn eine generierte Sprachdatei nach dem Upgrade von KorTTY verschwindet:
+- Überprüfen Sie, ob die Datei unter noch vorhanden ist <code>~/.kortty/i18n/messages_XX.properties</code>
+- Stellen Sie sicher, dass die in der Datei aufgezeichnete App-Version mit der aktuellen App-Version übereinstimmt
+- Generieren Sie die Sprache bei Bedarf neu, indem Sie <strong>Einstellungen → Übersetzung → Veraltete Sprache neu generieren</strong> verwenden</p>
+</div>
+<footer><a href="coding-agents.html">← Coding-Agents</a><a href="../about/release-notes.html">Versionshinweise →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#eingebaute-sprachen">Eingebaute Sprachen</a><a href="#sprache-andern">Sprache ändern</a><a href="#dynamische-ubersetzung-zusatzliche-sprachen">Dynamische Übersetzung (zusätzliche Sprachen)</a><a href="#wie-es-funktioniert">Wie es funktioniert</a><a href="#plattform-gebietsschemaerkennung">Plattform-Gebietsschemaerkennung</a><a href="#tipps-fur-die-ubersetzungsqualitat">Tipps für die Übersetzungsqualität</a><a href="#fehlerbehebung">Fehlerbehebung</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/i18n.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

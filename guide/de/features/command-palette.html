@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Befehlspalette · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/command-palette.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="current" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="befehlspalette">Befehlspalette<a class="headerlink" href="#befehlspalette" title="Permanent link">&para;</a></h1>
+<p>Die Befehlspalette findet jeden Befehl der Menüs des Hauptfensters und führt ihn aus, wenn Sie ein paar Buchstaben seines Namens eingeben, sodass Sie weder die Maus brauchen noch wissen müssen, wo der Befehl in den Menüs steht. Sie führt außerdem die Rechtsklick-Befehle des Terminals aus, in dem Sie sich befinden, etwa <strong>Puffer löschen</strong> oder <strong>Neu verbinden</strong>, wechselt zu jedem offenen Tab, die zuletzt benutzten zuerst, einschließlich der Terminal-Tabs Ihrer anderen korTTY-Fenster, öffnet einen Tab für jede gespeicherte oder per Teamwork geteilte Verbindung und führt jedes Snippet des <a href="snippets.html">Snippet-Managers</a> im Terminal aus. Sie erreicht jeden Menübefehl auch bei ausgeblendeter Menüleiste und im Nur-Terminal-Vollbildmodus.</p>
+<h2 id="palette-offnen">Palette öffnen<a class="headerlink" href="#palette-offnen" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Drücken Sie <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> unter macOS) oder wählen Sie <strong>Ansicht → Befehlspalette…</strong>. Dieselben Tasten schließen sie wieder.</li>
+<li>Die Tasten funktionieren in jedem Tab eines Hauptfensters, auch wenn ein Terminal, ein Snippet-Editor oder ein anderer Tool-Tab den Tastaturfokus hat, bei ausgeblendeter Menüleiste und im Nur-Terminal-Vollbildmodus. Ein Tool, das in einem eigenen Fenster statt als Tab geöffnet ist, hat keine Palette.</li>
+<li>Wählen Sie <strong>Ansicht → Snippet-Palette…</strong>, um sie mit bereits eingegebenem <code>$</code> zu öffnen, sodass sie nur die Snippets auflistet (siehe <a href="#snippet-palette">Snippet-Palette</a>).</li>
+<li>Unter Windows und Linux behält korTTY <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> für sich, sodass die Tastenkombination das Programm im Terminal nicht erreicht, während ein einfaches <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-p">P</kbd></span> (der vorherige Befehl in bash) weiterhin die Shell erreicht. Kombinationen mit <span class="keys"><kbd class="key-alt-graph">AltGr</kbd></span>, die als <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd></span> ankommen, bleiben ebenfalls unberührt.</li>
+</ul>
+<p>Die Palette öffnet sich oben im Fenster mit einem leeren Suchfeld. Wenn unter macOS noch die Menüleiste eines Fensters angezeigt wird, das Sie geschlossen haben, öffnet <strong>Ansicht → Befehlspalette…</strong> die Palette im vordersten offenen Fenster.</p>
+<h2 id="befehl-finden">Befehl finden<a class="headerlink" href="#befehl-finden" title="Permanent link">&para;</a></h2>
+<p>Geben Sie einen Teil des Befehlsnamens ein. Die Buchstaben müssen in dieser Reihenfolge vorkommen, aber nicht direkt nebeneinander, und die Groß- und Kleinschreibung spielt keine Rolle, sodass <code>nfen</code> <strong>Neues Fenster</strong> findet. Jede Zeile zeigt:</p>
+<ul>
+<li>ein <strong>Befehl</strong>-Badge;</li>
+<li>den Namen des Befehls, wie ihn sein Menü anzeigt, gefolgt von seinem Menüpfad in Grau, zum Beispiel <strong>Links andocken</strong> Ansicht › Live-Journal;</li>
+<li>ein Häkchen, wenn der Befehl eine aktivierte Einstellung ist, etwa <strong>Dashboard anzeigen</strong>;</li>
+<li>sein Tastaturkürzel, falls er eines hat, auch eines, das Sie selbst unter <a href="../reference/settings/keyboard.html">Einstellungen → Tastatur</a> gewählt haben.</li>
+</ul>
+<p>Der Menüpfad wird ebenfalls durchsucht, wodurch gleichnamige Befehle unterscheidbar bleiben: <code>journal links</code> findet <strong>Ansicht › Live-Journal › Links andocken</strong>, und <code>datei links</code> findet <strong>Ansicht › Dateibrowser › Links anzeigen</strong>. Ein Treffer im Namen rangiert vor einem Treffer im Pfad, und unter gleich guten Treffern kommen die zuletzt gewählten Befehle zuerst.</p>
+<p>Ohne Eingabe listet die Palette die zuletzt gewählten Befehle und Verbindungen auf, bis zu acht und die neuesten zuerst, dann die <a href="#tabs-wechseln">offenen Tabs</a> und dann alle Befehle, Menü für Menü. Andere Verbindungen erscheinen erst, wenn Sie tippen. <a href="#snippets-ausfuhren">Snippets</a> erscheinen nie, bevor Sie tippen, auch nicht die zuletzt ausgeführten, denn ein Snippet führt einen Befehl im Terminal aus. Neben den Menübefehlen bietet sie <strong>Nächster Tab</strong> und <strong>Vorheriger Tab</strong>, die wie <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> und <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> die Tabs wechseln, sowie die <a href="#terminal-und-tab-befehle">Terminal- und Tab-Befehle</a>.</p>
+<p>Als erstes Zeichen eingegeben, beschränkt ein Filterzeichen die Liste auf eine Art von Zeilen: <code>&gt;</code> listet nur Befehle, <code>#</code> nur Tabs, <code>@</code> nur Verbindungen und <code>$</code> nur Snippets, sodass <code>&gt;schließen</code> die Befehle zum Schließen findet, aber keinen Tab, dessen Name „schließen“ enthält. Die Zeile unter der Liste nennt diese Zeichen.</p>
+<p>Die Liste der zuletzt gewählten Einträge besteht, bis korTTY beendet wird; alle Fenster teilen sie, und sie wird nie gespeichert. Was Sie in die Palette eingeben, wird weder protokolliert noch irgendwohin gesendet.</p>
+<h2 id="terminal-und-tab-befehle">Terminal- und Tab-Befehle<a class="headerlink" href="#terminal-und-tab-befehle" title="Permanent link">&para;</a></h2>
+<p>Die Palette bietet außerdem die Befehle der Rechtsklickmenüs des Terminals und des Tabs an, die es in der Menüleiste nicht gibt. Sie wirken auf den Terminal-Tab, in dem Sie sich befinden, die Terminalbefehle auf dessen fokussierten Bereich, also den, in den Ihre Eingabe geht und den <strong>Bearbeiten → Suchen…</strong> durchsucht:</p>
+<table>
+<thead>
+<tr>
+<th>Befehl</th>
+<th>Graues Detail</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Puffer löschen</strong></td>
+<td>Terminal</td>
+<td>Löscht den Scrollback und den Bildschirm des fokussierten Bereichs, behält aber die Prompt-Zeile bei, wie <strong>Puffer löschen</strong> im Rechtsklickmenü des Terminals. Während ein Vollbildprogramm wie <code>vim</code> oder <code>less</code> läuft, tut es nichts. Unter macOS zeigt die Zeile die eigene Taste des Terminals, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-k">K</kbd></span>.</td>
+</tr>
+<tr>
+<td><strong>Duplizieren</strong></td>
+<td>Tabs</td>
+<td>Öffnet eine Kopie des Tabs daneben und meldet sich an wie <strong>Duplizieren</strong> im Rechtsklickmenü des Tabs.</td>
+</tr>
+<tr>
+<td><strong>Neu verbinden</strong></td>
+<td>Tabs</td>
+<td>Verbindet den Tab erneut, wie <strong>Neu verbinden</strong> in seinem Rechtsklickmenü.</td>
+</tr>
+<tr>
+<td><strong>Auf Aktivität überwachen</strong></td>
+<td>Tabs</td>
+<td>Überwacht den Tab auf neue Ausgabe nach einer Ruhephase oder beendet die Überwachung, wie der Eintrag in seinem Rechtsklickmenü; die Zeile zeigt ein Häkchen, solange der Tab überwacht wird. Siehe <a href="terminal-notifications.html#einen-tab-auf-aktivitat-oder-stille-uberwachen">Einen Tab auf Aktivität oder Stille überwachen</a>.</td>
+</tr>
+<tr>
+<td><strong>Auf Inaktivität überwachen</strong></td>
+<td>Tabs</td>
+<td>Überwacht den Tab darauf, dass seine Ausgabe aufhört, oder beendet die Überwachung, wie der Eintrag in seinem Rechtsklickmenü; die Zeile zeigt ein Häkchen, solange der Tab überwacht wird.</td>
+</tr>
+</tbody>
+</table>
+<p>In allen anderen Arten von Tabs, etwa einem Snippet-Editor, sind diese Zeilen ausgegraut. <strong>Suchen</strong> wird nicht ein zweites Mal aufgeführt: Geben Sie <code>suchen</code> für <strong>Bearbeiten → Suchen…</strong> ein, das die Suche des fokussierten Bereichs öffnet.</p>
+<p>Die Befehle für Bereiche stehen nicht in dieser Tabelle, weil die Menüleiste sie hat: Die Befehle von <em>Ansicht → Bereiche</em> und <em>Ansicht → Multi-Exec</em> sind Zeilen wie jeder andere Menübefehl, mit ihrem Menüpfad, ihrem Tastaturkürzel und ihrem Häkchen. Geben Sie <code>rechts teilen</code> für <strong>Rechts teilen</strong> Ansicht › Bereiche ein, das den fokussierten Bereich auf dessen eigenem Server teilt wie <strong>Rechts teilen (gleicher Server)</strong> im Rechtsklickmenü, mit demselben Fortschrittsdialog und derselben Prüfung der <a href="terminal.html#sicher-verbinden">Serverrichtlinie</a>, und die Tastatur in den neuen Bereich setzt. <strong>Unten teilen</strong>, <strong>Bereich teilen</strong>, <strong>Bereich schließen</strong>, die Fokusbefehle, <strong>Nächster Bereich</strong>, <strong>Vorheriger Bereich</strong>, <strong>Bereich maximieren</strong>, <strong>Broadcast an alle Bereiche dieses Tabs</strong> und die Befehle von <em>Multi-Exec</em> finden Sie auf dieselbe Weise, und sie tun genau das, was ihre Menüeinträge tun; eine Zeile ist ausgegraut, solange ihr Menüeintrag es ist, sodass die Befehle, die einen Bereich schließen, fokussieren oder maximieren, zwei oder mehr Bereiche brauchen. <strong>Bereich maximieren</strong>, der Broadcast-Befehl, <strong>Diesen Bereich einbeziehen</strong> und <strong>Alle Bereiche dieses Tabs einbeziehen</strong> zeigen ein Häkchen, solange sie eingeschaltet sind, und der <a href="terminal.html#broadcast-modus">Broadcast-Modus</a> lässt sich immer ausschalten, auch wenn nur noch ein Bereich übrig ist.</p>
+<h2 id="tabs-wechseln">Tabs wechseln<a class="headerlink" href="#tabs-wechseln" title="Permanent link">&para;</a></h2>
+<p>Jeder Tab des Fensters erscheint in einer Zeile mit der Kennzeichnung <strong>Tab</strong>. Er trägt denselben Namen wie in der Tab-Leiste: den mit <strong>Tab umbenennen</strong> vergebenen Namen, den von der Shell gesetzten Titel oder den Verbindungsnamen. Abzeichen und Verbindungsstatus entfallen. Bei Terminal-Tabs zeigt die graue Zusatzangabe das Ziel aus der gespeicherten Verbindung als <code>user@host</code> (bei einer lokalen Shell den Verbindungsnamen) sowie die Tab-Gruppe, zum Beispiel <strong>root@db-01 · Production</strong>. Programme im Terminal können den Titel ändern, doch die Zielangabe bleibt sichtbar. Ein langer Titel wird auf die halbe Zeilenbreite gekürzt.</p>
+<p>Die Tabs werden in der Reihenfolge aufgelistet, in der Sie sie zuletzt benutzt haben, der zuletzt benutzte zuerst, und wenn Sie tippen, behalten gleich gute Treffer diese Reihenfolge. Der Tab, in dem Sie sich befinden, steht am Ende und ist mit <strong>Aktueller Tab</strong> gekennzeichnet, sodass <code>#</code> und <span class="keys"><kbd class="key-enter">Enter</kbd></span> zu dem Tab zurückführen, den Sie davor benutzt haben. Ein Tab zählt als benutzt, wenn Sie ihn auswählen, mit der Maus, mit Tasten wie <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> oder <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-1">1</kbd></span> oder aus der Palette. Ist <a href="../reference/settings/window.html#tabs"><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span> in dieser Reihenfolge</a> eingeschaltet, zählt beim Durchblättern der Tabs, während Sie <span class="keys"><kbd class="key-control">Ctrl</kbd></span> gedrückt halten, nur der Tab, bei dem Sie anhalten. Wenn Sie mehrere Tabs auf einmal schließen, sie neu gruppieren oder einen Tab an eine andere Stelle ziehen, zählt nur der danach angezeigte Tab, nicht die Tabs, über die die Auswahl dabei hinweggeht. Die Reihenfolge gilt, solange das Fenster besteht, und wird nie gespeichert.</p>
+<p>Danach folgen die Terminal-Tabs Ihrer anderen korTTY-Fenster, die Tabs jedes Fensters in der Reihenfolge, in der sie dort benutzt wurden, mit der Nummer des Fensters vor dem Detail, etwa <strong>Fenster 2 · admin@web-01</strong>; die Nummer eines Fensters ist seine Position unter den offenen Fenstern, in der Reihenfolge, in der sie geöffnet wurden. Wenn Sie einen solchen Tab wählen, kommt sein Fenster nach vorne, wird wiederhergestellt, falls es minimiert ist, und der Tab wird dort ausgewählt. Andere Arten von Tabs der anderen Fenster, etwa Editoren oder KI-Ergebnisse, werden nicht aufgeführt.</p>
+<h2 id="verbinden">Verbinden<a class="headerlink" href="#verbinden" title="Permanent link">&para;</a></h2>
+<p>Jede im <a href="connections.html#connection-manager">Connection-Manager</a> gespeicherte Verbindung ist eine Zeile mit einem <strong>Verbindung</strong>-Badge und heißt so, wie der Connection-Manager sie nennt. Das graue Detail nennt, wohin sie verbindet, als <code>user@host</code> (<strong>Lokale Shell</strong> bei einer lokalen Shell), sowie ihre Gruppe, zum Beispiel <strong>postgres@db-01.example.org · Produktion</strong>; eine Verbindung ohne eigenen Namen zeigt dort nur ihre Gruppe, weil ihr Name bereits <code>user@host</code> ist. Das Detail zeigt nie ein Passwort, gespeicherte Anmeldeinformationen oder einen SSH-Schlüssel.</p>
+<p>Wenn die Richtlinie Ihrer Organisation <a href="teamwork.html">Teamwork</a> erlaubt, folgen die mit Ihnen geteilten Verbindungen, mit <strong>Geteilt (Teamwork)</strong> vor dem Detail. Ihre Namen stammen aus einer Datei, die jemand anderes schreibt, deshalb nennen ihre Zeilen immer auch <code>user@host</code>, selbst wenn der Name wie eine Adresse aussieht, und ein langer Name wird nach der halben Zeilenbreite abgeschnitten, damit das Detail sichtbar bleibt. Teamwork-Verbindungen, die Sie auf diesem Computer gelöscht haben, werden nicht aufgeführt.</p>
+<p>Gespeicherte Verbindungen werden mit der zuletzt benutzten zuerst aufgelistet, die nie benutzten nach Namen; die Teamwork-Verbindungen folgen nach Namen. Wenn Sie tippen, kommen unter gleich guten Treffern die Verbindungen zuerst, die Sie kürzlich in der Palette gewählt haben, und die übrigen behalten diese Reihenfolge. Geben Sie <code>@</code> ein, um nur Verbindungen aufzulisten, die kürzlich in der Palette gewählten zuerst.</p>
+<p>Wenn Sie eine Verbindung wählen, öffnet sich in diesem Fenster ein Tab dafür, und die Anmeldung läuft genau wie bei <strong>Verbinden</strong> im Connection-Manager (siehe <a href="connections.html#anmelden">Anmelden</a>): korTTY prüft zuerst die Serverrichtlinie, verwendet dann das gespeicherte Passwort oder den gespeicherten Schlüssel und fragt nur nach dem, was fehlt. Wenn Sie eine Frage abbrechen, wird kein Tab geöffnet. Anders als im Connection-Manager zählt eine aus der Palette geöffnete Verbindung als benutzt, sodass sie in der Palette und unter den häufig verwendeten Verbindungen der Schnellverbindung nach oben rückt.</p>
+<p>Eine Verbindung, deren Server oder Jump-Server die <a href="../reference/enterprise-policy.html#server-zugriffskontrolle">Server-Zugriffsrichtlinie</a> Ihrer Organisation sperrt, ist ausgegraut. Wenn Sie sie wählen, bleibt die Palette offen, und die Zeile unter der Liste nennt den gesperrten Server und weist darauf hin, dass Ihre Organisation ihn verwaltet.</p>
+<h2 id="snippets-ausfuhren">Snippets ausführen<a class="headerlink" href="#snippets-ausfuhren" title="Permanent link">&para;</a></h2>
+<p>Jedes Snippet des <a href="snippets.html">Snippet-Managers</a> ist eine Zeile mit einem <strong>Snippet</strong>-Badge und heißt so, wie die Bibliothek es nennt. Geben Sie einen Teil seines Namens oder seines Ordners, seiner Kategorie oder seiner Tags ein. Geben Sie zuerst <code>$</code> ein, um nur Snippets aufzulisten: Die zuletzt aus der Palette ausgeführten kommen zuerst, dann die übrigen, die zuletzt benutzten zuerst und die nie benutzten nach Namen; unter gleich guten Treffern gilt dieselbe Reihenfolge. Das graue Detail nennt das Terminal, in dem das Snippet läuft, zum Beispiel <strong>Ausführen in root@db-01.example.org (prod-db)</strong>: den <code>user@host</code> der Verbindung des Bereichs, dann den Namen des Tabs. Ein Programm im Terminal kann den Titel des Tabs ändern, aber nicht seine Verbindung, und die Verbindung steht vorn, sodass bei zu schmaler Zeile ein langer Titel abgeschnitten wird, nie der Server. Wenn Sie den Namen eines Tabs oder Servers eingeben, werden nicht alle Snippets aufgelistet, denn ein Snippet wird nicht über das Terminal gefunden, das seine Zeile nennt.</p>
+<p>Wenn Sie ein Snippet wählen, wird es genau wie mit <a href="snippets.html#an-terminal-senden">An Terminal senden</a> im Snippet-Manager ausgeführt: korTTY ersetzt seine <a href="snippets.html#platzhaltervariablen">Platzhalter</a>, fragt nach einer deklarierten Variablen ohne gespeicherten Wert (Abbrechen sendet nichts), sendet es als Einzeiler, wo die Sprache das zulässt, führt es mit <span class="keys"><kbd class="key-enter">Enter</kbd></span> aus, wechselt zum Tab und zeigt <strong>An … gesendet</strong> in der Statusleiste. Es läuft in dem Terminal-Tab, in dem Sie sich befinden, oder, wenn eine andere Art von Tab wie der Snippet-Manager ausgewählt ist, in dem zuletzt benutzten Terminal-Tab (oder dem einzigen offenen), und dort im fokussierten Bereich: dem Bereich, in dem Sie zuletzt getippt haben, bevor Sie die Palette geöffnet haben, oder dem ersten Bereich des Tabs, wenn jener geschlossen wurde. Wenn der Tab geteilt ist, nennt das Detail den Bereich mit seiner Nummer, zum Beispiel <strong>Ausführen in Bereich 2 von root@db-01.example.org (prod-db)</strong>, und ein Bereich, der als Split zu einem anderen Server geöffnet ist, wird mit seinem eigenen <code>user@host</code> benannt. Danach wechselt korTTY zum Tab und gibt diesem Bereich den Fokus. Das Snippet läuft genau in dem Bereich, den seine Zeile genannt hat, und wird weder im <a href="terminal.html#broadcast-modus">Broadcast-Modus</a> noch in einer Multi-Exec-Gruppe an die anderen Bereiche gespiegelt; wurde dieser Tab oder Bereich inzwischen geschlossen, meldet korTTY, dass kein Terminal geöffnet ist, statt einen anderen zu wählen. Während im Bereich ein Vollbildprogramm wie <code>vim</code> oder <code>less</code> läuft oder noch ein Einfügen an ihn gesendet wird, sendet korTTY nichts und meldet, dass der Bereich beschäftigt ist; das prüft es, bevor es nach Variablen fragt, und noch einmal unmittelbar vor dem Senden.</p>
+<p>Drücken Sie stattdessen <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> (<span class="keys"><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> unter macOS), um das Snippet im Snippet-Manager zu öffnen, ohne es auszuführen; die Zeile unter der Liste nennt diese Taste, solange eine Snippet-Zeile gewählt ist. Ohne Terminal-Tab im Fenster sind die Snippet-Zeilen ausgegraut und weisen darauf hin, und <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> öffnet sie trotzdem.</p>
+<div class="admonition warning">
+<p class="admonition-title">Ein Snippet läuft sofort auf dem Server</p>
+<p>Wenn Sie eine Snippet-Zeile wählen, wird das Snippet sofort mit <span class="keys"><kbd class="key-enter">Enter</kbd></span> im genannten Terminal ausgeführt, auf dem Server, mit dem dieser Bereich verbunden ist. Lesen Sie das graue Detail, bevor Sie <span class="keys"><kbd class="key-enter">Enter</kbd></span> drücken, und sehen Sie sich ein Snippet mit <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> zuerst an. Die Palette listet nie Snippets auf, bevor Sie tippen, daher kann <span class="keys"><kbd class="key-enter">Enter</kbd></span> in einer leeren Palette keines ausführen.</p>
+</div>
+<h2 id="snippet-palette">Snippet-Palette<a class="headerlink" href="#snippet-palette" title="Permanent link">&para;</a></h2>
+<p><strong>Ansicht → Snippet-Palette…</strong> öffnet die Befehlspalette mit bereits ins Suchfeld eingegebenem <code>$</code>, sodass sie alle Snippets und sonst nichts auflistet, die zuletzt aus der Palette ausgeführten zuerst. Tippen Sie, um die Liste einzugrenzen; was Sie eingeben, wird hinter dem <code>$</code> angefügt. Wenn Sie ein Snippet wählen, wird es genau wie unter <a href="#snippets-ausfuhren">Snippets ausführen</a> beschrieben ausgeführt, im fokussierten Bereich des Terminals, das seine Zeile nennt, und <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> öffnet es stattdessen im Snippet-Manager.</p>
+<p>Die Snippet-Palette hat standardmäßig kein eigenes Tastenkürzel, weil <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-j">J</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-j">J</kbd></span> unter macOS) bereits den JobScheduler öffnet. Weisen Sie ihr unter <a href="../reference/settings/keyboard.html">Einstellungen → Tastatur</a> eines zu; die Seite lehnt eine Kombination ab, die bereits ein anderer Befehl oder das Terminal verwendet. Wie das eigene Tastenkürzel der Palette funktioniert das von Ihnen gewählte dann auch, während ein Terminal den Fokus hat, bei ausgeblendeter Menüleiste und im Nur-Terminal-Vollbildmodus, und wenn Sie es bei geöffneter Palette drücken, schließt es sie. Wenn unter macOS die Menüleiste eines Fensters, das Sie geschlossen haben, noch angezeigt wird, öffnet <strong>Ansicht → Snippet-Palette…</strong> die Palette im vordersten offenen Fenster.</p>
+<h2 id="befehl-ausfuhren">Befehl ausführen<a class="headerlink" href="#befehl-ausfuhren" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Taste</th>
+<th>Aktion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="keys"><kbd class="key-arrow-up">Up</kbd></span> / <span class="keys"><kbd class="key-arrow-down">Down</kbd></span></td>
+<td>Zeile wählen</td>
+</tr>
+<tr>
+<td><span class="keys"><kbd class="key-enter">Enter</kbd></span> oder Doppelklick</td>
+<td>Die gewählte Zeile ausführen, oder die erste Zeile, wenn keine gewählt ist</td>
+</tr>
+<tr>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> (<span class="keys"><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> unter macOS)</td>
+<td>Das gewählte Snippet im Snippet-Manager öffnen, statt es auszuführen; in jeder anderen Zeile wie <span class="keys"><kbd class="key-enter">Enter</kbd></span></td>
+</tr>
+<tr>
+<td><span class="keys"><kbd class="key-tab">Tab</kbd></span> / <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-tab">Tab</kbd></span></td>
+<td>Bewegen Sie sich zwischen dem Suchfeld und der Liste, während die Liste Zeilen enthält</td>
+</tr>
+<tr>
+<td><span class="keys"><kbd class="key-escape">Esc</kbd></span></td>
+<td>Palette schließen</td>
+</tr>
+<tr>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> unter macOS)</td>
+<td>Palette schließen</td>
+</tr>
+</tbody>
+</table>
+<p>Die Palette schließt sich zuerst und führt dann den Befehl genau so aus wie sein Menüeintrag: Ein Dialog öffnet sich, eine Einstellung wie <strong>Dashboard anzeigen</strong> wird umgeschaltet, und <strong>Bearbeiten → Suchen…</strong> öffnet die Suche des aktiven Terminals. Eine Tab-Zeile wählt ihren Tab aus, eine Verbindungszeile öffnet einen Tab für ihre Verbindung, und eine Snippet-Zeile führt ihr Snippet in dem Terminal aus, das sie nennt. Ein Klick außerhalb der Palette schließt sie ebenfalls.</p>
+<p>Befehle, die gerade nicht ausgeführt werden können, sind ausgegraut, etwa <strong>Tresor entsperren…</strong>, während der Tresor bereits geöffnet ist, oder <strong>Tab umbenennen…</strong> außerhalb eines Terminal-Tabs. Wenn Sie einen davon wählen, bleibt die Palette offen, und die Zeile unter der Liste nennt den Grund: <strong>Gerade nicht verfügbar</strong> oder dass Ihre Organisation die Funktion verwaltet, wenn ihre <a href="../reference/enterprise-policy.html">Richtlinie</a> die Funktion abgeschaltet hat.</p>
+<div class="admonition note">
+<p class="admonition-title">Tasten bleiben in der Palette</p>
+<p>Solange die Palette geöffnet ist, geht jede gedrückte Taste an die Palette. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-l">L</kbd></span>, <span class="keys"><kbd class="key-page-up">Page Up</kbd></span> oder eine Funktionstaste erreichen weder das Terminal dahinter noch im <a href="terminal.html#broadcast-modus">Broadcast-Modus</a> die anderen Bereiche, und auch das Schließen der Palette mit ihrem Tastaturkürzel hinterlässt kein Zeichen im Terminal.</p>
+</div>
+<h2 id="puffer-loschen-und-suchen-unter-windows-und-linux">Puffer löschen und Suchen unter Windows und Linux<a class="headerlink" href="#puffer-loschen-und-suchen-unter-windows-und-linux" title="Permanent link">&para;</a></h2>
+<p>Unter Windows und Linux gehen <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-l">L</kbd></span> und <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span> an das Programm im Terminal, deshalb haben <strong>Puffer löschen</strong> und die Suche des Terminals dort keine eigene Taste. Öffnen Sie die Palette und geben Sie <code>puffer</code> für <strong>Puffer löschen</strong> oder <code>suchen</code> für <strong>Bearbeiten → Suchen…</strong> ein, um sie per Tastatur zu erreichen.</p>
+<footer><a href="highlighting.html">← Hervorhebung von Schlüsselwörtern</a><a href="tunnels.html">SSH-Tunnel (Portweiterleitung) →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#palette-offnen">Palette öffnen</a><a href="#befehl-finden">Befehl finden</a><a href="#terminal-und-tab-befehle">Terminal- und Tab-Befehle</a><a href="#tabs-wechseln">Tabs wechseln</a><a href="#verbinden">Verbinden</a><a href="#snippets-ausfuhren">Snippets ausführen</a><a href="#snippet-palette">Snippet-Palette</a><a href="#befehl-ausfuhren">Befehl ausführen</a><a href="#puffer-loschen-und-suchen-unter-windows-und-linux">Puffer löschen und Suchen unter Windows und Linux</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/command-palette.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

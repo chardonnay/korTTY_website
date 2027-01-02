@@ -1,0 +1,23 @@
+article img[src*="diagrams/"]{cursor:zoom-in;display:block;margin:24px auto;outline-offset:3px}
+article img[src*="diagrams/"]:hover{outline:2px solid var(--mint)}
+/* Keep the toolbar outside the clipped drawing surface. JavaFX WebKit can
+   paint native scrollbars above a modal, including those of the sidebars. */
+html.diagramOpen .guideScroll,html.diagramOpen,html.diagramOpen body,html.diagramOpen aside,html.diagramOpen .toc,
+html.diagramOpen .guideTable,html.diagramOpen .guideTable td,
+html.diagramOpen pre,html.diagramOpen #demo .frame{overflow:hidden}
+dialog.viewer::backdrop{backdrop-filter:none}
+dialog.viewer{position:fixed;inset:0;width:96vw;height:94vh;max-height:1380px;max-width:2450px;margin:auto;overflow:hidden;background:var(--bg);color:var(--fg);border-color:var(--line)}
+.viewer .tools{position:absolute;inset:0 0 auto;height:54px;display:flex;align-items:center;justify-content:center;gap:12px;background:var(--pane);border-bottom:1px solid var(--line);z-index:1}
+.viewer .tools button{font-size:23px;min-width:40px;height:40px;justify-content:center;border-radius:8px}
+.viewer .tools button:nth-child(2){font-size:14px;padding:0 8px;white-space:nowrap}
+.viewer .tools button:last-child{position:absolute;right:7px;top:7px}
+.viewer .tools button:hover{background:var(--shade)}
+.viewer .tools button:disabled{opacity:.35}
+.viewer .paper{position:absolute;inset:54px 0 0;overflow:hidden;background:var(--bg);cursor:zoom-in;touch-action:none;user-select:none;outline:none}
+.viewer .paper:active{cursor:grabbing}
+.viewer .paper img{position:absolute;max-width:none;pointer-events:none;user-select:none;background:var(--bg)}
+html[data-mode=light] .viewer::backdrop{background:#25395f66}
+@media(max-width:500px){.viewer .tools{gap:0;justify-content:flex-start}.viewer .tools button:nth-child(2){padding:0 3px;font-size:12px}}
+@media(max-width:275px){.viewer .tools button{min-width:28px}.viewer .tools button:last-child{right:1px}}
+article img[src*="diagrams/"]{background:var(--bg);padding:0;border:1px solid var(--line);margin-bottom:5px}
+.expand{display:flex;margin:0 auto 18px;font-size:13px;color:var(--muted);padding:5px 12px}

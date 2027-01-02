@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../favicon.svg"><title>Übersetzung · korTTY</title>
+<link rel="stylesheet" href="../../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../../extra.css"><link rel="stylesheet" href="../../walkthrough.css"><link rel="stylesheet" href="../../favorites.css"></head>
+
+
+<body data-topic="reference/settings/translation.html" data-root="../../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../../index.html" class="">Übersicht</a><a href="../../getting-started/installation.html">Erste Schritte</a><a href="../menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../../getting-started/installation.html">Installation</a>
+
+<a class="" href="../../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../menu.html">Menüreferenz</a>
+
+<a class="" href="../keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../architecture.html">Architektur</a>
+
+<a class="" href="../config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../control-api.html">Steuerungs-API</a>
+
+<a class="" href="../cli.html">Steuerungs-CLI</a>
+
+<details open><summary>Einstellungen</summary>
+<a class="" href="index.html">Einstellungsreferenz</a>
+
+<a class="" href="appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="colors.html">Farben</a>
+
+<a class="" href="terminal.html">Terminal</a>
+
+<a class="" href="messaging.html">Messaging</a>
+
+<a class="" href="window.html">Fenster</a>
+
+<a class="" href="keyboard.html">Tastatur</a>
+
+<a class="" href="resources.html">Ressourcen</a>
+
+<a class="" href="logging.html">Protokollierung</a>
+
+<a class="" href="export.html">Exportieren</a>
+
+<a class="" href="backup.html">Sicherung</a>
+
+<a class="" href="updates.html">Aktualisierungen</a>
+
+<a class="" href="security.html">Sicherheit</a>
+
+<a class="" href="language.html">Sprache</a>
+
+<a class="current" href="translation.html">Übersetzung</a>
+
+<a class="" href="video.html">Video</a>
+
+<a class="" href="ai.html">KI</a>
+
+<a class="" href="ai-skills.html">KI-Skills</a>
+
+<a class="" href="sftp.html">SFTP-Manager</a>
+
+<a class="" href="editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../../features/connections.html">Verbindungen</a>
+
+<a class="" href="../../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Einstellungen</small>
+<h1 id="ubersetzung">Übersetzung<a class="headerlink" href="#ubersetzung" title="Permanent link">&para;</a></h1>
+<p>korTTY kann seine eigene Oberfläche und die integrierte Anleitung in Ihre Sprache übersetzen. Dieser Tab enthält die <strong>Übersetzungsprofile</strong> (welcher Dienst oder KI-Modell übersetzt), den <strong>Jetzt übersetzen</strong>-Assistenten, der eine Übersetzung mit Schätzung, Fortschritt und Pause ausführt, sowie die Listen der generierten Sprachdateien und übersetzten Anleitungen. Öffnen Sie über <strong>Konfiguration → Globale Einstellungen → Übersetzung</strong>; gespeichert in <code>~/.kortty/global-settings.xml</code>.</p>
+<h2 id="translation-profiles">Übersetzungsprofile<a class="headerlink" href="#translation-profiles" title="Permanent link">&para;</a></h2>
+<p>Ein Profil ist eine Möglichkeit der Übersetzung: eine Übersetzungs-API (Google Translate, DeepL, LibreTranslate, Microsoft Translator, Yandex Translate) mit ihrem Schlüssel, Endpunkt und ihrer Region oder <strong>KI-Übersetzung</strong> über eines Ihrer KI-Profile. Sie können mehrere behalten, zum Beispiel eine günstige API für die Interface-Strings und ein lokales Modell für die Anleitung. Genau ein Profil ist das <strong>Standard</strong> (mit ★ in der Liste); es ist, was korTTY übersetzt, sofern dem Translate now-Assistenten nichts anderes mitgeteilt wird. Der Abschnittsheader verlinkt zu dieser Seite mit <strong>In der Anleitung öffnen</strong>.</p>
+<p>Die Liste befindet sich links; der Editor des ausgewählten Profils rechts. <strong>Einrichten…</strong> öffnet den <a href="#setup-assistant">Setup-Assistent</a>, <strong>Hinzufügen</strong> erstellt ein Profil zum manuellen Ausfüllen, <strong>Löschen</strong> entfernt das ausgewählte (das Standardprofil wechselt zum ersten verbleibenden Profil).</p>
+<table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Typ</th>
+<th>Werte</th>
+<th>Standard</th>
+<th>Gespeichert als</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>text</td>
+<td>—</td>
+<td>der Anbietername</td>
+<td><code>translationProfiles/translationProfile/name</code></td>
+</tr>
+<tr>
+<td>Übersetzungs-API</td>
+<td>Dropdown</td>
+<td>Google Translate, DeepL, LibreTranslate, Microsoft Translator, Yandex Translate, KI-Übersetzung</td>
+<td>Google Translate</td>
+<td><code>…/provider</code></td>
+</tr>
+<tr>
+<td>API-Schlüssel</td>
+<td>Passwort</td>
+<td>—</td>
+<td>—</td>
+<td><code>…/encryptedApiKey</code> (verschlüsselt mit dem Master-Passwort)</td>
+</tr>
+<tr>
+<td>API-URL (optional)</td>
+<td>text</td>
+<td>—</td>
+<td>— (leer = Standard des Anbieters)</td>
+<td><code>…/apiUrl</code></td>
+</tr>
+<tr>
+<td>Azure-Region (optional)</td>
+<td>text</td>
+<td>—</td>
+<td>— (Microsoft-Übersetzer only)</td>
+<td><code>…/apiRegion</code></td>
+</tr>
+<tr>
+<td>KI-Profil</td>
+<td>dropdown</td>
+<td>"Standard (lokales Text-Profil)" plus jedes KI-Profil</td>
+<td>Standard</td>
+<td><code>…/aiProfileId</code> (KI-Übersetzung nur)</td>
+</tr>
+<tr>
+<td>Als Standardprofil verwenden</td>
+<td>toggle</td>
+<td>—</td>
+<td>das erste Profil</td>
+<td><code>defaultTranslationProfileId</code></td>
+</tr>
+<tr>
+<td>API-Verbindung testen</td>
+<td>button</td>
+<td>Übersetzt einen kurzen Text mit dem Profil</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>API-Schlüssel-Speicherung:</strong> Ein von Ihnen eingegebener Schlüssel wird mit Ihrem Master-Passwort verschlüsselt, wenn Sie das Dialogfeld speichern. Wenn der Tresor gesperrt ist, zeigt korTTY eine Warnung mit einer Schaltfläche <strong>Tresor entsperren…</strong> an, hält das Dialogfeld offen und lässt den Schlüssel im Feld stehen; entsperren Sie ihn und speichern Sie erneut. Ein gespeicherter Schlüssel wird nie angezeigt; der Editor meldet <em>ein Schlüssel ist gespeichert</em> und ein neuer Eintrag ersetzt ihn.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Ein Upgrade von einem einzelnen Anbieter:</strong> frühere Versionen speicherten einen Anbieter, Schlüssel und URL. Beim ersten Start werden sie zu einem Profil umgewandelt, das nach dem Anbieter benannt ist (id <code>migrated-default</code>), welches auch das Standardprofil ist. Die alten Felder <code>translationApiProvider</code>, <code>encryptedTranslationApiKey</code>, <code>translationApiUrl</code> und <code>translationApiRegion</code> bleiben in der Datei erhalten und spiegeln immer das Standardprofil wider, sodass ein älteres korTTY weiterhin mit demselben Dienst übersetzt.</p>
+</div>
+<h3 id="setup-assistant">Einrichtungsassistent<a class="headerlink" href="#setup-assistant" title="Permanent link">&para;</a></h3>
+<p><strong>Einrichten…</strong> führt Sie in vier Schritten durch ein neues Profil: <strong>API oder KI</strong> (ein Übersetzungsdienst mit einem Schlüssel, oder eines Ihrer KI-Profile), <strong>Zugang</strong> (der Anbieter, sein Schlüssel, optional URL und Azure-Region, oder das KI-Profil; ein Link öffnet den KI-Manager, wenn noch kein KI-Profil existiert), <strong>Name</strong> (mit <em>Als Standardprofil verwenden</em>), und <strong>Test</strong>, das einen kurzen Text übersetzt und Ihnen ermöglicht, abzuschließen, oder den Test zu überspringen und später aus der Liste zu testen. Das neue Profil erscheint in der Liste und übernimmt, wenn Sie es als Standardprofil festgelegt haben, die ★.</p>
+<h2 id="translate-now">Jetzt übersetzen<a class="headerlink" href="#translate-now" title="Permanent link">&para;</a></h2>
+<p><strong>Jetzt übersetzen…</strong> öffnet den Assistenten, der eine Übersetzung durchführt.  </p>
+<ul>
+<li><strong>Dauer abschätzen</strong> übersetzt zunächst ein reales Beispiel: einen Batch von Interface-Strings und, für die Anleitung, einen budgetgerechten Batch an Anleitungstext. Aus seiner Dauer schätzt es die gesamte Laufzeit ab und zeigt das Ergebnis über der Fortschrittsleiste an. Das Beispiel ist eine echte Übersetzung, daher fallen für ein kostenpflichtiges API Gebühren an; die Anleitungsbeispiel wird gespeichert und vom Lauf wiederverwendet.</li>
+<li><strong>Starten</strong> führt zuerst die Schnittstellentexte aus und startet anschließend die Anleitung, wenn beide ausgewählt sind. Das Dialogfeld zeigt an, welche Phase ausgeführt wird, einen Fortschrittsbalken, den Prozentsatz und die verbleibende Zeit.</li>
+<li><strong>Pause</strong> stoppt den Lauf nach dem laufenden Batch (ein lokales Modell kann für einen Batch Sekunden bis Minuten benötigen) und wird zu <strong>Fortsetzen</strong>; die Zeit, die pausiert wurde, wird aus der verbleibenden Zeitabschätzung herausgerechnet. <strong>Abbrechen</strong> stoppt an der nächsten Batch-Grenze: die Interface-Strings werden am Ende auf einmal geschrieben, sodass ein abgebrochener Lauf keine halbübersetzte Sprachdatei hinterlässt, und die Anleitung behält ihren Checkpoint, sodass der nächste Lauf dort fortgesetzt wird, wo er aufgehört hat.</li>
+<li>Das Schließen des Dialogs stoppt eine laufende Übersetzung nicht; neben <strong>Jetzt übersetzen…</strong> auf dem Tab wird der Fortschritt angezeigt, und das erneute Öffnen des Dialogs verbindet sich erneut mit dem laufenden Job. Das Beenden von korTTY während die Anleitung übersetzt wird, fragt, ob sie pausiert werden soll.</li>
+</ul>
+<p>Die generierten Dateien erscheinen in den beiden Listen unter dem Assistenten: <strong>Generierte Sprachen</strong> (die Interface-Sprachdateien unter <code>~/.kortty/i18n/</code>, mit <strong>Löschen</strong> und, für Dateien aus einer älteren Version, <strong>Veraltete neu generieren</strong>) und <strong>Übersetzte Anleitungen</strong> (die Sprachen unter <code>~/.kortty/guide/</code>, mit <strong>Löschen</strong>, das die Seiten, Assets, Suchindex und Checkpoint nach einer Bestätigung entfernt).</p>
+<h2 id="anbieter-zugangsdaten-und-endpunkte">Anbieter-Zugangsdaten und Endpunkte<a class="headerlink" href="#anbieter-zugangsdaten-und-endpunkte" title="Permanent link">&para;</a></h2>
+<p>Jeder gekennzeichneter Anbieter erwartet in dem Feld <strong>API-Schlüssel</strong> seine eigene Art von Berechtigung. Die <strong>API-URL</strong>
+Das Feld bleibt leer, es sei denn Sie weisen korTTY absichtlich auf einen anderen Host — ein selbstgehostetes.
+LibreTranslate, ein regionaler Azure-Endpunkt oder ein Proxy.</p>
+<table>
+<thead>
+<tr>
+<th>Anbieter</th>
+<th>API-Version, die von korTTY aufgerufen wird</th>
+<th>Was kommt in <strong>API-Schlüssel</strong></th>
+<th>Standard-Endpunkt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Translate</td>
+<td>Cloud-Übersetzung v2 (Basic)</td>
+<td>Ein Google Cloud API-Schlüssel mit aktivierter Cloud Übersetzungs-API</td>
+<td><code>https://translation.googleapis.com/language/translate/v2</code></td>
+</tr>
+<tr>
+<td>DeepL</td>
+<td>DeepL API v2</td>
+<td>Ihr DeepL-Auth-Key, gesendet als <code>DeepL-Auth-Key</code></td>
+<td><code>https://api.deepl.com/v2/translate</code>, oder <code>https://api-free.deepl.com/v2/translate</code> für einen kostenlosen Key</td>
+</tr>
+<tr>
+<td>LibreTranslate</td>
+<td>LibreTranslate <code>/translate</code></td>
+<td>Optional; erforderlich von öffentlichen Instanzen, die Quoten durchsetzen</td>
+<td><code>https://libretranslate.com</code></td>
+</tr>
+<tr>
+<td>Microsoft-Übersetzer</td>
+<td>Azure KI Translator v3.0</td>
+<td>Der Azure Translator-Ressourcen-Abonnementschlüssel</td>
+<td><code>https://api.cognitive.microsofttranslator.com</code></td>
+</tr>
+<tr>
+<td>Yandex</td>
+<td>Yandex Cloud Translate v2</td>
+<td>A Yandex Cloud <strong>Service-Account-API-Key</strong>, gesendet als <code>Api-Key</code>; ein Wert, der mit <code>t1.</code> beginnt, wird stattdessen als Bearer-IAM-Token gesendet</td>
+<td><code>https://translate.api.cloud.yandex.net/translate/v2</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Yandex: die v1.5 API ist nicht mehr nutzbar</p>
+<p>Yandex hat die Ausgabe von Schlüsseln für die alte Translate API v1.5 (<code>translate.yandex.net/api/v1.5</code>) eingestellt und
+schalteten die freien Schlüssel bereits im Umlauf ab. Der Host antwortet noch, aber kein Schlüssel kann Sie.
+erhält sich gegen sie authentifiziert. Erstellen Sie ein Dienstkonto in der Yandex Cloud-Konsole, weisen Sie ihm das
+<code>ai.translate.user</code> Rolle, erteilen Sie einen API-Schlüssel für dieses Konto und speichern Sie diesen Schlüssel hier. Lassen Sie es
+<strong>API-URL</strong> empty: an address still pointing at the v1.5 host is ignored, and korTTY writes a
+Warnungen werden im Log protokolliert, bis Sie sie löschen. Der Ordner wird durch das Servicekonto impliziert, daher nichts.
+Else muss konfiguriert werden.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>DeepL Free gegen Pro:</strong> korTTY errät den Endpunkt aus dem Schlüssel – historisch nur bei Free-Schlüsseln.
+endet in <code>:fx</code> — und korrigiert sich einmal, falls der andere Endpunkt herausstellt, dass er der richtige ist.
+Das Setzen von <strong>API-URL</strong> verankert den Endpunkt explizit und deaktiviert diese Korrektur.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Regionale Azure-Ressourcen:</strong> die <strong>Azure-Region</strong> Zeile erscheint nur während <em>Microsoft-Übersetzer</em>.
+wird ausgewählt, weil nur dieser Anbieter es liest. Lassen Sie es leer für eine Ressource, die im
+<em>Global</em> Region. Eine Ressource, die in einer bestimmten Region erstellt wurde — oder eine mit einer benutzerdefinierten Domain oder einer
+virtuelles Netzwerk — lehnt jeden Aufruf ab, der seine Region nicht nennt, also geben Sie die angezeigte Region ein auf
+die Seite <em>Schlüssel und Endpunkt</em> der Ressource, zum Beispiel <code>germanywestcentral</code>. Eine benutzerdefinierte Domäne
+Die Ressource benötigt ebenfalls ihren vollständigen Pfad in der <strong>API-URL</strong>:
+<code>https://&lt;resource&gt;.cognitiveservices.azure.com/translator/text/v3.0</code>.</p>
+</div>
+<h2 id="local-translation">KI-Übersetzung<a class="headerlink" href="#local-translation" title="Permanent link">&para;</a></h2>
+<p>Ein Profil mit <strong>KI-Übersetzung</strong> übersetzt über eines Ihrer KI-Profile statt einer Übersetzungs-API. Das Modell muss ein einziges, strenges JSON <code>translations</code>-Array mit derselben Anzahl und Reihenfolge der Eingabestrings zurückgeben; ein Batch, das fehlerhaft zurückkommt, wird erneut versucht und in der Mitte geteilt statt den Vorgang abzubrechen, und ein String, den das Modell nie in nutzbarer Form zurückgibt, behält seinen englischen Text.</p>
+<p>Das Feld <strong>KI-Profil</strong> eines solchen Profils bestimmt, welches Modell die Arbeit erledigt:</p>
+<ul>
+<li><strong>Ein Profil, das Sie auswählen</strong> wird immer verwendet, egal welcher Verbindungsmodus — ein eingebettetes llama.cpp-oder MLX-Modell, ein Cloud-Endpunkt wie Anthropic oder eine OpenAI-kompatible API, oder ein lokales CLI-Profil. Der API-Schlüssel wird auf die gleiche Weise wie der Rest der Anwendung aufgelöst, daher muss das Master-Passwort-Tresor entsperrt sein, wenn das Profil ein verschlüsseltes Geheimnis benötigt.</li>
+<li><strong>Standard (lokales Text-Profil)</strong> verwendet das Profil, das der Rolle Text/Übersetzung im <strong>KI &gt; KI-Manager</strong> zugewiesen ist, und nur wenn dieses Profil ein eingebettetes (lokales) Modell ausführt. Das Standardprofil fällt niemals automatisch auf ein Cloud-Profil zurück: diese Option ist für Personen gedacht, die ihre Interface-Strings nicht oder nicht an einen externen Dienst senden möchten. Wenn diese Rolle ein Cloud- oder CLI-Profil besitzt, sagt der Test und der Assistent dies aus und fordert Sie auf, ein Profil auszuwählen.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>Zugangsdaten:</strong> Übersetzungs-APIs benötigen ihren normalen API-Schlüssel, außer ein LibreTranslate-Endpunkt, der explizit ohne einen konfiguriert ist. KI-Übersetzung erfordert keinen Übersetzungsanbieter-Schlüssel, aber ein eingebettetes Modell benötigt sein GGUF/MLX-Modell und Runtime installiert, und das Master-Passwort-Vault muss entsperrt sein, wenn das ausgewählte KI-Profil ein verschlüsseltes Geheimnis benötigt.</p>
+</div>
+<h2 id="anleitung-ubersetzen">Anleitung übersetzen<a class="headerlink" href="#anleitung-ubersetzen" title="Permanent link">&para;</a></h2>
+<p>Übersetzen der Anleitung — die gleiche Seite, zu der diese Seite gehört — macht das in-App-<strong>Hilfe → Anleitung</strong>-Fenster und dessen Suche in Ihrer Sprache lesbar statt nur die Interface-Labels. Es wird vom <a href="#translate-now">Jetzt übersetzen</a>-Assistenten gestartet, wobei <strong>Eingebaute Anleitung</strong> ausgewählt ist; die <strong>Dauer abschätzen</strong>, Fortschrittsanzeige, <strong>Pause</strong> und <strong>Abbrechen</strong> gelten dafür. Der Lauf ist unabhängig von den Interface-Strings: die Strings brauchen Minuten, die Anleitung kann Stunden auf einem lokalen Modell benötigen.</p>
+<p>Das Löschen einer übersetzten Anleitung entfernt ihr gesamtes Verzeichnis unter <code>~/.kortty/guide/&lt;language&gt;/</code> — die übersetzten Seiten, die gestagten Theme-Assets, ihren Suchindex und ihren Resume-Checkpoint — nach einer Bestätigungsaufforderung.</p>
+<h3 id="warum-dies-im-hintergrund-lauft">Warum dies im Hintergrund läuft<a class="headerlink" href="#warum-dies-im-hintergrund-lauft" title="Permanent link">&para;</a></h3>
+<p>Das Übersetzen der Anleitung ist keine schnelle Aufgabe: Die gebündelte Website enthält ungefähr 5.500 unterschiedliche Textstellen, sobald wiederholte Navigationen und Überschriften dedupliziert sind, und je nach Modell kann dies von wenigen Minuten bis zu einem Großteil eines Tages dauern. Der Start blockiert weder das Einstellungsdialogfeld noch den Rest von korTTY.</p>
+<ul>
+<li>Die Übersetzung läuft weiter, nachdem Sie Einstellungen schließen, Tabs wechseln oder weiterhin in Terminals arbeiten.</li>
+<li>Ein kleiner Fortschrittsindikator — ein Balken, ein Prozentwert und eine geschätzte verbleibende Zeit — erscheint am rechten Ende der Menüleiste von korTTY, solange eine Anleitungsübersetzung läuft, und verschwindet wieder, sobald sie beendet ist.</li>
+<li>Während der Ausführung zeigt der Translate now-Assistent eine Fortschrittsleiste, den Prozentsatz und die verbleibende Zeit. <strong>Pause</strong> hält die Ausführung nach dem aktuellen Batch an, <strong>Abbrechen</strong> stoppt sie am nächsten sicheren Punkt statt das bereits Übersetzte zu verlieren: der Fortschritt wird währenddessen auf die Festplatte checkpointed, sodass das gleiche Sprachpaket erneut gestartet den Fortschritt fortsetzt statt von vorne zu beginnen.</li>
+<li>Das Schließen des Assistenten oder des Einstellungsdialogs lässt den Auftrag weiterlaufen; der Übersetzungstab zeigt dessen Fortschritt neben <strong>Jetzt übersetzen…</strong>, und das erneute Öffnen des Assistenten verbindet sich erneut damit. <strong>Starten</strong> während ein Auftrag läuft meldet nur <em>"Eine Leitungsübersetzung läuft bereits."</em></li>
+<li>Wenn Sie versuchen, korTTY zu beenden, während eine Anleitungsübersetzung läuft, bietet ein Dialog an, sie anzuhalten und zu beenden oder korTTY offen zu lassen; die Auswahl zum Anhalten lässt den Checkpoint für den nächsten Lauf bestehen.</li>
+<li>Nach der Installation eines korTTY-Updates, das den Inhalt der Anleitung geändert hat, und wenn Sie bereits eine übersetzte Anleitung für Ihre Sprache haben, bietet korTTY einmal pro Lauf – ein paar Sekunden nach dem Öffnen des Fensters und niemals während eine Übersetzung bereits läuft – an, sie auf den neuesten Stand zu bringen; <strong>Jetzt aktualisieren</strong> öffnet diesen Einstellungs-Tab, in dem Sie den Lauf selbst starten. Da der Fortschritt durch den genauen englischen Text jedes Abschnitts checkpointed wird, übersetzt das Update nur die Sätze, die tatsächlich in der Veröffentlichung geändert wurden – alles andere wird unverändert wiederverwendet.</li>
+</ul>
+<h3 id="warum-ein-reasoning-modell-schlecht-geeignet-ist">Warum ein Reasoning-Modell schlecht geeignet ist<a class="headerlink" href="#warum-ein-reasoning-modell-schlecht-geeignet-ist" title="Permanent link">&para;</a></h3>
+<p>Einige KI-Modelle sind darauf ausgelegt, „laut zu denken“, bevor sie antworten – sie schreiben eine ausführliche Gedankenkette in ihre Antwort, bevor die eigentliche Ausgabe erfolgt. Diese Überlegung ist nicht Teil der Übersetzung, aber das Modell muss sie trotzdem generieren, und das Erzeugen von Text ist der langsame Teil beim Ausführen eines lokalen Modells. In diesem Projekt wurde gemessen, dass ein solches Modell etwa <strong>4,4 Fertigungstoken pro Eingabetoken</strong> erzeugt – ungefähr 4 400 Tokens an Überlegungen, um 1.000 Zeichen Prosa zu übersetzen. Auf identischer Hardware bedeutete das den Unterschied zwischen einer Übersetzung von etwa einer Stunde und einer, die sechs Stunden oder länger dauerte.</p>
+<p>Wenn das gewählte Übersetzungsprofil ein KI-Profil mit einem Reasoning-Modell ist, warnt korTTY Sie vor dem Start oder der Schätzung, nennt das Modell und lässt Sie entscheiden, ob Sie fortfahren oder abbrechen möchten. Die Prüfung erfolgt anhand des Namens des Modells (Verlage von Reasoning-Modellen bewerben es dort – „reasoning“, „thinking“, „R1“, „QwQ“, „o1“ und ähnliche werden erkannt), sodass keine Kosten entstehen, und es kann gelegentlich ein anders benanntes Reasoning-Modell übersehen werden; jedoch wird kein reines Instruktionsmodell fälschlicherweise gewarnt.</p>
+<p><strong>Geeignete Modelle</strong> sind instruction-tuned („instruct“) Chat-Modelle ohne einen Reasoning/Thinking-Modus – die Art, die üblicherweise für Übersetzungen, Zusammenfassungen oder Umschreibungen verwendet wird und nicht für mehrstufige Problemlösungen. Für ein eingebettetes lokales Profil suchen Sie nach MLX- oder GGUF-Builds, deren Name „instruct“ enthält und nicht „reasoning“, „thinking“ oder „R1“, zum Beispiel ein Qwen2.5-Instruct oder Phi-4-mini-instruct Build in einer Größe, die Ihre Hardware komfortabel ausführen kann (4-Bit-quantisierte 7–8B-Modelle sind ein praktischer Standard auf Apple Silicon). Größere Instruct-Modelle übersetzen in der Regel flüssiger, kosten jedoch an Geschwindigkeit; die unten stehende Dauerabschätzung ermöglicht es Ihnen, vor einer vollständigen Ausführung zu vergleichen.</p>
+<h3 id="schatzung-wie-lange-eine-vollstandige-ubersetzung-dauern-wird">Schätzung, wie lange eine vollständige Übersetzung dauern wird.<a class="headerlink" href="#schatzung-wie-lange-eine-vollstandige-ubersetzung-dauern-wird" title="Permanent link">&para;</a></h3>
+<p><strong>Dauer abschätzen</strong> im Translate now Assistant misst das ausgewählte Übersetzungsprofil gegen eine echte, repräsentative Stichprobe des Textes der Anleitung und projiziert, wie lange die noch ausstehenden Übersetzungen dauern würden, ohne den vollständigen Durchlauf zu starten:</p>
+<ol>
+<li>Es sendet zunächst eine kleine, unzeitlich gemessene „Warm-up“-Anfrage, damit die einmalige Ladekosten eines lokalen Modells — die nur einmal für einen gesamten Lauf gezahlt werden, nicht pro Batch — nicht fälschlicherweise als fortlaufende Übersetzungsrate interpretiert und auf jeden Batch der Projektion multipliziert werden.</li>
+<li>Es übersetzt dann einen echten, budgetgerechten Batch von Anleitungstext und misst die Zeit. Dies ist eine echte Übersetzung, keine Simulation: Die Probe bleibt erhalten, sodass zunächst schätzen und anschließend einen vollständigen Durchlauf starten nicht die gleiche Arbeit wiederholen.</li>
+<li>Aus dieser einzelnen zeitlich begrenzten Charge berechnet es zwei Projektionen für den verbleibenden Text – eine, die annimmt, dass die Kosten mit der Anzahl der Anfragen skalieren, und eine andere, die davon ausgeht, dass sie sich nach dem Textvolumen richtet – und gibt den resultierenden Bereich zusammen mit der geschätzten Dauer für die verbleibenden Seiten und Text an. Ein Bereich statt einer einzelnen Zahl zu melden, verdeutlicht, dass eine einzelne Probe nicht vollständig die feste pro-Anfrage-Überhead eines Modells von dessen pro-Zeichen-Kosten trennen kann; die Schätzung hält diese Unsicherheit sichtbar, anstatt sie hinter einer zu präzisen Zahl zu verbergen.</li>
+</ol>
+<p>Falls die Probe vollständig fehlschlägt – das KI-Profil ist nicht erreichbar, falsch konfiguriert oder liefert nichts Nutzbares – meldet die Schätzung dies als Verbindungsproblem anstelle einer Dauer, sodass nicht fälschlicherweise angenommen wird, dass die Übersetzung sofort erfolgt. Und wenn nichts mehr zu übersetzen bleibt, gibt die Schätzung einfach an, dass die Anleitung bereits vollständig für diese Sprache übersetzt ist.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Die Warnung des Reasoning-Modells oben erscheint sowohl für <strong>Dauer abschätzen</strong> als auch für <strong>Starten</strong>, da das Ausführen einer Abschätzung gegen ein Reasoning-Modell bereits echte Zeit in Anspruch nimmt.</p>
+</div>
+<footer><a href="language.html">← Sprache</a><a href="video.html">Video →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#translation-profiles">Übersetzungsprofile</a><a href="#translate-now">Jetzt übersetzen</a><a href="#anbieter-zugangsdaten-und-endpunkte">Anbieter-Zugangsdaten und Endpunkte</a><a href="#local-translation">KI-Übersetzung</a><a href="#anleitung-ubersetzen">Anleitung übersetzen</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../../index-data.js" defer></script><script src="../../app.js" defer></script>
+<script defer src="../../favorites.js"></script>
+<script defer src="../../assets/ui/flows.js"></script>
+
+
+<script src="../../walkthrough.js" defer></script><script src="../../zoom.js" defer></script></body></html>

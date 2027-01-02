@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Menüreferenz · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="reference/menu.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="current" href="menu.html">Menüreferenz</a>
+
+<a class="" href="keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="architecture.html">Architektur</a>
+
+<a class="" href="config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="control-api.html">Steuerungs-API</a>
+
+<a class="" href="cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="settings/colors.html">Farben</a>
+
+<a class="" href="settings/terminal.html">Terminal</a>
+
+<a class="" href="settings/messaging.html">Messaging</a>
+
+<a class="" href="settings/window.html">Fenster</a>
+
+<a class="" href="settings/keyboard.html">Tastatur</a>
+
+<a class="" href="settings/resources.html">Ressourcen</a>
+
+<a class="" href="settings/logging.html">Protokollierung</a>
+
+<a class="" href="settings/export.html">Exportieren</a>
+
+<a class="" href="settings/backup.html">Sicherung</a>
+
+<a class="" href="settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="settings/security.html">Sicherheit</a>
+
+<a class="" href="settings/language.html">Sprache</a>
+
+<a class="" href="settings/translation.html">Übersetzung</a>
+
+<a class="" href="settings/video.html">Video</a>
+
+<a class="" href="settings/ai.html">KI</a>
+
+<a class="" href="settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../features/connections.html">Verbindungen</a>
+
+<a class="" href="../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Referenz</small>
+<h1 id="menureferenz">Menüreferenz<a class="headerlink" href="#menureferenz" title="Permanent link">&para;</a></h1>
+<p>Jeder Eintrag in der Menüleiste von korTTY, mit seiner Tastenkombination (wenn definiert) und dessen Funktion. Die Menüleiste innerhalb des Fensters wird in jedem neuen Fenster standardmäßig angezeigt. Klicken Sie mit der rechten Maustaste auf eine der Zeilen der Symbolleiste und wählen Sie <strong>Menüleiste ein/ausblenden</strong>, um sie zu aktivieren oder zu deaktivieren, oder drücken Sie <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-l">L</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-l">L</kbd></span> auf macOS). Sie können die Menüleiste auch durch Klicken mit der rechten Maustaste auf das Terminal oder die Statusleiste wiederherstellen. Die Sichtbarkeit gilt für das aktuelle Fenster dieser Sitzung; die Systemmenüleiste von macOS bleibt verfügbar.</p>
+<p>Aktivieren Sie <strong>Tastenkürzel in der macOS-Menüleiste anzeigen</strong> unter <a href="settings/keyboard.html">Globale Einstellungen → Tastatur</a>, um die Kürzel dort einzublenden.</p>
+<h2 id="datei">Datei<a class="headerlink" href="#datei" title="Permanent link">&para;</a></h2>
+<p>Wenn die Bestätigung zum Schließen aller Tabs geöffnet ist, bleiben beim Abbrechen alle Tabs und ihre aktive Verbindung geöffnet.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Verknüpfung</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Neuer Tab</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-t">T</kbd></span></td>
+<td>Öffnen Sie die Schnellverbindung in einem neuen Terminal-Tab</td>
+</tr>
+<tr>
+<td>Neue Inkognito-Sitzung…</td>
+<td></td>
+<td>Öffnet die Schnellverbindung; der Tab, den sie öffnet, ist eine <a href="../features/session-isolation.html#inkognito-sitzungen">Inkognito-Sitzung</a>, egal was die Verbindung festlegt. Ausgegraut, wenn Ihre Organisation Inkognito-Sitzungen verbietet</td>
+</tr>
+<tr>
+<td>Tab umbenennen…</td>
+<td></td>
+<td>Dem aktiven Terminal-Tab statt des Verbindungsnamens oder des <a href="../features/terminal.html#titel-aus-der-shell">Titels, den seine Shell gesetzt hat</a>, einen eigenen Namen geben; ein leerer Name zeigt diesen wieder an. Verfügbar, solange ein Terminal-Tab aktiv ist. Siehe <a href="../features/terminal.html#arbeiten-mit-tabs">Arbeiten mit Tabs</a></td>
+</tr>
+<tr>
+<td>Tab schließen</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-w">W</kbd></span></td>
+<td>Schließen Sie die aktive Terminal-Registerkarte</td>
+</tr>
+<tr>
+<td>Andere Tabs schließen</td>
+<td></td>
+<td>Alle anderen Tabs des aktuellen Fensters schließen; der aktive Tab bleibt geöffnet. Fragt einmal nach, wenn einige der zu schließenden Terminals geteilte Bereiche oder einen laufenden Befehl haben. Derselbe Eintrag steht im Rechtsklickmenü eines Terminal-Tabs. Siehe <a href="../features/terminal.html#arbeiten-mit-tabs">Arbeiten mit Tabs</a></td>
+</tr>
+<tr>
+<td>Tabs rechts davon schließen</td>
+<td></td>
+<td>Die Tabs hinter dem aktiven Tab schließen, der geöffnet bleibt. Fragt wie „Andere Tabs schließen“ nach. Derselbe Eintrag steht im Rechtsklickmenü eines Terminal-Tabs</td>
+</tr>
+<tr>
+<td>Alle Tabs schließen</td>
+<td></td>
+<td>Alle Tabs im aktuellen Fenster schließen; „Geschlossenen Tab wieder öffnen“ holt die Terminal-Tabs zurück</td>
+</tr>
+<tr>
+<td>Geschlossenen Tab wieder öffnen</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-t">T</kbd></span></td>
+<td>Den zuletzt geschlossenen Terminal-Tab (oder die Tabs, die ein Befehl gemeinsam geschlossen hat) mit einer neuen Sitzung wieder öffnen; ausgegraut, solange es nichts wieder zu öffnen gibt. Derselbe Eintrag steht im Rechtsklickmenü eines Terminal-Tabs. Siehe <a href="../features/terminal.html#arbeiten-mit-tabs">Arbeiten mit Tabs</a></td>
+</tr>
+<tr>
+<td>Zuletzt geschlossen ▸</td>
+<td></td>
+<td>Was Sie geschlossen haben, das Neueste zuerst, auch vor dem letzten Beenden von korTTY: ein Tab, die Tabs, die ein Befehl gemeinsam geschlossen hat, oder <em>Fenster: …</em> für die Tabs eines geschlossenen Fensters. Wählen Sie einen Eintrag, um ihn wieder zu öffnen; <strong>Liste leeren</strong> leert die Liste</td>
+</tr>
+<tr>
+<td>Neues Fenster</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-n">N</kbd></span></td>
+<td>Öffnen Sie ein zusätzliches, unabhängiges Hauptfenster</td>
+</tr>
+<tr>
+<td>Fenster schließen</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-w">W</kbd></span></td>
+<td>Schließen Sie das aktuelle Fenster</td>
+</tr>
+<tr>
+<td>Projekt öffnen…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+<td>Ein gespeichertes Projekt wiederherstellen: Sein erstes Fenster ersetzt die Tabs dieses Fensters, jedes weitere Fenster öffnet sich in einem neuen Fenster, und jedes Fenster erhält seine Position, Größe, Tabs und seinen aktiven Tab zurück. Siehe <a href="../features/projects.html#fenster">Fenster</a></td>
+</tr>
+<tr>
+<td>Zuletzt verwendet ▸</td>
+<td></td>
+<td>Unter <strong>Verbindungen</strong> die gespeicherten Verbindungen, die Sie zuletzt verwendet haben (bis zu 10, die neueste zuerst, wie oben in der Schnellverbindung), die jeweils einen Tab öffnen, der sich wie <strong>Verbinden</strong> im Connection-Manager anmeldet; unter <strong>Projekte</strong> die Projekte, die Sie zuletzt geöffnet oder gespeichert haben (bis zu 10), gefolgt von den übrigen Projekten in <code>~/.kortty/projects</code>, die sich jeweils wie <em>Projekt öffnen…</em> öffnen. Dateien, die nicht mehr existieren, werden ausgelassen. <strong>Liste leeren</strong> leert das Menü, ohne eine Verbindung oder eine Projektdatei zu löschen. Siehe <a href="../features/projects.html#zuletzt-verwendet">Zuletzt verwendet</a></td>
+</tr>
+<tr>
+<td>Projekt speichern…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span></td>
+<td>Speichern Sie jedes offene Fenster mit seiner Position, Größe und seinen Tabs als Projekt (<code>.kortty</code>)</td>
+</tr>
+<tr>
+<td>Vorherige Sitzung wiederherstellen</td>
+<td></td>
+<td>Öffnen Sie die Fenster und Tabs wieder, die korTTY vor diesem Start geöffnet hatte und die es während des Betriebs selbst speichert: Das erste Fenster öffnet sich in diesem Fenster, wenn es keine Tabs hat, sonst in einem neuen Fenster, und jedes weitere Fenster in einem neuen Fenster; Tabs, die ein Passwort, einen neuen temporären SSH-Schlüssel oder den gesperrten Tresor brauchen, warten in der Wiederherstellungsleiste. Ausgegraut, solange es keine vorherige Sitzung gibt und nachdem Sie sie einmal wiederhergestellt haben. Siehe <a href="../features/projects.html#vorherige-sitzung">Vorherige Sitzung</a></td>
+</tr>
+<tr>
+<td>Backup erstellen…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-b">B</kbd></span></td>
+<td>Erstellen Sie ein verschlüsseltes Backup (ZIP-Passwort oder GPG)</td>
+</tr>
+<tr>
+<td>Sicherung importieren…</td>
+<td></td>
+<td>Wiederherstellung aus einer Sicherungsdatei</td>
+</tr>
+<tr>
+<td>Aufhören</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-q">Q</kbd></span></td>
+<td>Beenden Sie korTTY</td>
+</tr>
+</tbody>
+</table>
+<p>Verbindungs-Einträge (Schnellverbindung, Verwalten/Importieren/Exportieren von Verbindungen) befinden sich im <a href="#verbindungen">Verbindungen</a>-Menü.</p>
+<h2 id="bearbeiten">Bearbeiten<a class="headerlink" href="#bearbeiten" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Verknüpfung</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schneiden</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-x">X</kbd></span></td>
+<td>Ausschneiden (deaktiviert für Anschlusslaschen)</td>
+</tr>
+<tr>
+<td>Kopie</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-c">C</kbd></span></td>
+<td>Kopieren Sie die Terminalauswahl</td>
+</tr>
+<tr>
+<td>Paste</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-v">V</kbd></span></td>
+<td>In das Terminal einfügen</td>
+</tr>
+<tr>
+<td>Suchen…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+<td>Suche im aktiven Tab (Terminal-Scrollback oder geöffneter Editor). Auf Windows und Linux sendet ein fokussiertes Terminal <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span> an die Shell, also öffnen Sie Suchen aus diesem Menü oder dem Rechtsklick-Menü des Terminals dort</td>
+</tr>
+<tr>
+<td>In allen Terminals suchen…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-comma">,</kbd></span></td>
+<td>Terminalausgaben in offenen Fenstern, Tabs und Terminalbereichen durchsuchen und <a href="../features/terminal.html#find-in-all-terminals">zu einem Treffer springen</a></td>
+</tr>
+<tr>
+<td>Schnellauswahl</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-space">Space</kbd></span></td>
+<td>Jede Webadresse, jeden Pfad, jede E-Mail-Adresse, UUID, IP-Adresse, jeden Git-Hash und jede Zahl mit vier oder mehr Ziffern im fokussierten Terminalbereich sowie jeden Treffer <a href="../features/terminal.html#eigene-muster-und-kurzelbuchstaben">eigener Muster</a> mit einem Kürzel versehen; tippen Sie ein Kürzel, um dessen Text zu kopieren, oder <span class="keys"><kbd class="key-shift">Shift</kbd></span> und das Kürzel, um eine Web- oder E-Mail-Adresse oder in SSH- und lokalen Shell-Tabs einen Dateipfad im Snippet-Editor zu öffnen. Außerhalb von Terminal-Tabs deaktiviert, siehe <a href="../features/terminal.html#schnellauswahl">Schnellauswahl</a></td>
+</tr>
+<tr>
+<td>Vorheriger Prompt</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span></td>
+<td>Den fokussierten Terminalbereich zum Prompt vor dem aktuellen scrollen, anhand der Markierungen einer für die <a href="../features/shell-integration.html">Shell-Integration</a> eingerichteten Shell; geht das nicht, nennt die Statusleiste den Grund. Außerhalb von Terminal-Tabs deaktiviert</td>
+</tr>
+<tr>
+<td>Nächster Prompt</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span></td>
+<td>Den fokussierten Terminalbereich zum nächsten Prompt scrollen, den seine Shell markiert hat, oder nach dem letzten zurück ans Ende. Außerhalb von Terminal-Tabs deaktiviert</td>
+</tr>
+<tr>
+<td>Letzte Ausgabe auswählen</td>
+<td></td>
+<td>Auswählen, was der zuletzt beendete Befehl im fokussierten Terminalbereich ausgegeben hat, anhand der Markierungen einer für die <a href="../features/shell-integration.html#ausgabe-eines-befehls-auswahlen-und-kopieren">Shell-Integration</a> eingerichteten Shell; die Statusleiste meldet, was ausgewählt wurde oder warum nichts. Außerhalb von Terminal-Tabs deaktiviert</td>
+</tr>
+<tr>
+<td>Letzte Ausgabe kopieren</td>
+<td></td>
+<td>In die Zwischenablage kopieren, was der zuletzt beendete Befehl im fokussierten Terminalbereich ausgegeben hat, ohne die Auswahl zu ändern. Außerhalb von Terminal-Tabs deaktiviert</td>
+</tr>
+</tbody>
+</table>
+<h2 id="verbindungen">Verbindungen<a class="headerlink" href="#verbindungen" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Artikel</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schnellverbindung…</td>
+<td>Verbinden Sie sich mit einem Host ohne zu speichern (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span>)</td>
+</tr>
+<tr>
+<td>Verbindungen verwalten…</td>
+<td>Öffnen Sie den Connection-Manager (Baum, Suche, Bearbeiten) (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-m">M</kbd></span>)</td>
+</tr>
+<tr>
+<td>Sitzungsprozesse…</td>
+<td>Listet die <a href="../features/session-isolation.html#ssh-sitzungen-in-einem-session-worker">Sitzungsprozesse</a> isolierter SSH-Sitzungen mit Speicher, CPU-Anteil und Laufzeit auf und ermöglicht es, einen Prozess zu beenden</td>
+</tr>
+<tr>
+<td>SSH-Tunnelmanager</td>
+<td>Stellen und überwachen dedizierte SSH-Tunnelverbindungen</td>
+</tr>
+<tr>
+<td>Importieren…</td>
+<td>Verbindungen von anderen Clients importieren</td>
+</tr>
+<tr>
+<td>Export…</td>
+<td>Exportverbindungen</td>
+</tr>
+<tr>
+<td>SFTP-Client…</td>
+<td>Öffnen Sie den Dual-Panel SFTP-Dateimanager (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-u">U</kbd></span>)</td>
+</tr>
+<tr>
+<td>SFTP hier öffnen</td>
+<td>Öffnen Sie den SFTP-Dateimanager über die eigene SSH-Sitzung des fokussierten Terminalbereichs, in dem Ordner, in dem sich dessen Shell befindet</td>
+</tr>
+</tbody>
+</table>
+<h2 id="konfiguration">Konfiguration<a class="headerlink" href="#konfiguration" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Artikel</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sicherheit ▸</td>
+<td>Der Tresor, der Credential-Manager, der GPG-Key- und SSH-Key-Manager sowie die bekannte Hosts-Liste; siehe <a href="#sicherheit">Sicherheit</a> unten</td>
+</tr>
+<tr>
+<td>Globale Einstellungen…</td>
+<td>Öffnen Sie das Dialogfeld für die globalen Einstellungen (alle Tabs), <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-comma">,</kbd></span></td>
+</tr>
+<tr>
+<td>System-Ruhezustand verhindern</td>
+<td>Aktivieren Sie unter macOS und Windows die aktivitätsbasierte Verhinderung des System-Ruhezustands. Der Computer bleibt nur dann wach, wenn ein Terminal angeschlossen ist, ein aktivierter Scheduler-Job in Zukunft ausgeführt wird oder ausgeführt wird oder eine KI-Anfrage ausgeführt wird. Wenn keine dieser Aktivitäten erfolgt, bleibt der Systemschlaf auch dann verfügbar, wenn das Element überprüft wird. Der Display-Ruhezustand ist davon nicht betroffen. Unter Linux ist das Element sichtbar, aber deaktiviert.</td>
+</tr>
+</tbody>
+</table>
+<p>Für jede einzelne Einstellung siehe die <a href="settings/index.html">Settings-Referenz </a>.</p>
+<h3 id="sicherheit">Sicherheit<a class="headerlink" href="#sicherheit" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Verknüpfung</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tresor entsperren…</td>
+<td></td>
+<td>Das Master-Passwort eingeben, um gespeicherte Geheimnisse zu entsperren, wenn die Abfrage beim Start ausgeschaltet ist (ausgegraut, solange der Tresor entsperrt ist)</td>
+</tr>
+<tr>
+<td>Zugangsdaten…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-m">M</kbd></span></td>
+<td>Gespeicherte Zugangsdaten verwalten (verschlüsselt). Die Tastenkombination funktioniert auch, wenn ein Terminal den Fokus hat</td>
+</tr>
+<tr>
+<td>GPG-Schlüssel…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-g">G</kbd></span></td>
+<td>GPG-Schlüssel verwalten, die für die Backup-Verschlüsselung verwendet werden</td>
+</tr>
+<tr>
+<td>SSH-Schlüssel…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-i">I</kbd></span></td>
+<td>SSH-Schlüssel und Passphrasen verwalten</td>
+</tr>
+<tr>
+<td>Bekannte Hosts…</td>
+<td></td>
+<td>Vertrauenswürdige SSH-Hostschlüssel prüfen, durchsuchen und entfernen</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tools">Tools<a class="headerlink" href="#tools" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Artikel</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Snippet-Manager…</td>
+<td>Erstellen, bearbeiten, organisieren, senden und exportieren Sie Befehls-Snippets in einem Arbeitsbereich: die Bibliothek und die Snippets, die Sie als Tabs bearbeiten, jeweils mit ihrer gespeicherten Vollständigen Code-Analyse (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-s">S</kbd></span>)</td>
+</tr>
+<tr>
+<td>Neues Snippet-Manager-Fenster</td>
+<td>Öffnet einen weiteren Snippet-Manager als eigenes Fenster, ebenfalls im Tab-Modus, um beispielsweise eine Vollständige Code-Analyse auf einem zweiten Bildschirm anzuzeigen, während die Terminals weiterhin nutzbar bleiben</td>
+</tr>
+<tr>
+<td>JobScheduler…</td>
+<td>Planen Sie Hintergrundbefehle / Snippets / KI-Agenten / KI-Swarm / SFTP / Rsync-Jobs (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-j">J</kbd></span>)</td>
+</tr>
+<tr>
+<td>Videoverwaltung…</td>
+<td>Verwalten Sie Terminalaufzeichnungen und exportieren Sie sie als WebM/MKV über <code>ffmpeg</code> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-v">V</kbd></span>)</td>
+</tr>
+<tr>
+<td>Terminalaufzeichnung starten/stoppen</td>
+<td>Aufzeichnung des aktiven Terminals umschalten (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-e">E</kbd></span>)</td>
+</tr>
+<tr>
+<td>Logdatei-Manager…</td>
+<td>Durchsuchen, filtern, anzeigen, exportieren (optional auf einen Zeitbereich gekürzt) und löschen der von <a href="../features/terminal.html#logdatei-manager">Terminal-Protokollierung</a> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-x">X</kbd></span>)</td>
+</tr>
+<tr>
+<td>Sitzungsjournale…</td>
+<td>Manage <a href="../features/session-journal.html">session journals</a>: Suchen, Öffnen, Umbenennen, Beschreiben, Exportieren und Löschen sowie Festlegen der Journaloptionen (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-j">J</kbd></span>)</td>
+</tr>
+<tr>
+<td>Sitzungsjournal starten/stoppen</td>
+<td>Toggle the session journal of the active terminal tab; starting mid-session imports the existing scrollback (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-t">T</kbd></span>)</td>
+</tr>
+<tr>
+<td>Journal-Screenshot hinzufügen</td>
+<td>Erstellen Sie einen Schnappschuss des aktiven Terminals in das laufende Sitzungsjournal (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-c">C</kbd></span>)</td>
+</tr>
+<tr>
+<td>ASCII Art…</td>
+<td>Zwei Tabs in einem Dialog: <strong>Text-Banner</strong> rendert Text als FIGlet-Banner in mehreren Schriftstilen, <strong>KI-Bild</strong> lässt ein KI-Profil ein Motiv als ASCII-Art zeichnen (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-a">A</kbd></span>)</td>
+</tr>
+</tbody>
+</table>
+<p>Die drei Einträge im Sitzungsjournal bleiben sichtbar, werden jedoch deaktiviert, wenn eine <a href="../features/session-journal.html#unternehmensrichtlinie">Unternehmensrichtlinie</a> die Funktion des Sitzungsjournals ablehnt.</p>
+<h2 id="ai">AI<a class="headerlink" href="#ai" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Artikel</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KI-Manager…</td>
+<td>Verwalten Sie KI-Profile, integrierte GGUF-Modelle, RAG-Wissensspeicher, KI-Skills, Text- und Coding-Rollen sowie <a href="../features/ai-agent-designs.html">KI-Agent Design</a> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-y">Y</kbd></span>)</td>
+</tr>
+<tr>
+<td>Gespeicherte Chats…</td>
+<td>Öffnen Sie die gespeicherten KI-Chatgespräche direkt in ihrem eigenen Fenster; ein erneutes Aufrufen bringt das vorhandene Fenster nach vorne</td>
+</tr>
+<tr>
+<td>KI-Agent…</td>
+<td>Öffnen des Terminal-KI-Agents Öffnen des Terminal-KI-Agents (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-a">A</kbd></span>)</td>
+</tr>
+<tr>
+<td>KI-Planung…</td>
+<td>Öffnen des KI-Planungsworkflows Öffnen des KI-Planungsworkflows (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-p">P</kbd></span>)</td>
+</tr>
+<tr>
+<td>KI-Schwarm…</td>
+<td>Senden Sie eine KI-Aufgabe an viele Server und vergleichen Sie die Antworten (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-s">S</kbd></span>)</td>
+</tr>
+</tbody>
+</table>
+<p>Der <strong>KI-Manager</strong> öffnet sich standardmäßig in einem Fenster, das Sie parallel zum Hauptfenster verwenden können. Wenn Sie den KI-Manager erneut aufrufen, erscheint das bereits geöffnete Fenster im Vordergrund. Der ausgewählte Reiter bleibt unterstrichen, wenn Sie den Fokus auf eines seiner Bedienelemente verschieben.</p>
+<h2 id="plugins">Plugins<a class="headerlink" href="#plugins" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Artikel</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Terminal-Effekte…</td>
+<td>Terminal-Effekt-Plugins aktivieren/deaktivieren, konfigurieren, importieren/exportieren</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ansicht">Ansicht<a class="headerlink" href="#ansicht" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Verknüpfung</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Befehlspalette…</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span></td>
+<td>Öffnen Sie die <a href="../features/command-palette.html">Befehlspalette</a>, um durch Eingabe eines Teils des Namens einen beliebigen Menübefehl oder einen Terminalbefehl wie <strong>Puffer löschen</strong> zu finden und auszuführen, zu einem offenen Tab zu wechseln, eine gespeicherte Verbindung herzustellen oder ein Snippet im Terminal auszuführen; das Tastaturkürzel funktioniert auch, wenn ein Terminal den Fokus hat und die Menüleiste ausgeblendet ist, und schließt die Palette wieder</td>
+</tr>
+<tr>
+<td>Snippet-Palette…</td>
+<td>keines (weisen Sie unter <a href="settings/keyboard.html">Einstellungen → Tastatur</a> eines zu)</td>
+<td>Öffnen Sie die Befehlspalette mit bereits eingegebenem <code>$</code>, sodass sie nur die <a href="../features/command-palette.html#snippet-palette">Snippets</a> auflistet und das gewählte im fokussierten Bereich des Terminals ausführt; ein zugewiesenes Tastenkürzel funktioniert auch, während ein Terminal den Fokus hat, und schließt die Palette wieder</td>
+</tr>
+<tr>
+<td>Dashboard anzeigen</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+<td>Schalten Sie das Verbindungs-Dashboard um</td>
+</tr>
+<tr>
+<td>Show Command Timestamps</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-t">T</kbd></span></td>
+<td>Schalten Sie die Inline-Befehlszeitstempel um</td>
+</tr>
+<tr>
+<td>Menüleiste anzeigen</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-l">L</kbd></span></td>
+<td>Die Menüleiste innerhalb des Fensters für diese Sitzung umschalten; standardmäßig sichtbar, ebenfalls über die Kontextmenüe der jeweiligen Symbolleisten verfügbar</td>
+</tr>
+<tr>
+<td>Icon-Aktionsleiste</td>
+<td>—</td>
+<td>Zeigen oder verbergen Sie die Aktionszeile über der Menüleiste unabhängig von der Verbindungszeile; gespeichert über Fenster und Neustarts</td>
+</tr>
+<tr>
+<td>Verbindungsleiste</td>
+<td>—</td>
+<td>Zeigen oder verbergen Sie die gespeicherte-Server- und Gruppenzeile unabhängig von der Aktionszeile; eine leere Verbindungszeile bleibt außerhalb der Anpassung verborgen</td>
+</tr>
+<tr>
+<td>Einsteiger-Werkzeugleiste</td>
+<td>—</td>
+<td>Zeigen Sie wichtige Aktionen in der Werkzeugebäude und speichern die gesamte gesparte Layout</td>
+</tr>
+<tr>
+<td>File Browser ▸ Show on Left</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-k">K</kbd></span></td>
+<td>Docken Sie das Lokal an <a href="../features/file-browser.html">Dateibrowser</a> links vom Terminal; Wenn Sie die aktive Seite deaktivieren, wird sie ausgeblendet</td>
+</tr>
+<tr>
+<td>Dateibrowser ▸ Rechts anzeigen</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+<td>Docken Sie das Lokal an <a href="../features/file-browser.html">Dateibrowser</a> rechts vom Terminal; Wenn Sie die aktive Seite deaktivieren, wird sie ausgeblendet</td>
+</tr>
+<tr>
+<td>KI-Agent-Panel ▸ Unten / Links andocken / Rechts andocken</td>
+<td></td>
+<td>Wählen Sie, wo sich das KI-Agent-Aktivitätspanel befindet</td>
+</tr>
+<tr>
+<td>KI-Agent-Panel ▸ In Spotlight fragen …</td>
+<td></td>
+<td>Öffnet ein Feld in der Mitte des fokussierten Terminals, das den KI-Agenten mit einem wählbaren Profil befragt (das <a href="../features/ai-agent-designs.html#schwebende-anzeigen">Spotlight</a>)</td>
+</tr>
+<tr>
+<td>KI-Agent-Panel ▸ Statusleiste ein- oder ausblenden</td>
+<td></td>
+<td>Blenden Sie die <a href="../features/ai-agent-designs.html#weitere-statusanzeigen">Statusanzeige</a> des fokussierten Terminals nach dem Ausblenden erneut ein, oder blenden Sie sie aus</td>
+</tr>
+<tr>
+<td>KI-Agent-Panel ▸ Design ...</td>
+<td></td>
+<td>Öffnen Sie den Reiter <a href="../features/ai-agent-designs.html">KI-Agent Design</a> im KI-Manager</td>
+</tr>
+<tr>
+<td>Live-Journal ▸ Links andocken / Rechts andocken</td>
+<td></td>
+<td>Andocken des <a href="../features/session-journal.html#das-live-journal-panel">Live-Journal-Panel</a> neben dem Terminal; Auswahl der aktiven Seite versteckt es</td>
+</tr>
+<tr>
+<td>Live-Journal ▸ Anzeigen/Ausblenden</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span></td>
+<td>Schalten Sie das Live-Journal-Panel auf seiner zuletzt verwendeten Seite (standardmäßig rechts)</td>
+</tr>
+<tr>
+<td>Coding-Agents ▸ Links andocken / Rechts andocken</td>
+<td></td>
+<td>Andocken Sie das <a href="../features/coding-agents.html#das-coding-agents-panel">Coding-Agents-Panel</a> neben dem Terminal; die Auswahl der aktiven Seite blendet es aus.</td>
+</tr>
+<tr>
+<td>Coding-Agents ▸ Ein-/Ausblenden</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-g">G</kbd></span></td>
+<td>Blenden Sie das Coding-Agents-Panel auf seiner zuletzt verwendeten Seite ein oder aus (standardmäßig rechts)</td>
+</tr>
+<tr>
+<td>Coding-Agents ▸ Nächster wartender Agent</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-n">N</kbd></span></td>
+<td>Holen Sie den nächsten Coding-Agent, der auf eine Entscheidung wartet, über Fenster hinweg nach vorne</td>
+</tr>
+<tr>
+<td>Seitenleiste Remote-Dateien ▸ Links andocken / Rechts andocken</td>
+<td></td>
+<td>Docken Sie das <a href="../features/terminal.html#seitenleiste-remote-dateien">Remote-Dateien-Seitenleiste</a> Neben den Fenstern jedes Terminal-Tabs; das Deaktivieren der aktiven Seite versteckt sie. Wird angeboten, wenn der aktive Tab ein SSH-Fenster hat oder die Seitenleiste aktiviert ist.</td>
+</tr>
+<tr>
+<td>Seitenleiste Remote-Dateien ▸ Seitenleiste Remote-Dateien ein-/ausblenden</td>
+<td></td>
+<td>Die Seitenleiste Remote-Dateien rechts einblenden oder ausblenden; beim Ausblenden wird zuerst nachgefragt, solange Übertragungen der Seitenleiste laufen</td>
+</tr>
+<tr>
+<td>Vergrößern</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-plus">+</kbd></span></td>
+<td>Erhöhen Sie die Schriftgröße des Terminals</td>
+</tr>
+<tr>
+<td>Herauszoomen</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-minus">-</kbd></span></td>
+<td>Verringern Sie die Schriftgröße des Terminals</td>
+</tr>
+<tr>
+<td>Zoom zurücksetzen</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-0">0</kbd></span></td>
+<td>Setzen Sie die Schriftgröße des Terminals zurück</td>
+</tr>
+<tr>
+<td>Hintergrundtransparenz</td>
+<td></td>
+<td>Schieberegler (0–100 %), der den Terminalhintergrund auf dem Desktop durchscheinen lässt, während der Text scharf bleibt; Jeder geteilte Bereich erbt den Wert. Der Wert bleibt über Neustarts hinweg gespeichert; Der Vollbildmodus macht den Hintergrund des Terminals vorübergehend undurchsichtig und stellt den Wert wieder her, wenn Sie ihn verlassen. Das Ein- und Ausschalten erfordert einen Neustart. Die Statusleiste zeigt daher einen Hinweis an, wenn Sie diesen Schwellenwert überschreiten. Wird nur in der Menüleiste im Fenster angezeigt.</td>
+</tr>
+<tr>
+<td>Bereiche ▸ Bereich teilen</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+<td>Teilen Sie den fokussierten Bereich des aktiven Terminal-Tabs auf dem eigenen Server dieses Bereichs, wie es <strong>Rechts teilen (gleicher Server)</strong> oder <strong>Unten teilen (gleicher Server)</strong> in seinem Rechtsklickmenü tut: Der neue Bereich kommt nach rechts, wenn der Bereich breit ist, und nach unten, wenn er hoch ist, und erhält den Tastaturfokus (siehe <a href="../features/terminal.html#vorgange-aufteilen">Vorgänge aufteilen</a>). Unter macOS ist die Taste <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+</tr>
+<tr>
+<td>Bereiche ▸ Rechts teilen / Unten teilen</td>
+<td></td>
+<td>Teilen Sie den fokussierten Bereich auf dem eigenen Server dieses Bereichs, wobei der neue Bereich immer rechts / unten erscheint</td>
+</tr>
+<tr>
+<td>Bereiche ▸ Bereich schließen</td>
+<td></td>
+<td>Schließen Sie den fokussierten Bereich des aktiven Tabs ohne Nachfrage; die Tastatur wechselt in den ersten verbleibenden Bereich. Deaktiviert, solange der Tab nur einen Bereich hat</td>
+</tr>
+<tr>
+<td>Bereiche ▸ Zum Bereich links / rechts / darüber / darunter</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-left">Left</kbd></span> / <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-right">Right</kbd></span> / <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span> / <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span></td>
+<td>Setzen Sie den Tastaturfokus auf den <a href="../features/terminal.html#vorgange-aufteilen">geteilten Bereich</a> auf dieser Seite des fokussierten Bereichs im aktiven Tab; am Rand des Tabs geschieht nichts. Verfügbar, solange der aktive Tab zwei oder mehr Bereiche hat. Unter macOS sind die Tasten <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-option">Option</kbd></span> mit einer Pfeiltaste</td>
+</tr>
+<tr>
+<td>Bereiche ▸ Nächster Bereich / Vorheriger Bereich</td>
+<td></td>
+<td>Setzen Sie den Tastaturfokus auf den nächsten oder vorherigen Bereich des aktiven Tabs; nach dem letzten geht es wieder von vorn los</td>
+</tr>
+<tr>
+<td>Bereiche ▸ Bereich maximieren</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span></td>
+<td>Lassen Sie den fokussierten Bereich des aktiven Tabs den ganzen Tab ausfüllen, oder zeigen Sie wieder alle seine Bereiche; das Häkchen zeigt, ob ein Bereich maximiert ist. Teilen, Schließen oder Verschieben eines Bereichs und das Wechseln des Fokus in einen anderen Bereich zeigen ebenfalls wieder alle Bereiche (siehe <a href="../features/terminal.html#vorgange-aufteilen">Vorgänge aufteilen</a>). Verfügbar, solange der aktive Tab zwei oder mehr Bereiche hat. Unter macOS ist die Taste <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span></td>
+</tr>
+<tr>
+<td>Bereiche ▸ Broadcast an alle Bereiche dieses Tabs</td>
+<td></td>
+<td>Schalten Sie den <a href="../features/terminal.html#broadcast-modus">Broadcast-Modus</a> des aktiven Tabs ein oder aus, wie es <em>Extras → Broadcast-Modus</em> im Rechtsklickmenü eines Bereichs tut; das Häkchen zeigt, ob er eingeschaltet ist. Zum Einschalten sind zwei oder mehr Bereiche nötig</td>
+</tr>
+<tr>
+<td>Multi-Exec ▸ Diesen Bereich einbeziehen</td>
+<td></td>
+<td>Lassen Sie den fokussierten Bereich des aktiven Terminal-Tabs an <a href="../features/terminal.html#multi-exec">Multi-Exec</a> teilnehmen, sodass das, was Sie darin tippen, auch an die anderen teilnehmenden Bereiche in jedem Tab und Fenster geht, oder nehmen Sie ihn wieder heraus; das Häkchen zeigt, ob er teilnimmt. <em>Extras → Multi-Exec: Diesen Bereich einbeziehen</em> im Rechtsklickmenü eines Bereichs tut dasselbe für diesen Bereich</td>
+</tr>
+<tr>
+<td>Multi-Exec ▸ Alle Bereiche dieses Tabs einbeziehen</td>
+<td></td>
+<td>Lassen Sie jeden Bereich des aktiven Terminal-Tabs an Multi-Exec teilnehmen, oder nehmen Sie alle heraus, wenn bereits alle teilnehmen; das Häkchen zeigt, ob sie teilnehmen. Das Rechtsklickmenü des Tabs hat denselben Eintrag</td>
+</tr>
+<tr>
+<td>Multi-Exec ▸ Alle Terminals dieses Fensters einbeziehen</td>
+<td></td>
+<td>Lassen Sie jeden Bereich jedes Terminal-Tabs dieses Fensters an Multi-Exec teilnehmen</td>
+</tr>
+<tr>
+<td>Multi-Exec ▸ Multi-Exec beenden</td>
+<td></td>
+<td>Nehmen Sie jeden Bereich jedes Fensters aus Multi-Exec heraus, wie es <strong>Beenden</strong> in der Statusleiste tut. Verfügbar, solange ein Bereich teilnimmt</td>
+</tr>
+<tr>
+<td>Hervorhebung ▸ Hervorhebung ein</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-h">H</kbd></span></td>
+<td>Schalten Sie die <a href="../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a> für den fokussierten Bereich des aktiven Tabs ein oder aus; beim Wiedereinschalten kehrt der Regelsatz zurück, den der Bereich zuletzt gezeigt hat. Gilt nur für die laufende Sitzung</td>
+</tr>
+<tr>
+<td>Hervorhebung ▸ Keine / Regelsatz</td>
+<td></td>
+<td>Wählen Sie den Regelsatz, den der fokussierte Bereich zeigt: <strong>Keine</strong>, einen mitgelieferten Regelsatz (<strong>Fehler und Warnungen</strong>, <strong>Netzwerkadressen</strong>, <strong>Netzwerkgeräte</strong>) oder einen eigenen. Gilt nur für die laufende Sitzung</td>
+</tr>
+<tr>
+<td>Hervorhebung ▸ Regelsätze verwalten…</td>
+<td></td>
+<td>Öffnen Sie den <a href="../features/highlighting.html#ihre-eigenen-regelsatze">Regelsatz-Editor</a>, um eigene Regelsätze anzulegen, zu ändern, zu duplizieren oder zu löschen und die mitgelieferten anzusehen; er öffnet sich mit dem Regelsatz, den der fokussierte Bereich zeigt</td>
+</tr>
+<tr>
+<td>Terminal-Effekt ▸</td>
+<td></td>
+<td>Wählen Sie den <a href="../features/terminal-effect-plugins.html">Terminal-Effekt</a> des aktiven Terminal-Tabs: <strong>Keine</strong> oder einen der installierten Effekt-Plugins. Das Untermenü ist ausgegraut, solange Terminal-Effekte ausgeschaltet sind; der Animationsgeschwindigkeits-Schieberegler unter den Plugins ist nur aktiviert, wenn ein Plugin aktiv ist</td>
+</tr>
+<tr>
+<td>Vollbild</td>
+<td><span class="keys"><kbd class="key-f12">F12</kbd></span></td>
+<td>Fenster-Vollbild umschalten</td>
+</tr>
+<tr>
+<td>Nur Terminal-Vollbild</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+<td>Zeigt das gesamte korTTY-Fenster an – einschließlich Menüs, Registerkarten und Statusleiste – in der vorherigen Fenstergröße und zentriert auf einem leeren Vollbildhintergrund, wodurch der Desktop und andere Fenster ausgeblendet werden</td>
+</tr>
+<tr>
+<td>Terminal-Bildlaufleisten im Vollbildmodus ausblenden</td>
+<td></td>
+<td>Bildlaufleisten auch im Vollbildmodus ausblenden</td>
+</tr>
+</tbody>
+</table>
+<p>In <strong>Nur korTTY Applikationsfenster</strong>, ist die Umgebung immer rein schwarz.</p>
+<h2 id="teamarbeit">Teamarbeit<a class="headerlink" href="#teamarbeit" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Artikel</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Teamwork-Einstellungen…</td>
+<td>Gemeinsam genutzte Verbindungsquellen und Synchronisierung konfigurieren</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hilfe">Hilfe<a class="headerlink" href="#hilfe" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Verknüpfung</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anleitung</td>
+<td><span class="keys"><kbd class="key-f1">F1</kbd></span></td>
+<td>Öffnen Sie diese Dokumentation innerhalb von korTTY</td>
+</tr>
+<tr>
+<td>Über korTTY</td>
+<td></td>
+<td>Versions- und Projektinformationen</td>
+</tr>
+</tbody>
+</table>
+<p>Die Anleitung verfügt über eigene Schaltflächen für die Textgröße im oberen linken Bereich ihres Fensters: <code>A-</code>, der aktuelle Prozentsatz, und <code>A+</code>. Das Klicken auf den Prozentsatz setzt den Wert zurück. Die gleichen drei Aktionen können über Tastenkombinationen durchgeführt werden: <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-plus">+</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-minus">-</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-0">0</kbd></span>. korTTY erinnert sich an die Größe, wobei diese die gesamte Fensterfläche ausfüllt – die Seite und, wenn sie geöffnet ist, den nebenstehenden KI-Suche-Panel. Siehe <a href="settings/appearance.html#textgroe-der-anleitung">Anleitung-Textgröße</a>.</p>
+<p>Screenshots und Diagramme werden durch Klicken vergrößert: Das Bild wird über der Seite in der größtmöglichen Größe geöffnet, die das Fenster zulässt, mit den Schaltflächen <strong>−</strong> / <em><strong>+</strong> und einem Prozentsatz, der es auf die angepasste Größe zurücksetzt. Zoomen Sie weiter, um eine einzelne Einstellungszeile zu lesen, ziehen Sie das Bild zum Schwenken und schließen Sie es mit *×</em>*, <span class="keys"><kbd class="key-escape">Esc</kbd></span> oder einem Klick neben dem Bild. <span class="keys"><kbd class="key-control">Ctrl</kbd></span> und der Radzoom ebenfalls. Dasselbe funktioniert auch im Online-Ratgeber.</p>
+<h2 id="jobscheduler-status">JobScheduler Status<a class="headerlink" href="#jobscheduler-status" title="Permanent link">&para;</a></h2>
+<p>Dieses Menü befindet sich nach <strong>Hilfe</strong> und erscheint nur, wenn die Option <strong>Jobs-Anzeige in der Menüleiste anzeigen</strong> des <a href="../features/jobscheduler.html">JobScheduler</a> aktiviert ist und ein geplanter Eintrag aktiv ist. Es beginnt immer mit <strong>JobScheduler öffnen…</strong>. Während Jobs laufen listet es einen <strong>Laufende Jobs</strong>-Kopf, eine Statuszeile pro Job und ein <strong>Abbrechen</strong>-Element pro Job; die Abbrechen-Elemente funktionieren ohne Fenster. Darunter listet <strong>Nächste Jobs</strong> die wartenden geplanten Jobs mit ihren Startzeiten.</p>
+<h2 id="macos-dock-menuleiste">macOS Dock &amp; Menüleiste<a class="headerlink" href="#macos-dock-menuleiste" title="Permanent link">&para;</a></h2>
+<p>Unter macOS läuft die gepackte App weiterhin im Hintergrund (damit der JobScheduler geplante Jobs ausführen kann), auch nachdem das letzte Fenster geschlossen wurde. korTTY fügt daher zwei zusätzliche Einstiegspunkte hinzu, damit es erreichbar – und beendet – bleibt, auch wenn kein Fenster geöffnet ist:</p>
+<ul>
+<li><strong>Dock-Icon-Menü</strong> — Rechtsklick auf das Dock-Symbol von korTTY für schnelle Aktionen: <strong>Neues Fenster</strong>, <strong>Neuer Tab im aktuellen Fenster</strong>, <strong>Verbindungen verwalten…</strong>, <strong>Projekt öffnen…</strong>, <strong>Anleitung</strong>, <strong>Über korTTY</strong> und <strong>Beenden</strong>.</li>
+<li><strong>Menüleisten-(Status-)Symbol</strong> – ein Taskleistensymbol mit <strong>Neues Fenster</strong> und <strong>Beenden</strong>; Durch Klicken auf das Symbol wird ein neues Fenster geöffnet.</li>
+</ul>
+<p>Beide bieten ein zuverlässiges <strong>Beenden</strong>, selbst wenn jedes Fenster geschlossen ist.</p>
+<p>Die Menüleiste oben auf dem Bildschirm bleibt ebenfalls bestehen, wenn Sie das letzte Fenster schließen, und solange kein korTTY-Fenster den Fokus hat, kann sie noch die Menüleiste eines Fensters sein, das Sie geschlossen haben. Ihre Einträge wirken dann im zuletzt verwendeten korTTY-Fenster, das in den Vordergrund kommt, oder öffnen zuerst ein neues Fenster, wenn keines geöffnet ist: <strong>Neuer Tab</strong> öffnet dort die Schnellverbindung, <strong>Verbindungen verwalten...</strong> den Connection-Manager. <strong>Neues Fenster</strong>, <strong>Beenden</strong>, <strong>Ruhezustand verhindern</strong>, <strong>Multi-Exec beenden</strong> und das Abbrechen eines laufenden Jobs brauchen kein Fenster. <strong>Tab schließen</strong>, <strong>Alle Tabs schließen</strong>, <strong>Fenster schließen</strong>, <strong>Bereich schließen</strong>, <strong>Ausschneiden</strong>, <strong>Kopieren</strong>, <strong>Einfügen</strong>, <strong>Broadcast an alle Bereiche dieses Tabs</strong> und die drei Einträge <strong>… einbeziehen</strong> von <em>Ansicht → Multi-Exec</em> bewirken aus der Menüleiste eines geschlossenen Fensters nichts, sodass sie in einem Fenster, das Sie gerade nicht sehen, nie einen Tab oder Bereich schließen, nichts einfügen und nicht ändern, wohin Ihre Eingabe geht.</p>
+<footer><a href="../getting-started/main-window.html">← Übersicht des Hauptfensters</a><a href="keyboard-shortcuts.html">Tastaturkürzel →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#datei">Datei</a><a href="#bearbeiten">Bearbeiten</a><a href="#verbindungen">Verbindungen</a><a href="#konfiguration">Konfiguration</a><a href="#tools">Tools</a><a href="#ai">AI</a><a href="#plugins">Plugins</a><a href="#ansicht">Ansicht</a><a href="#teamarbeit">Teamarbeit</a><a href="#hilfe">Hilfe</a><a href="#jobscheduler-status">JobScheduler Status</a><a href="#macos-dock-menuleiste">macOS Dock &amp; Menüleiste</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Serielle Verbindungen · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/serial.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="current" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="serielle-verbindungen">Serielle Verbindungen<a class="headerlink" href="#serielle-verbindungen" title="Permanent link">&para;</a></h1>
+<p>Eine <strong>Serielle</strong> Verbindung öffnet ein Terminal auf einem seriellen Port dieses Computers statt auf einem Netzwerkhost, ähnlich den seriellen Sitzungen von PuTTY: der Konsolenport eines Routers oder Switches, ein Mikrocontroller-Board, ein Modem oder ein beliebiges Gerät hinter einem USB-zu-Seriell-Adapter. Sie ist als Protokoll sowohl in der <strong>Schnellverbindung</strong> als auch im <strong>Connection-Manager</strong> auf Windows, macOS und Linux wählbar.</p>
+<p>Es gibt keine Anmeldung und keinen Passwort-Prompt: Was Sie eingeben, wird über die Leitung gesendet, und was das Gerät sendet, wird im Tab angezeigt. Host, Port, Benutzername und Authentifizierung werden nicht verwendet und sind in den Dialogen deaktiviert.</p>
+<h2 id="einstellungen">Einstellungen<a class="headerlink" href="#einstellungen" title="Permanent link">&para;</a></h2>
+<p>Wählen Sie <strong>Seriell</strong> als Protokoll und füllen Sie anschließend die seriellen Zeilen darunter aus.</p>
+<table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Serielle Schnittstelle:</strong></td>
+<td>Der zu öffnende Port: <code>COM3</code> unter Windows, <code>/dev/ttyUSB0</code> oder <code>/dev/ttyACM0</code> unter Linux, <code>/dev/cu.usbserial-…</code> unter macOS. Die Liste zeigt die Ports, die beim Öffnen des Dialogs vorhanden waren, jeweils mit der Beschreibung des Treibers; mit <strong>Aktualisieren</strong> wird erneut gesucht, nachdem Sie einen Adapter angeschlossen haben. Sie können auch einen Port eingeben, der noch nicht angeschlossen ist. Unter macOS erscheint jeder Port einmal, als sein <code>cu.</code>-Gerät, das geöffnet wird, ohne auf ein Trägersignal zu warten.</td>
+</tr>
+<tr>
+<td><strong>Geschwindigkeit (Baud):</strong></td>
+<td>300 bis 921600 aus der Liste oder eine andere, eingegebene Rate (bis zu 20000000). Standard: 9600.</td>
+</tr>
+<tr>
+<td><strong>Datenbits / Parität / Stoppbits:</strong></td>
+<td>5–8 Datenbits; <strong>Keine Parität</strong>, <strong>Ungerade</strong>, <strong>Gerade</strong>, <strong>Mark</strong> oder <strong>Space</strong>; <strong>1 Stoppbit</strong>, <strong>1,5 Stoppbits</strong> oder <strong>2 Stoppbits</strong>. Standard: 8 Datenbits, keine Parität, 1 Stoppbit (8N1).</td>
+</tr>
+<tr>
+<td><strong>Flusskontrolle:</strong></td>
+<td><strong>Keine</strong> (Standard), <strong>RTS/CTS (Hardware)</strong>, <strong>XON/XOFF (Software)</strong> oder <strong>DSR/DTR</strong>.</td>
+</tr>
+<tr>
+<td><strong>Enter sendet:</strong></td>
+<td><strong>CR</strong> (Standard), <strong>LF</strong> oder <strong>CR LF</strong>: welches Zeichen die <span class="keys"><kbd class="key-enter">Enter</kbd></span>-Taste übermittelt, für Geräte, die einen Zeilenumbruch erwarten. Andere Tasten werden unverändert gesendet.</td>
+</tr>
+<tr>
+<td><strong>Leitungsoptionen:</strong></td>
+<td><strong>DTR beim Verbinden setzen</strong> und <strong>RTS beim Verbinden setzen</strong> (beide aktiviert, wie in PuTTY): Einige Boards, darunter Arduino, werden zurückgesetzt, wenn DTR hochgeht; deaktivieren Sie es daher, damit sie weiterlaufen. Ein Flusssteuerungsmodus, der eine Leitung verwendet, behält sie für sich, und sein Kontrollkästchen ist deaktiviert. <strong>Lokales Echo</strong> zeigt Ihre eigene Eingabe an, für Geräte, die diese nicht zurückgeben.</td>
+</tr>
+</tbody>
+</table>
+<p>Die Einstellungen werden mit der Verbindung gespeichert und bleiben beim Duplizieren, Exportieren und Importieren erhalten; wählen Sie eine gespeicherte serielle Verbindung in der Schnellverbindung aus, werden sie im Formular angezeigt. Eine Verbindung ohne Namen wird nach ihrem Port und ihrer Geschwindigkeit benannt, beispielsweise <code>COM3 @ 115200</code>.</p>
+<p><strong>Zeichenkodierung</strong> im Verbindungseditor gilt auch für serielle Verbindungen: <strong>Standard verwenden</strong> folgt <em>Einstellungen → Terminal → Kodierung</em>; viele Geräte senden reines ASCII oder ISO-8859-1.</p>
+<h2 id="arbeiten-in-einem-seriellen-tab">Arbeiten in einem seriellen Tab<a class="headerlink" href="#arbeiten-in-einem-seriellen-tab" title="Permanent link">&para;</a></h2>
+<p><strong>Break senden</strong> hält die Leitung für ein Viertel einer Sekunde im Break-Zustand, wodurch ein Cisco-Gerät in den ROMMON übergeht oder ein SysRq an eine Linux-Konsole gesendet wird. Sie finden es im Kontextmenü des Terminals eines seriellen Panels sowie in <strong>Verbindungen → Break senden</strong> für das fokussierte Panel. Der Menüpunkt hat standardmäßig keine Taste; weisen Sie ihm eine in <em>Einstellungen → Tastatur</em> zu.</p>
+<p>Eine serielle Leitung hat keine Fenstergröße, daher informiert das Ändern der Tab-Größe das Gerät nicht. Wenn der Adapter abgezogen wird oder sein Treiber aufgibt, bleibt der Tab geöffnet und zeigt die Meldung <em>Serielle Schnittstelle … getrennt</em> sowie das Angebot zum erneuten Verbinden an, wie bei einer abgebrochenen Netzwerkverbindung.</p>
+<p>Beim Schließen eines seriellen Tabs wird <em>Serielle Schnittstelle schließen?</em> abgefragt, sofern die Verbindung nicht ohne Bestätigung geschlossen werden kann.</p>
+<p>Im Connection-Manager zeigt eine serielle Verbindung ein Steckersymbol, ihre Port- und Leitungseinstellungen (<code>COM3 · 9600 8N1</code>) sowie <strong>Serielle Schnittstelle</strong> und <strong>Leitung</strong> im Inspektor. SFTP, Tunnel, der Jump-Server, die Host-Key-Prüfung, der KI-Swarm und geplante Headless-Läufe benötigen einen Netzwerk-Host und stehen für serielle Verbindungen nicht zur Verfügung.</p>
+<h2 id="importieren">Importieren<a class="headerlink" href="#importieren" title="Permanent link">&para;</a></h2>
+<p>Serielle Sitzungen in einer <strong>MobaXterm</strong>-Sitzungsdatei (<code>.mxtsessions</code>, <code>MobaXterm.ini</code>) und ein <strong>PuTTY Connection-Manager</strong>-CSV-Export werden als serielle Verbindungen mit ihrem Port und ihrer Geschwindigkeit importiert; die übrigen Leitungseinstellungen starten mit 8N1 ohne Flusssteuerung. Aus MobaXterm wird ein Windows-Port, der als <code>COM3 (USB Serial Port (COM3))</code> angezeigt wird, zu <code>COM3</code>.</p>
+<h2 id="berechtigungen-und-fehlerbehebung">Berechtigungen und Fehlerbehebung<a class="headerlink" href="#berechtigungen-und-fehlerbehebung" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Meldung</th>
+<th>Empfohlene Maßnahmen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Serielle Schnittstelle … wurde nicht gefunden.</em></td>
+<td>Schließen Sie den Adapter ein, drücken Sie <strong>Aktualisieren</strong> und wählen Sie den Port erneut aus; USB-Adapter können nach dem erneuten Einstecken einen anderen Namen erhalten. Unter Windows listet der Geräte-Manager den Port unter <em>Ports (COM &amp; LPT)</em>.</td>
+</tr>
+<tr>
+<td><em>Serielle Schnittstelle … wird von einem anderen Programm verwendet.</em></td>
+<td>Schließen Sie das andere Terminalprogramm oder den Tab, der den Port geöffnet hat. korTTY öffnet einen Port exklusiv.</td>
+</tr>
+<tr>
+<td><em>Sie dürfen die serielle Schnittstelle … nicht öffnen.</em></td>
+<td>Fügen Sie unter Linux Ihren Benutzer der <code>dialout</code>-Gruppe (<code>uucp</code> unter Arch Linux) hinzu und melden Sie sich erneut an.</td>
+</tr>
+<tr>
+<td><em>… hat die Leitungseinstellungen abgelehnt.</em></td>
+<td>Der Adapter unterstützt diese Geschwindigkeit nicht; wählen Sie eine Standardrate.</td>
+</tr>
+</tbody>
+</table>
+<p>Das Flatpak-Paket verfügt über Gerätezugriff (<code>--device=all</code>), sodass serielle Ports unter <code>/dev</code> innerhalb der Sandbox sichtbar sind; die <code>dialout</code>-Gruppenmitgliedschaft auf dem Host gilt weiterhin.</p>
+<h2 id="unternehmensrichtlinie">Unternehmensrichtlinie<a class="headerlink" href="#unternehmensrichtlinie" title="Permanent link">&para;</a></h2>
+<p>Eine Organisation kann serielle Verbindungen mit <code>serial-connections = "deny"</code> in ihrer <a href="../reference/enterprise-policy.html#rulefeatures">Unternehmensrichtlinie</a> verbieten. Der Verbindungseditor und die Schnellverbindung bieten dann für neue Verbindungen nicht mehr <strong>Seriell</strong> an, und das Öffnen einer gespeicherten oder importierten seriellen Verbindung wird mit <em>Die Richtlinie Ihrer Organisation erlaubt keine seriellen Verbindungen.</em> abgelehnt. Die Server-Allowlist der Richtlinie gilt nicht für serielle Ports, da diese keinen Host haben.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Eine serielle Sitzung läuft innerhalb von korTTY selbst. Sie kann nicht in einem eigenen Prozess oder einer eigenen Sandbox <a href="session-isolation.html">isoliert</a> werden; wenn Ihre Organisation Isolation erfordert, öffnet korTTY den Port nicht.</p>
+</div>
+<footer><a href="jump-server.html">← Jump-Server (Bastion Host)</a><a href="sftp.html">SFTP-Dateimanager →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#einstellungen">Einstellungen</a><a href="#arbeiten-in-einem-seriellen-tab">Arbeiten in einem seriellen Tab</a><a href="#importieren">Importieren</a><a href="#berechtigungen-und-fehlerbehebung">Berechtigungen und Fehlerbehebung</a><a href="#unternehmensrichtlinie">Unternehmensrichtlinie</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/serial.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

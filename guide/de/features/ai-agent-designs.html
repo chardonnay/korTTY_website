@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>KI-Agent-Designs · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/ai-agent-designs.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="current" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="ki-agent-designs">KI-Agent-Designs<a class="headerlink" href="#ki-agent-designs" title="Permanent link">&para;</a></h1>
+<p><em>KI → KI-Manager → KI-Agent Design</em> bestimmt, wie die Ausführungen des <a href="ai-tools.html">KI-Agent</a> im Terminal angezeigt werden: als Zeilen im Terminal selbst, in einer schmalen Leiste darunter oder darüber, auf einer Schiene oder in einer Spalte daneben, als Karte, die darüber schwebt, im klassischen Aktivitäts-Panel oder in einer Kombination davon. Eine <strong>Kombination</strong> wählt für jede Rolle ein Design aus, und Sie können eine Kombination als Standard festlegen und einzelnen Verbindungen eine andere zuweisen.</p>
+<p>Öffnen Sie <strong>KI → KI-Manager → KI-Agent Design</strong>. <strong>Ansicht → KI-Agent-Panel → Design ...</strong> öffnet den KI-Manager und wählt diesen Reiter direkt aus. Wenn <strong>Tool-Fenster als Tabs öffnen</strong> aktiviert ist, öffnet sich der KI-Manager im Hauptfenster. Sperrt eine Organisationsrichtlinie Plugins, sind der Reiter und der Schnellzugriff im Menü Ansicht deaktiviert.</p>
+<h2 id="rollen-und-designs">Rollen und Designs<a class="headerlink" href="#rollen-und-designs" title="Permanent link">&para;</a></h2>
+<p>Die Tabelle listet jedes Design mit seiner Nummer, gruppiert nach Rolle. Ein Haken in <strong>Aktiv</strong> wählt das Design für seine Rolle in der angezeigten Kombination aus, sodass jede Rolle immer genau einen Haken hat.</p>
+<table>
+<thead>
+<tr>
+<th>Rolle</th>
+<th>Was es entscheidet</th>
+<th>Designs, die Sie wählen können</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verlauf</td>
+<td>Hier werden die Schritte eines Laufs aufgelistet</td>
+<td><strong>Blöcke im Terminal</strong> (03), <strong>Zeitachse an der Seite</strong> (02), <strong>Plan und Ausführung</strong> (06), <strong>Kartenstapel</strong> (07), <strong>tmux-Bereich</strong> (09), <strong>Gesprächsverlauf</strong> (13), <strong>Protokoll-Tabelle</strong> (16), <strong>Fokus-Modus</strong> (17), <strong>Klassisches Panel</strong></td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Eine kompakte Anzeige des aktuellen Standes der Ausführung, neben dem Verlauf</td>
+<td><strong>Linienplan</strong> (08), <strong>Powerline-Statuszeile</strong> (01), <strong>Minimap-Schiene</strong> (11), <strong>Kopfleiste mit Schublade</strong> (12), <strong>Neon-Laufschrift</strong> (18), <strong>Milchglas-HUD</strong> (04), <strong>Spotlight und Pille</strong> (05), <strong>Meldungen am Rand</strong> (10), <strong>Orbit-Anzeige</strong> (15), <strong>Keine Statusanzeige</strong></td>
+</tr>
+<tr>
+<td>Freigabe</td>
+<td>Wo Freigabe-Anfragen beantwortet werden</td>
+<td><strong>Im Verlauf</strong>, <strong>Vorschlag an der Cursorzeile</strong> (14)</td>
+</tr>
+<tr>
+<td>Anordnung</td>
+<td>Wo die Teile platziert werden</td>
+<td><strong>Fest</strong>, <strong>Bild im Bild</strong> (19), <strong>Mitdenkendes Dock</strong> (20)</td>
+</tr>
+</tbody>
+</table>
+<p>Eine von einer neueren korTTY-Version gespeicherte Kombination, die ein Design benennt, das diese Version nicht kennt, verwendet stattdessen das Design der Standardkombination für diese Rolle.</p>
+<h2 id="kombinationen">Kombinationen<a class="headerlink" href="#kombinationen" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Kombination</th>
+<th>Verlauf</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard (Blöcke + Linienplan)</td>
+<td>Blöcke im Terminal</td>
+<td>Linienplan</td>
+</tr>
+<tr>
+<td>Klassisch</td>
+<td>Klassisches Panel</td>
+<td>Keine Statusanzeige</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Standard</strong> ist die Vorgabe für jede Verbindung, die keine eigene Kombination wählt; die Vorgabe ist in der Liste mit ★ markiert. Die beiden eingebauten Kombinationen können nicht geändert werden: Wenn Sie ein anderes Design auswählen, während eine dieser angezeigt wird, erstellen Sie Ihre eigene Kopie mit dieser Änderung. <strong>Neu</strong> startet eine Kopie der Standardkombination, <strong>Duplizieren</strong> kopiert die angezeigte, <strong>Umbenennen</strong> und <strong>Löschen</strong> wirken sich auf Ihre eigenen Kombinationen aus, und <strong>Als Standard verwenden</strong> macht die angezeigte Kombination zur Vorgabe. Das Löschen der Vorgabe lässt <strong>Standard</strong> erneut als Vorgabe gelten. Jede Änderung wird sofort gespeichert.</p>
+<h2 id="vorschau">Vorschau<a class="headerlink" href="#vorschau" title="Permanent link">&para;</a></h2>
+<p>Die Vorschau ist ein echtes Terminalpaneel mit einer kurzen Shell-Sitzung, in der eine Beispielausführung abgespielt wird: Der Agent untersucht die Sitzung, analysiert sie, führt zwei Befehle aus, bittet darum, das Journal zu verkleinern, erhält die Antwort <strong>1</strong> und beendet sich mit seiner Antwort. Er verwendet Ihre Standardterminalfarben und Schrift, etwas kleiner. Das Auswählen einer Zeile in der Tabelle zeigt dieses Design in der aktuellen Kombination an, ohne es zu speichern; <strong>Erneut abspielen</strong> startet die Ausführung erneut.</p>
+<h2 id="blocke-im-terminal-03">Blöcke im Terminal (03)<a class="headerlink" href="#blocke-im-terminal-03" title="Permanent link">&para;</a></h2>
+<p>Der Lauf erscheint als Block direkt über der Promptzeile des Shells. Sein Header nennt den Agenten und Ihre Frage, zeigt die vergangene Zeit sowie die gemeldeten Tokens; darunter gibt es eine Zeile pro Schritt mit dessen Ergebnis, und der laufende Schritt zeigt einen kleinen Spinner. korTTY schreibt den Block direkt in das Terminal und sendet nichts an den Server, und die Promptzeile, in der Sie tippen, wird nie neu geschrieben, sodass Sie den nächsten Befehl eingeben können, während der Agent arbeitet.</p>
+<ul>
+<li><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-r">R</kbd></span> zeigt oder verbirgt die Details der Schritte, <span class="keys"><kbd class="key-escape">Esc</kbd></span> oder <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-c">C</kbd></span> bricht den Lauf ab.</li>
+<li>Eine Genehmigung listet die geplanten Befehle mit den Tasten <strong>1</strong> (einmal erlauben), <strong>2</strong> (immer erlauben) und <strong>3</strong> (abbrechen); während sie geöffnet ist, beantworten diese Ziffern die Genehmigung und erreichen die Shell nicht.</li>
+<li>Wenn die Ausführung endet, wird der Block zu einer Überschrift mit ✓ (oder <em>abgebrochen</em>, <em>fehlgeschlagen</em>), der Anzahl der Schritte, der Zeit und den Tokens zusammengeklappt, gefolgt von der Antwort. Der Block bleibt dann im Scrollback wie jede andere Ausgabe und wird in das Sitzungsjournal aufgenommen.</li>
+<li>Die Antwort ist Teil des Blocks, daher gilt die Option <strong>Endergebnis auch im Terminal anzeigen</strong> der Ausführungsdialog nur für Kombinationen ohne Blöcke.</li>
+<li>Solange ein Vollbildprogramm wie <code>less</code> oder <code>vim</code> geöffnet ist, wartet der Block und holt anschließend auf. Ein Block, der während der Ausführung vom Bildschirm gescrollt wurde, setzt in einem neuen Block über dem Prompt fort.</li>
+</ul>
+<h2 id="linienplan-08">Linienplan (08)<a class="headerlink" href="#linienplan-08" title="Permanent link">&para;</a></h2>
+<p>Eine schmale Leiste unter dem Terminal zeigt die Ausführung als Metro-Linie: eine Station pro Befehl, Analyse und Frage sowie eine <strong>Antwort</strong>-Station am Ende. Erreichte Stationen sind ausgefüllt, die aktuelle pulsiert, eine Station, die auf Ihre Eingabe wartet, leuchtet amberfarben und ein Licht bewegt sich entlang der Linie, während die Ausführung fortschreitet; wenn es mehr Stationen gibt als passen, werden die ältesten zusammengefasst als <em>+N</em>. Die Leiste zeigt außerdem die Frage, die Tokens und die Zeit an und verfügt über Schaltflächen zum Pausieren, Abbrechen und Ausblenden.</p>
+<p>Die Leiste blendet sich einige Sekunden nach dem Ende der letzten Ausführung aus; die Verzögerung wird im Dialog festgelegt. <em>Ansicht → KI-Agent-Panel → Statusleiste ein- oder ausblenden</em> blendet sie wieder ein oder aus.</p>
+<h2 id="weitere-statusanzeigen">Weitere Statusanzeigen<a class="headerlink" href="#weitere-statusanzeigen" title="Permanent link">&para;</a></h2>
+<p>Wie der <strong>Linienplan</strong> (08) folgt jede Anzeige hier der Terminal-Ausführung, die auf Eingabe wartet, oder andernfalls deren neuester noch laufender Ausführung, und blendet nach dem Ende der letzten Ausführung aus. <em>Ansicht → KI-Agent-Panel → Statusleiste ein- oder ausblenden</em> blendet eine davon wieder ein oder aus. Eine Anzeige oberhalb oder neben dem Terminal nimmt dem Terminal Platz weg, während sie angezeigt wird.</p>
+<ul>
+<li><strong>Powerline-Statuszeile (01)</strong> — Eine Zeile unter dem Terminal im Powerline-Stil: der Agent, der Schritt, an dem er arbeitet (mit Spinner), wie viele Befehle er ausgeführt hat, die Tokens und die Zeit. ▴ faltet die Schritte der Ausführung über die untersten Terminalzeilen auf und ▾ faltet sie wieder zusammen; eine offene Genehmigung faltet sie von selbst auf.</li>
+<li><strong>Kopfleiste mit Schublade (12)</strong> — Eine Leiste über dem Terminal, die nicht im Weg des Prompts und der neuesten Ausgabe steht. Eine schimmernde Linie zeigt an, dass der Agent arbeitet, und wird grün oder rot, wenn die Ausführung endet; darunter die Anzahl der Befehle und der aktuelle Schritt. ▾ klappt die Schritte über die ältere Ausgabe.</li>
+<li><strong>Minimap-Schiene (11)</strong> — Eine schmale Schiene am rechten Rand des Terminals mit einem farbigen Segment pro Schritt: blau für Befehle, violett für Analysen, bernsteinfarben für Fragen, rot für Fehler. Der laufende Schritt leuchtet. Beim Zeigen auf ein Segment wird eine Linse mit dem Schritt, seinem Ergebnis und den ersten Zeilen seiner Details angezeigt. Die Schiene hat keine Schaltflächen; <span class="keys"><kbd class="key-escape">Esc</kbd></span> bricht die Ausführung ab.</li>
+<li><strong>Neon-Laufschrift (18)</strong> — Eine Leiste im Stil einer Fallblattanzeige unterhalb des Terminals im Neon-Look des korTTY-Logos: Jeder neue Schritt rollt in sein Fenster, eine offene Frage leuchtet bernsteinfarben mit ihren Tasten, und das Licht links pulsiert, während der Agent arbeitet. Bei einem hellen Theme verwendet die Leiste die Farben dieses Themes.</li>
+</ul>
+<h2 id="verlaufs-panels">Verlaufs-Panels<a class="headerlink" href="#verlaufs-panels" title="Permanent link">&para;</a></h2>
+<p>Statt Zeilen im Terminal listen diese Designs den Lauf in einem Panel unter oder neben dem Terminal auf. Ein Panel bleibt nach dem Ende des Laufs erhalten, sodass sein Ergebnis weiterhin gelesen werden kann; ✕ blendet es bis zum nächsten Lauf aus, und <em>Ansicht → KI-Agent-Panel → Statusleiste ein- oder ausblenden</em> blendet es wieder ein. Jedes Panel zeigt eine offene Genehmigung mit ihren Schaltflächen, und die Tasten <strong>1</strong>, <strong>2</strong> und <strong>3</strong> beantworten sie ebenfalls im Terminal. Die Antwort wird wie zuvor auch in das Terminal geschrieben.</p>
+<ul>
+<li><strong>Zeitachse an der Seite (02)</strong> — Eine Spalte rechts neben dem Terminal mit einer vertikalen Linie und einem Knoten pro Schritt: Befehle in Blau, Analysen in Violett, eine offene Genehmigung in Bernstein mit ihren Buttons direkt am Knoten, die Antwort am Ende. Die Linie zeichnet sich zu jedem neuen Knoten und der laufende Knoten pulsiert. Das Terminal behält seine volle Höhe bei.</li>
+<li><strong>Plan und Ausführung (06)</strong> — Zwei Spalten unter dem Terminal. Links die Schritte des Laufs als Checkliste, deren Häkchen sich selbst zeichnen; rechts nur das, was gerade läuft: der Befehl mit seinem Exit-Code und seinen letzten Ausgabezeilen, eine offene Genehmigung oder nach dem Lauf die Antwort. Eine dünne Leiste oben füllt sich mit dem Fortschritt.</li>
+<li><strong>Kartenstapel (07)</strong> — Unterhalb des Terminals befindet sich eine schmale Spalte mit der Frage, dem Fortschritt und den Schaltflächen, und daneben ein Kartenstapel: der aktuelle Schritt ganz vorne, die beiden vorherigen schauen von hinten hervor. Das Mausrad blättert durch die älteren Schritte; eine Genehmigung ist die vordere Karte mit ihren Schaltflächen.</li>
+<li><strong>tmux-Bereich (09)</strong> — Ein Bereich rechts neben dem Terminal in der Schriftart und den Farben des Terminals, von Linien gerahmt: eine Zeile pro Schritt mit dessen Art (<code>ssh</code>, <code>read</code>, <code>run</code>, <code>think</code>), die Antwort, die hinter einem Block-Cursor ausgegeben wird, und eine blaue Statuszeile am unteren Rand. Er nimmt etwa 40 % der Breite ein.</li>
+<li><strong>Gesprächsverlauf (13)</strong> — Ein Chat in einer Spalte rechts neben dem Terminal: Ihre Frage rechts, der Agent links mit seinen Gedanken als Text und seinen Befehlen als Codeblöcke mit deren Exit-Code, die sich mit einem Klick zu ihrer Ausgabe aufklappen. Drei Punkte hüpfen, während er arbeitet. Das Feld unten stellt eine Anschlussfrage, die einen neuen Lauf im selben Terminal startet, sobald der aktuelle beendet ist.</li>
+<li><strong>Protokoll-Tabelle (16)</strong> — Eine dichte Tabelle unter dem Terminal mit der Zeit, Art, Schritt, Ergebnis, Dauer und Tokenzahl jedes Schritts. Eine neue Zeile blinkt blau, die laufende Zeile hat einen kleinen Spinner, und eine offene Genehmigung verschiebt ihre Schaltflächen in die Kopfzeile. Ein Doppelklick auf eine Zeile zeigt deren Ausgabe, auf der letzten Zeile die Antwort.</li>
+</ul>
+<h2 id="im-terminal-fokus-modus-und-die-cursorzeile">Im Terminal: Fokus-Modus und die Cursorzeile<a class="headerlink" href="#im-terminal-fokus-modus-und-die-cursorzeile" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Fokus-Modus (17)</strong> — Ein Verlaufs-Design, das in das Terminal schreibt, was der Agent tut, als hätte er es selbst eingegeben: jeder Befehl als <code>$ command</code> mit seinen letzten Ausgabezeilen, seine Schlussfolgerungen, eine offene Genehmigung mit ihren Tasten und nach dem Lauf die Antwort. Ein leuchtender Balken markiert diese Zeilen, ein Licht läuft darunter entlang, während der Agent arbeitet, und der Rest des Terminals wird abgedunkelt; die Zeile, die Sie eingeben, bleibt hell. Wenn der Lauf endet, wird das Terminal wieder heller und die Zeilen bleiben im Scrollback.</li>
+<li><strong>Vorschlag an der Cursorzeile (14)</strong> — Ein Genehmigungsdesign: Der Befehl, den der Agent ausführen möchte, erscheint als Geister-Text genau dort, wo Sie tippen, mit einem Hinweis darunter, und eine Zeile am unteren Rand des Terminals zeigt an, dass der Agent wartet. <span class="keys"><kbd class="key-enter">Enter</kbd></span> führt ihn einmal aus; <span class="keys"><kbd class="key-tab">Tab</kbd></span> übernimmt: Die Ausführung endet und der Befehl wird am Prompt eingegeben, damit Sie ihn bearbeiten können; <span class="keys"><kbd class="key-escape">Esc</kbd></span> lehnt ab. Die Tasten <strong>1</strong>, <strong>2</strong> und <strong>3</strong> antworten wie überall. Eine Passwortanfrage verwendet weiterhin die Zeile unter dem Terminal.</li>
+</ul>
+<h2 id="schwebende-anzeigen">Schwebende Anzeigen<a class="headerlink" href="#schwebende-anzeigen" title="Permanent link">&para;</a></h2>
+<p>Diese Status-Designs schweben über dem Terminal, das seine volle Größe beibehält. Sie bleiben von den Zeilen unterhalb des Terminals fern und werden nach Beendigung der letzten Ausführung ausgeblendet, wie die Balken.</p>
+<ul>
+<li><strong>Milchglas-HUD (04)</strong> — Eine halbtransparente Karte über der unteren rechten Ecke mit der Frage, dem gerade ausgeführten Schritt, dem Fortschritt in Segmenten und den Tokens. Während Sie im Terminal tippen, blendet sie sich auf 35 % ab, damit der Text darunter lesbar bleibt. ⤢ faltet die Schritte der Ausführung darüber auf.</li>
+<li><strong>Spotlight und Pille (05)</strong> — Eine kleine Pille in der oberen rechten Ecke mit dem aktuellen Schritt, wie weit der Lauf fortgeschritten ist und der Zeit; ein Klick faltet die Schritte darunter aus. <em>Ansicht → KI-Agent-Panel → In Spotlight fragen …</em> öffnet ein Feld in der Mitte des Terminals, in dem Sie den Agenten befragen, mit dem zu verwendenden Profil und Ihren früheren Fragen auf <span class="keys"><kbd class="key-arrow-up">Up</kbd></span> und <span class="keys"><kbd class="key-arrow-down">Down</kbd></span>. <span class="keys"><kbd class="key-enter">Enter</kbd></span> startet den Lauf so, wie <code>agent …</code> es in der Shell würde, und das Feld schrumpft zur Pille.</li>
+<li><strong>Meldungen am Rand (10)</strong> — Jeder abgeschlossene Schritt erscheint als kurze Benachrichtigung unten rechts und verschwindet nach wenigen Sekunden wieder; ein Balken in jedem zeigt an, wann. Eine Genehmigung bleibt bis sie beantwortet wurde, mit ihren Schaltflächen. Ein Abzeichen zählt die Schritte; ein Klick darauf zeigt sie alle an.</li>
+<li><strong>Orbit-Anzeige (15)</strong> — Ein 72-Pixel-Kreis in der unteren rechten Ecke: Sein Ring füllt sich mit dem Fortschritt des Laufs, Punkte kreisen darum, während der Agent arbeitet, und in der Mitte werden die Schrittzahl und die Zeit angezeigt; ein Label daneben benennt den aktuellen Befehl. Ein Klick lässt die Schritte aus dem Kreis herausblühen.</li>
+</ul>
+<h2 id="anordnungen">Anordnungen<a class="headerlink" href="#anordnungen" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Bild im Bild (19)</strong> — Ein kleines Fenster, das über dem Terminal schwebt. Ziehen Sie es am Titel, und es zeigt die vier Ecken, in die es sich bewegen kann, und springt beim Loslassen in die nächstgelegene. ⧉ macht es zu einem eigenen Fenster, beispielsweise für einen zweiten Bildschirm, und dockt es zurück; – faltet es auf seinen Titel zusammen, × blendet es bis zum nächsten Lauf aus. Mit einem Verlaufs-Panel in der Kombination hält das Fenster dieses Panel; andernfalls listet es die Schritte des Laufs und eine offene Genehmigung mit ihren Schaltflächen. Mehrere Läufe im selben Terminal werden zu Tabs.</li>
+<li><strong>Mitdenkendes Dock (20)</strong> — Wählt die Statusanzeige anhand der Terminalgröße: ein breites und hohes Terminal (ab 150 Spalten und 30 Zeilen) erhält die Zeitachse an der Seite, ein kleines (unter 70 Spalten oder 16 Zeilen) die Statuspille, alles dazwischen die Powerline-Statuszeile. Eine einmal gewählte Anzeige bleibt bestehen, bis die Größe eindeutig auf der anderen Seite liegt, sodass das Ziehen einer Aufteilung nicht zum Flackern führt. Nach dem letzten Lauf zeigt ein Countdown-Ring an, wie lange das Ergebnis bleibt.</li>
+</ul>
+<h2 id="genehmigungen-und-passworter">Genehmigungen und Passwörter<a class="headerlink" href="#genehmigungen-und-passworter" title="Permanent link">&para;</a></h2>
+<p>Eine Genehmigung beantworten Sie im Terminal mit den Tasten <strong>1</strong> (einmal erlauben), <strong>2</strong> (immer erlauben) und <strong>3</strong> (abbrechen) oder mit den entsprechenden Schaltflächen. Die Verlaufs-Panels, die Meldungen am Rand und das Bild-im-Bild-Fenster zeigen eigene Schaltflächen. Bei Blöcken im Terminal, im Fokus-Modus oder im Verlauf des klassischen Panels öffnet eine Genehmigung eine Zeile unter dem Terminal mit den Befehlen und den Schaltflächen <strong>1 Einmal erlauben</strong>, <strong>2 Immer erlauben</strong> und <strong>3 Abbrechen</strong>. Eine Passwortanfrage öffnet diese Zeile mit einem maskierten Feld und <strong>OK</strong>. Drücken Sie <span class="keys"><kbd class="key-enter">Enter</kbd></span> zum Absenden oder <span class="keys"><kbd class="key-escape">Esc</kbd></span> zum Abbrechen. Das klassische Panel verwendet seine eigenen Eingabefelder.</p>
+<h2 id="losungsoptionen-und-speicher-in-designs">Lösungsoptionen und Speicher in Designs<a class="headerlink" href="#losungsoptionen-und-speicher-in-designs" title="Permanent link">&para;</a></h2>
+<p>Bei einem Design, das nicht das klassische Panel ist, erscheinen die Lösungsoptionen des Agents (siehe <a href="ai-tools.html#losungsoptionen">Lösungsoptionen</a>) in der Leiste des Designs mit denselben Auswahlmöglichkeiten. Die <strong>Mitgesendet</strong>-Zeile eines Laufs ist ein Link im Host des Designs, und ein Regelvorschlag öffnet sich als Popup über dem Design; siehe <a href="ai-memory.html">KI-Memory</a>.</p>
+<h2 id="im-ki-chat-fortsetzen">Im KI-Chat fortsetzen<a class="headerlink" href="#im-ki-chat-fortsetzen" title="Permanent link">&para;</a></h2>
+<p>Wenn ein Terminal-Lauf beendet ist, erscheint unter dem Terminal eine Leiste. Sie zeigt den Status des Laufs (✓ <em>Lauf beendet</em> oder ✕ <em>Lauf abgebrochen oder fehlgeschlagen</em>) und seine Aufgabe, danach die Schaltfläche <strong>Im KI-Chat fortsetzen</strong>, das Feld <strong>Nachfrage zum Lauf…</strong> und <strong>✕</strong>, um die Leiste auszublenden. Die Leiste erscheint in jedem Design, auch im klassischen Panel. Sie bleibt sichtbar, bis der nächste Lauf startet, bis Sie sie ausblenden oder bis der Chat geöffnet wird.</p>
+<p><strong>Im KI-Chat fortsetzen</strong> öffnet den Lauf in einem KI-Chat, siehe <a href="ai-assistant.html#chats-aus-ki-agentenlaufen">Chats aus KI-Agent-Läufen</a>: Die Aufgabe ist die erste Nachricht, die finale Antwort die Erwiderung, und die Schritte des Laufs werden unter der Erwiderung in einer eingeklappten <strong>Schritte</strong>-Liste aufgeführt. Ein zweiter Klick auf die Schaltfläche fokussiert denselben Chat, anstatt einen neuen zu erstellen.</p>
+<p>Geben Sie eine Folgefrage in das Feld ein und drücken Sie <span class="keys"><kbd class="key-enter">Enter</kbd></span>: Der Chat öffnet sich und die Frage wird dort gesendet. Ein Drücken von <span class="keys"><kbd class="key-enter">Enter</kbd></span> in einem leeren Feld öffnet nur den Chat. Eine Frage, die der Chat im Moment nicht annehmen kann, weil er noch antwortet, wird stattdessen in das Eingabefeld des Chats übernommen.</p>
+<p>Die gleiche Aktion finden Sie als Eintrag <strong>Im KI-Chat fortsetzen</strong> im Lauf-Menü, siehe unten. Er ist grau dargestellt, solange KI-Funktionen deaktiviert sind oder die Richtlinie Ihrer Organisation keine KI-Chats zulässt; die Leiste behält dann ihre Bedienelemente sichtbar bei, ebenfalls grau dargestellt.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Nur Ausführungen, die aus dem Terminal gestartet wurden, werden übergeben. Eine Frage, die mit <strong>Agent fragen…</strong> gestellt wird und keine Befehle ausführt, sowie eine Ausführung im Chat-Fenster erhalten weder die Leiste noch den Menüeintrag.</p>
+</div>
+<h2 id="lauf-menu-und-schritt-menu">Lauf-Menü und Schritt-Menü<a class="headerlink" href="#lauf-menu-und-schritt-menu" title="Permanent link">&para;</a></h2>
+<p>Jedes Design bietet das, was die Buttons des klassischen Panels tun. Die Leisten, die Verlaufs-Panels, das Milchglas-HUD und das Bild-im-Bild-Fenster haben einen ⋯-Button; die Statuspille, die Orbit-Anzeige, die Minimap-Schiene und das Abzeichen der Meldungen am Rand öffnen dasselbe Menü per Rechtsklick. Es funktioniert bei dem Lauf, den das Design zeigt:</p>
+<table>
+<thead>
+<tr>
+<th>Eintrag</th>
+<th>Effekt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arbeitsablauf …</td>
+<td>Wandelt die fertige Ausführung in ein wiederverwendbares Skript um, siehe <a href="ai-tools.html#workflow-skript-generieren">Workflow-Skript erzeugen</a></td>
+</tr>
+<tr>
+<td>Diesen Lauf exportieren</td>
+<td>Speichert den fertigen Lauf als Markdown, Text, YAML, XML, JSON, PDF oder Asciidoctor</td>
+</tr>
+<tr>
+<td>Alle Läufe exportieren</td>
+<td>Speichert jeden abgeschlossenen Lauf, den das Terminal aufbewahrt, in einer Datei</td>
+</tr>
+<tr>
+<td>Erneut ausführen</td>
+<td>Führt denselben Agent-Befehl erneut aus</td>
+</tr>
+<tr>
+<td>Antwort kopieren</td>
+<td>Kopiert die Antwort der Ausführung</td>
+</tr>
+<tr>
+<td>Im KI-Chat fortsetzen</td>
+<td>Öffnet die Ausführung in einem KI-Chat, wie in <a href="#im-ki-chat-fortsetzen">Eine Ausführung in einem KI-Chat fortsetzen</a> beschrieben.</td>
+</tr>
+<tr>
+<td>Läufe dieses Terminals</td>
+<td>Zeigt einen anderen Lauf des Terminals: die noch laufenden und die letzten fünf beendeten</td>
+</tr>
+</tbody>
+</table>
+<p>Jedes Design außer dem klassischen Panel bietet im Kontextmenü des Terminals auch den neuesten Lauf, unter <em>KI → Letzter Agent-Lauf</em>, mit denselben Einträgen. Das klassische Panel hat eigene Schaltflächen, daher ist die Leiste der Weg, einen Lauf in einem Chat fortzusetzen.</p>
+<p>Ein Rechtsklick auf einen Schritt öffnet ein eigenes Menü mit <strong>Befehl kopieren</strong>, <strong>Ausgabe kopieren</strong>, <strong>Eintrag kopieren</strong> und <strong>Im Snippet-Editor öffnen</strong>. Das funktioniert auf einem Knoten der Zeitachse an der Seite, einer Zeile des Plans oder der Protokoll-Tabelle, einer Karte des Kartenstapels, einem Block des Gesprächsverlaufs, einer Zeile des tmux-Bereichs, einem Segment der Minimap-Schiene, einer Meldung am Rand und einem Schritt im Bild-im-Bild-Fenster.</p>
+<h2 id="optionen">Optionen<a class="headerlink" href="#optionen" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Statusleiste nach einem Lauf ausblenden, nach (Sekunden, 0 = beibehalten)</td>
+<td>Wie lange die Statusanzeige nach dem letzten Lauf verbleibt; 0 behält sie bei, bis Sie sie ausblenden. Standard: 6 Sekunden.</td>
+</tr>
+<tr>
+<td>Animationen reduzieren</td>
+<td>Schaltet die bewegten Elemente aller Designs ab: das Pulsieren der Station und das bewegte Licht des <strong>Linienplans</strong>, die Ladeindikatoren, das Schimmern der <strong>Kopfleiste mit Schublade</strong>, das Rollen und Leuchten der <strong>Neon-Laufschrift</strong>, die Linsen-Animation der <strong>Minimap-Schiene</strong>, das Gleiten, Ploppen und Blühen der Verlaufs-Panel und schwebenden Anzeigen, das Tippen im <strong>tmux-Bereich</strong> und der Geistertext, das Glas des <strong>Milchglas-HUD</strong> und das Verblassen des <strong>Fokus-Modus</strong>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ein-design-pro-verbindung">Ein Design pro Verbindung<a class="headerlink" href="#ein-design-pro-verbindung" title="Permanent link">&para;</a></h2>
+<p>Der <strong>KI</strong> Tab des <a href="connections.html#verbindung-erstellenbearbeiten">Verbindungseditors</a> enthält eine Liste mit <strong>KI-Agent Design</strong>: <strong>Standard verwenden</strong> (mit dem Namen des aktuellen Standards) oder jede Kombination. Die Auswahl gilt ab dem nächsten Lauf dieser Verbindung. Da Ihre eigenen Kombinationen in den Einstellungen dieses Computers gespeichert sind, ist die Auswahl nicht Teil einer exportierten Verbindung; eine Verbindung, deren Kombination gelöscht wurde, zeigt <strong>Gespeicherte Kombination (derzeit nicht verfügbar)</strong> und verwendet den Standard.</p>
+<h2 id="farben">Farben<a class="headerlink" href="#farben" title="Permanent link">&para;</a></h2>
+<p>Die Designs übernehmen ihre Farben aus den <strong>Terminal-KI-Agent-Fenster</strong> Farben des Terminal-Themas der Verbindung, die der Theme-Editor auf dem <a href="../reference/settings/appearance.html#themes-tab">Themes Tab</a> anzeigt. Ein Thema, dessen Cursor weiß oder grau ist, erhält einen blauen Akzent, ein helleres auf dunklen Themen und ein dunkleres auf hellen Themen; der Hintergrund des Panels folgt dem eigenen Hintergrund des Terminals mit nur einer dezenten Tönung. Agentenpanel-Farben, die korTTY für ein Thema vor dem blauen Akzent abgeleitet hat, werden erneut einmal abgeleitet; Farben, die Sie selbst ausgewählt haben, bleiben erhalten. Grün bleibt für abgeschlossene Schritte.</p>
+<h2 id="an-den-rand-angedockt">An den Rand angedockt<a class="headerlink" href="#an-den-rand-angedockt" title="Permanent link">&para;</a></h2>
+<p><em>Ansicht → KI-Agent-Panel → Links andocken</em> oder <em>Rechts andocken</em> zeigt das klassische Panel im Seitendock; Blöcke erscheinen weiterhin im Terminal, und die Metro-Linie bewegt sich in das Dock mit dem Panel.</p>
+<h2 id="gespeicherte-einstellungen">Gespeicherte Einstellungen<a class="headerlink" href="#gespeicherte-einstellungen" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Datei</th>
+<th>Element</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>global-settings.xml</code></td>
+<td><code>aiAgentDesignDefaultId</code></td>
+<td>Die Standardkombination; fehlt für <strong>Standard</strong></td>
+</tr>
+<tr>
+<td><code>global-settings.xml</code></td>
+<td><code>aiAgentDesignCombinations</code></td>
+<td>Ihre eigenen Kombinationen, jeweils ein <code>combination</code>-Element</td>
+</tr>
+<tr>
+<td><code>global-settings.xml</code></td>
+<td><code>aiAgentDesignAutoHideSeconds</code></td>
+<td>Die Statusleistenverzögerung; fehlt für 6 Sekunden</td>
+</tr>
+<tr>
+<td><code>global-settings.xml</code></td>
+<td><code>aiAgentDesignReducedAnimations</code></td>
+<td>Animationen reduzieren</td>
+</tr>
+<tr>
+<td><code>connections.xml</code></td>
+<td><code>aiAgentDesignId</code></td>
+<td>Die eigene Kombination der Verbindung; bei der Standardverbindung nicht vorhanden</td>
+</tr>
+</tbody>
+</table>
+<footer><a href="ai-tools.html">← Terminal-KI-Agent und -Tools</a><a href="ai-swarm.html">KI-Schwarm →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#rollen-und-designs">Rollen und Designs</a><a href="#kombinationen">Kombinationen</a><a href="#vorschau">Vorschau</a><a href="#blocke-im-terminal-03">Blöcke im Terminal (03)</a><a href="#linienplan-08">Linienplan (08)</a><a href="#weitere-statusanzeigen">Weitere Statusanzeigen</a><a href="#verlaufs-panels">Verlaufs-Panels</a><a href="#im-terminal-fokus-modus-und-die-cursorzeile">Im Terminal: Fokus-Modus und die Cursorzeile</a><a href="#schwebende-anzeigen">Schwebende Anzeigen</a><a href="#anordnungen">Anordnungen</a><a href="#genehmigungen-und-passworter">Genehmigungen und Passwörter</a><a href="#losungsoptionen-und-speicher-in-designs">Lösungsoptionen und Speicher in Designs</a><a href="#im-ki-chat-fortsetzen">Im KI-Chat fortsetzen</a><a href="#lauf-menu-und-schritt-menu">Lauf-Menü und Schritt-Menü</a><a href="#optionen">Optionen</a><a href="#ein-design-pro-verbindung">Ein Design pro Verbindung</a><a href="#farben">Farben</a><a href="#an-den-rand-angedockt">An den Rand angedockt</a><a href="#gespeicherte-einstellungen">Gespeicherte Einstellungen</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/ai-agent-designs.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

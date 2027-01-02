@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Eingabe-Härtung · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="reference/input-hardening.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="menu.html">Menüreferenz</a>
+
+<a class="" href="keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="architecture.html">Architektur</a>
+
+<a class="" href="config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="control-api.html">Steuerungs-API</a>
+
+<a class="" href="cli.html">Steuerungs-CLI</a>
+
+<details open><summary>Einstellungen</summary>
+<a class="" href="settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="settings/colors.html">Farben</a>
+
+<a class="" href="settings/terminal.html">Terminal</a>
+
+<a class="" href="settings/messaging.html">Messaging</a>
+
+<a class="" href="settings/window.html">Fenster</a>
+
+<a class="" href="settings/keyboard.html">Tastatur</a>
+
+<a class="" href="settings/resources.html">Ressourcen</a>
+
+<a class="" href="settings/logging.html">Protokollierung</a>
+
+<a class="" href="settings/export.html">Exportieren</a>
+
+<a class="" href="settings/backup.html">Sicherung</a>
+
+<a class="" href="settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="settings/security.html">Sicherheit</a>
+
+<a class="" href="settings/language.html">Sprache</a>
+
+<a class="" href="settings/translation.html">Übersetzung</a>
+
+<a class="" href="settings/video.html">Video</a>
+
+<a class="" href="settings/ai.html">KI</a>
+
+<a class="" href="settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="settings/editor.html">Editor</a>
+
+<details open><summary>Snippet-Editor</summary>
+<a class="" href="settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="hardening-options.html">Härtungsoptionen</a>
+
+<a class="current" href="input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../features/connections.html">Verbindungen</a>
+
+<a class="" href="../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Snippet-Editor</small>
+<h1 id="eingabe-hartung">Eingabe-Härtung<a class="headerlink" href="#eingabe-hartung" title="Permanent link">&para;</a></h1>
+<p><strong>Eingabe-Härtung</strong> fordert die KI auf, einen <em>Eingabevalidierungs-Schutzblock</em> direkt in ein Skript einzubauen, das sie generiert oder neu schreibt. Der Wächter wird ganz oben im Skript ausgeführt, bevor mit der eigentlichen Arbeit begonnen wird, und weist fehlerhafte Eingaben auf dem Host zurück, der das Skript ausführt: falsche Parameteranzahl, verbotene Zeichen, übergroße Werte, fehlende Eingabedateien, Dateien im falschen Format und Dateien über einer konfigurierbaren Größenbeschränkung. Bei Verstößen wird das Skript mit einer klaren Meldung und einem dokumentierten Exit-Code gestoppt – es sei denn, die Ausführung wird absichtlich erzwungen.</p>
+<div class="admonition note">
+<p class="admonition-title">Der Wächter lebt im Skript, nicht in korTTY</p>
+<p>korTTY führt <strong>keine eigene Validierung</strong> durch, wenn ein Snippet oder ein Workflow-Skript ausgeführt wird. Durch die Eingabe-Härtung wird das <em>Skript</em> geändert: Die KI schreibt die Prüfungen in den Code, sodass sie jede zukünftige Ausführung dieses Skripts schützt – auch wenn es außerhalb von korTTY, von einem Scheduler oder auf einem Remote-Host gestartet wird. Wenn Sie das Skript später bearbeiten, handelt es sich bei dem Schutz um normalen Skriptcode, den Sie lesen, anpassen oder entfernen können.</p>
+</div>
+<h2 id="eingabe-hartung-vs-hartungsoptionen">Eingabe-Härtung vs. Härtungsoptionen<a class="headerlink" href="#eingabe-hartung-vs-hartungsoptionen" title="Permanent link">&para;</a></h2>
+<p>Despite the similar name, this is a different feature than <a href="hardening-options.html">Hardening options</a>. <em>Hardening options</em> are general production-quality techniques (strict mode, error traps, logging, <code>--help</code>, …) that shape <em>how the script is written</em>. <em>Eingabe-Härtung</em> is about <em>what the script accepts</em>: it adds a concrete guard block that validates parameters and input files at run time. The two panels appear side by side and can be combined freely.</p>
+<h2 id="wo-es-erscheint">Wo es erscheint<a class="headerlink" href="#wo-es-erscheint" title="Permanent link">&para;</a></h2>
+<p>Das <strong>Input-Hardening</strong>-Panel wird an den gleichen Stellen angezeigt wie das klassische Hardening-Panel sowie den KI-Swarm-Generator:</p>
+<table>
+<thead>
+<tr>
+<th>Wobei</th>
+<th>angewendet wird, wenn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Terminal → Workflow-Skript generieren</strong> (die Schaltfläche <em>Workflow</em> nach der Ausführung eines Agenten)</td>
+<td>Sie klicken auf <em>Generieren</em></td>
+</tr>
+<tr>
+<td><strong>AI Swarm → Multi-Server-Workflow generieren</strong></td>
+<td>Sie generieren das Multi-Server-Skript</td>
+</tr>
+<tr>
+<td><strong>Snippet-Editor → KI-Code → Robustheit verbessern</strong></td>
+<td>Sie bestätigen den Dialog</td>
+</tr>
+<tr>
+<td><strong>Snippet-Editor → KI-Code → Benutzerdefinierte Verbesserung…</strong></td>
+<td>Sie bestätigen den Dialog</td>
+</tr>
+<tr>
+<td><strong>Snippet-Editor → KI-Code → Vollständige Code-Analyse</strong></td>
+<td>Sie klicken auf <em>Auswahl übernehmen</em>; Jede aktivierte Schutzregel wird zu einer separat verfolgten verbindlichen Anforderung, und ein unvollständiger Ersatz wird vor der Überprüfung abgelehnt</td>
+</tr>
+</tbody>
+</table>
+<p>Im Gegensatz zu den klassischen Härtungsoptionen erfolgt die Eingabe-Härtung <strong>ausschließlich per Opt-in</strong>: Das Master-Kontrollkästchen wird deaktiviert und das Bedienfeld wird ausgeblendet, da der Wächter das Laufzeitverhalten des Skripts ändert – ein Skript, das zuvor Eingaben akzeptiert hat, beginnt, Eingaben abzulehnen, die gegen die Regeln verstoßen. Aktivieren Sie <strong>Eingabe-Härtung (Skript-Eingaben validieren)</strong>, um sie für die aktuelle Generierung oder Neuschreibung zu aktivieren.</p>
+<p>Deklarative YAML/YML/Ansible-Ziele können diesen zwingenden Argument- und Dateischutz nicht erhalten. KorTTY deaktiviert das Panel für diese Ziele in den Dialogen Workflow, Swarm, <strong>Robustheit verbessern</strong>, <strong>Benutzerdefinierte Verbesserung</strong> und <strong>Vollständige Codeanalyse</strong>, und eine bereits gespeicherte aktivierte Standardeinstellung führt dort zu keiner wirksamen Schutzkonfiguration. Für Snippet-Verbesserungen in einer unterstützten Sprache ändert die Aktivierung der Eingabe-Härtung das Ziel auf das <strong>vollständige Snippet</strong>, sodass der Schutz vor allen eigentlichen Arbeiten platziert werden kann; Das Gesamtergebnis wird vor der Anwendung überprüft.</p>
+<h2 id="die-funf-wachverhaltensweisen">Die fünf Wachverhaltensweisen<a class="headerlink" href="#die-funf-wachverhaltensweisen" title="Permanent link">&para;</a></h2>
+<p>Wenn das Master-Kontrollkästchen aktiviert ist, steuern fünf Unteroptionen, was der Wächter erzwingt. Alle fünf sind bereits angekreuzt; Deaktivieren Sie, was Sie nicht möchten.</p>
+<h4 id="parameter-zulassungslisten-und-langenbeschrankungen">Parameter-Zulassungslisten und Längenbeschränkungen<a class="headerlink" href="#parameter-zulassungslisten-und-langenbeschrankungen" title="Permanent link">&para;</a></h4>
+<p>Jeder Parameter, mit dem das Skript aufgerufen wird, wird validiert: die genaue erwartete Parameteranzahl, eine Zeichenzulassungsliste pro Parameter, die davon abgeleitet wird, wie das Skript den Wert tatsächlich verwendet (eine Zahl, ein Dateipfad, ein Hostname, ein Schlüsselwort, freier Text) und eine maximale Länge pro Parameter. Steuerzeichen, NUL-Bytes und Shell-Metazeichen (<code>;</code>, <code>|</code>, <code>&amp;</code>, <code>`</code>, <code>$</code>, <code>\</code>, <code>&lt;</code>, <code>&gt;</code>, eingebettete Zeilenumbrüche) werden für jeden Parameter abgelehnt, der sie nicht rechtmäßig benötigt, sodass überlange oder in böser Absicht erstellte Werte abgelehnt statt verarbeitet werden.</p>
+<h4 id="uberprufung-des-eingabedateiformats">Überprüfung des Eingabedateiformats<a class="headerlink" href="#uberprufung-des-eingabedateiformats" title="Permanent link">&para;</a></h4>
+<p>Jeder Parameter, den das Skript als Eingabedateipfad verwendet, wird vor der ersten Verwendung überprüft: Die Datei muss vorhanden und lesbar sein, und ihr Inhaltsformat muss mit dem übereinstimmen, was das Skript verarbeiten kann. Ein Textverarbeitungsskript lehnt Binärdateien ab – der Wächter durchsucht die ersten Bytes nach NUL-Bytes und konsultiert <code>file --mime-type</code> zusätzlich nur dort, wo dieser Befehl vorhanden ist, und greift auf die integrierte Prüfung zurück, wenn dies nicht der Fall ist.</p>
+<h4 id="max-groe-der-eingabedatei-skriptvariable">Max. Größe der Eingabedatei (Skriptvariable)<a class="headerlink" href="#max-groe-der-eingabedatei-skriptvariable" title="Permanent link">&para;</a></h4>
+<p>Der Wächter definiert in seinem Konfigurationsabschnitt eine <code>MAX_FILE_SIZE</code>-Variable (in Bytes). Wenn <code>MAX_FILE_SIZE</code> größer als <code>0</code> ist, ermittelt der Wächter die Dateigröße aus Metadaten, bevor ein Vorgang den Dateiinhalt liest – einschließlich des ersten Inhaltsscans der Formatprüfung. Eine größere Datei wird mit dem Exit-Code <code>65</code> abgelehnt und ihr Inhalt wird nicht gelesen. Wenn keine reine Metadaten-Größenabfrage verfügbar ist, lehnt der Wächter die Datei ab, ohne sie zu lesen. <code>0</code> bedeutet unbegrenzt und überspringt die Größenprüfung vollständig. Der Größenauswahlknopf im Bedienfeld akzeptiert <code>0</code>–<code>1024</code> MB und legt den generierten Standardwert auf 10 MB fest, sofern Sie ihn nicht ändern.</p>
+<h4 id="sicherheitswarnungen-fur-stderr-und-skriptprotokoll">Sicherheitswarnungen für stderr und Skriptprotokoll<a class="headerlink" href="#sicherheitswarnungen-fur-stderr-und-skriptprotokoll" title="Permanent link">&para;</a></h4>
+<p>Jeder Verstoß wird als zeitgestempelte Sicherheitswarnzeile gemeldet, beginnend mit <code>SECURITY:</code> auf stderr. Wenn auch <strong>Übersteuerung per FORCE=1 / --force</strong> ausgewählt ist, wird jede erzwungene Umgehung auf die gleiche Weise gemeldet. Wenn das Skript seine eigene Protokolldatei schreibt, fügt der Wächter auch dort dieselbe Warnzeile an, sodass das Protokoll des Skripts eine vollständige Sicherheitsspur enthält.</p>
+<h4 id="ubersteuerung-per-force1-force">Übersteuerung per FORCE=1 / --force<a class="headerlink" href="#ubersteuerung-per-force1-force" title="Permanent link">&para;</a></h4>
+<p>Das Blockieren ist die Standardeinstellung, aber eine Ausführung kann erzwungen werden: Wenn die Umgebungsvariable <code>FORCE</code> auf <code>1</code> gesetzt ist oder das Skript mit dem Parameter <code>--force</code> aufgerufen wird, stuft der Wächter jeden Verstoß auf eine Warnung herab und fährt fort. Der Wächter akzeptiert <code>--force</code> an einer beliebigen Stelle in der Befehlszeile und schließt es von der Parametervalidierung aus. Jeder einzelne Verstoß wird weiterhin gemeldet, plus eine zusätzliche Warnung, dass die Durchsetzung umgangen wurde – eine erzwungene Flucht hinterlässt immer eine vollständige Spur.</p>
+<h2 id="exit-codes">Exit-Codes<a class="headerlink" href="#exit-codes" title="Permanent link">&para;</a></h2>
+<p>Wenn der Wächter eine Ausführung blockiert (und keine erzwungene Überschreibung aktiv ist), verwendet er eindeutige, dokumentierte Exit-Codes, damit Aufrufer erkennen können, <em>warum</em> die Eingabe abgelehnt wurde. Die Eingabeaufforderung benennt nur Codes, die durch die ausgewählten Prüfungen erstellt wurden: Nur-Format- und Nur-Größen-Auswahlen beschreiben jeweils nur ihren eigenen <code>65</code>-Fall, und <code>66</code> ist nur bei <strong>Prüfungen des Eingabedateiformats</strong> enthalten.</p>
+<table>
+<thead>
+<tr>
+<th>Exit-Code</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>64</code></td>
+<td>Ein Parameter hat gegen die Regeln verstoßen (Anzahl, Zeichen, Länge)</td>
+</tr>
+<tr>
+<td><code>65</code></td>
+<td>Eine Eingabedatei hat die Format- oder Größenprüfung nicht bestanden</td>
+</tr>
+<tr>
+<td><code>66</code></td>
+<td>Eine Eingabedatei fehlt oder ist nicht lesbar</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sprachbewusstsein">Sprachbewusstsein<a class="headerlink" href="#sprachbewusstsein" title="Permanent link">&para;</a></h2>
+<p>Der Wächter nutzt die eigenen integrierten Funktionen und Standardbibliotheken jeder Sprache, sofern verfügbar, und prüft optionale Plattformtools, bevor er sie verwendet. Bash Guards verwenden <code>$#</code>, Mustervergleich, GNU <code>stat -c %s</code> oder BSD/macOS <code>stat -f %z</code> für eine reine Metadaten-Größenprüfung und einen NUL-Byte-Scan erst, nachdem diese Größenprüfung bestanden wurde; Wenn keines der <code>stat</code>-Formulare funktioniert, lehnt der Wächter die Datei ab, ohne sie zu lesen. Python-Guards verwenden <code>sys.argv</code>, <code>re</code>, <code>os.path.getsize</code> und einen binären Lesevorgang; Perl-Wächter verwenden <code>@ARGV</code>, das Entfernen von Regex-Zulassungslisten, den Taint-Modus (<code>-T</code>), sofern das Skript dies zulässt, und den Nur-Metadaten-Operator <code>-s</code>; Ruby Guards verwenden <code>ARGV</code>, <code>Regexp</code>, <code>File.size</code> und <code>File.binread</code>. Andere Skriptsprachen erhalten allgemeine Anleitungen nur für die nativen Argument-, Datei-, Protokollierungs- oder Umgebungsfunktionen, die für die ausgewählten Unteroptionen erforderlich sind. Deklarative YAML/YML/Ansible-Ziele sind deaktiviert, da sie auf diese Weise keine Positionsparameter annehmen.</p>
+<h2 id="verwaltung-der-auswahl">Verwaltung der Auswahl<a class="headerlink" href="#verwaltung-der-auswahl" title="Permanent link">&para;</a></h2>
+<p>Unterhalb der Unteroptionen markieren <strong>Alle</strong> und <strong>Keine</strong> jede Unteroption bzw. entfernen sie die Markierung, und <strong>Speichern</strong> merkt sich den Hauptschalter, das Unteroptions-Set und die Größenbeschränkung als Ihre Vorgabe – jedes Eingabe-Härtung-Panel öffnet sich dann mit dieser Auswahl. Der Panel-Titel im Vollständige Code-Analyse-Panel zeigt eine live <strong>Anzahl</strong> der tatsächlich aktiven Unteroptionen, die <code>0</code> beträgt, während der Hauptschalter ausgeschaltet ist.</p>
+<footer><a href="hardening-options.html">← Härtungsoptionen</a><a href="language-migration.html">Sprachvereinigung →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#eingabe-hartung-vs-hartungsoptionen">Eingabe-Härtung vs. Härtungsoptionen</a><a href="#wo-es-erscheint">Wo es erscheint</a><a href="#die-funf-wachverhaltensweisen">Die fünf Wachverhaltensweisen</a><a href="#exit-codes">Exit-Codes</a><a href="#sprachbewusstsein">Sprachbewusstsein</a><a href="#verwaltung-der-auswahl">Verwaltung der Auswahl</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>KI-Schwarm · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/ai-swarm.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="current" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="ki-schwarm">KI-Schwarm<a class="headerlink" href="#ki-schwarm" title="Permanent link">&para;</a></h1>
+<p>Der KI-Schwarm sendet eine KI-Agentenaufgabe gleichzeitig an viele Server. Jeder ausgewählte Server erhält seinen eigenen unabhängigen Agenten, der über seine SSH-Sitzung ausgeführt wird, und die Antworten pro Server werden in einer einzigen Vergleichstabelle – einer Zeile pro Server – in einer gemeinsamen Konversation zusammengefasst.</p>
+<p>Öffnen Sie es mit <strong>AI &gt; AI Swarm...</strong> oder <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-s">S</kbd></span> (Cmd auf macOS). Der Schwarm öffnet sich als regulärer Tab, sodass Terminals weiterhin nutzbar bleiben, während ein Schwarm läuft.</p>
+<h2 id="der-schwarm-tab">Der Schwarm-Tab<a class="headerlink" href="#der-schwarm-tab" title="Permanent link">&para;</a></h2>
+<p>Die Registerkarte ist in drei Bereiche unterteilt:</p>
+<table>
+<thead>
+<tr>
+<th>Bereich</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Statusleiste</strong></td>
+<td>Animierte Kugel pro Agent über dem Gespräch – Live-Statusübersicht</td>
+</tr>
+<tr>
+<td><strong>Agenten</strong></td>
+<td>Eine Zeile pro Server mit Status-Badge, verstrichener Zeit, Token-Anzahl und einem erweiterbaren Live-Transkript</td>
+</tr>
+<tr>
+<td><strong>Gespräch</strong></td>
+<td>Der gemeinsame Chat: Ihre Eingabeaufforderung, der Fortschritt pro Lauf und die kombinierte Antwort</td>
+</tr>
+</tbody>
+</table>
+<p>Der Composer unten (<em>Alle ausgewählten Server fragen…</em>) ist eine klar umrahmte, dreizeilige Eingabe. <strong>Senden</strong> startet einen Lauf auf jedes ausgewählte Ziel; Folgeaufforderungen setzen das gleiche Gespräch fort.</p>
+<h3 id="ziele-auswahlen">Ziele auswählen<a class="headerlink" href="#ziele-auswahlen" title="Permanent link">&para;</a></h3>
+<p><strong>Server auswählen…</strong> öffnet eine Auswahl für Ihre gespeicherten Verbindungen. Die Zielübersicht daneben zeigt, wie viele Server ausgewählt sind, wie viele bereits über ein offenes Terminal verfügen (<em>Offen: n</em>) und wie viele ohne eines laufen (<em>Ohne Terminal: n</em>).</p>
+<p>Server <strong>ohne offenes Terminal werden vollständig unterstützt</strong>: Der Schwarm öffnet bei Bedarf eine Hintergrund-SSH-Sitzung für sie – es ist kein Terminal-Tab geöffnet oder erforderlich. Dazu muss der Master-Passwort-Tresor entsperrt werden (die gespeicherten Anmeldeinformationen werden verwendet) und der Serverschlüssel wird beim ersten Kontakt akzeptiert, das gleiche Vertrauensmodell, das das Terminal für neue Verbindungen verwendet. <strong>Connect fehlt (n)</strong> bleibt als explizite Option verfügbar, wenn Sie stattdessen Terminals öffnen <em>möchten</em>. <strong>Lokale Shell einschließen</strong> fügt Ihren lokalen Computer zum Schwarm hinzu (lokale Shells benötigen immer ihre offene Registerkarte und sind von Headless-Läufen ausgeschlossen).</p>
+<p>Wählen Sie einen Tagausdruck wie <code>production AND NOT maintenance</code> in der Zielwähler-Box, um alle aktuellen übereinstimmenden gespeicherten Verbindungen zur Auswahl hinzuzufügen.</p>
+<h2 id="statusstreifen">Statusstreifen<a class="headerlink" href="#statusstreifen" title="Permanent link">&para;</a></h2>
+<p>Eine Kugel pro Agent, gefärbt und animiert nach Bundesstaat:</p>
+<p><img alt="Swarm status strip states" src="../assets/diagrams/swarm-status-strip.svg" /></p>
+<table>
+<thead>
+<tr>
+<th>Staat</th>
+<th>Kugel</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>In der Warteschlange</strong></td>
+<td>grau</td>
+<td>Warten auf einen freien Slot</td>
+</tr>
+<tr>
+<td><strong>Laufen</strong></td>
+<td>blau, pulsierend mit einem umlaufenden Punkt</td>
+<td>Agent arbeitet; verstrichene Zeit tickt</td>
+</tr>
+<tr>
+<td><strong>Warte auf Freigabe</strong></td>
+<td>Ambra, blinkender Ring</td>
+<td>Ein Genehmigungsdialog wartet auf Sie.</td>
+</tr>
+<tr>
+<td><strong>Pausiert</strong></td>
+<td>violett mit Pausenbalken</td>
+<td>Über die Laufsteuerung angehalten; der Timer stoppt</td>
+</tr>
+<tr>
+<td><strong>Ungewöhnlich lang</strong></td>
+<td>blau mit einem bernsteinfarbenen Ping-Ring</td>
+<td>Läuft viel länger als seine Mitbewerber (siehe unten)</td>
+</tr>
+<tr>
+<td><strong>Fertig</strong></td>
+<td>grün</td>
+<td>Antwort gesammelt</td>
+</tr>
+<tr>
+<td><strong>Fehlgeschlagen</strong></td>
+<td>rot</td>
+<td>Der Lauf ist fehlerhaft; Einzelheiten finden Sie in der Agentenzeile</td>
+</tr>
+<tr>
+<td><strong>Abgebrochen / Übersprungen</strong></td>
+<td>dunkelgrau</td>
+<td>Angehalten oder übersprungen (z. B. nicht unterstützte Shell)</td>
+</tr>
+</tbody>
+</table>
+<p>Die beiden Startphasen, <strong>Verbinde</strong> (Öffnen der SSH-Sitzung) und <strong>Untersuche</strong> (Umgebungsprobe), zeigen die gleiche blaue Kugel wie <strong>Läuft</strong>.</p>
+<p><strong>Adaptive langsame Erkennung</strong> – ein Agent wird als <em>ungewöhnlich lange</em> gekennzeichnet, wenn seine verstrichene Zeit <code>max(60 s, 2 × median of the finished agents)</code> überschreitet; Bis mindestens zwei Agenten fertig sind, gilt ein fester Schwellenwert von 180 Sekunden. Angehaltene und wartende Agenten werden nie gekennzeichnet und die angehaltene Zeit wird von der verstrichenen Zeit abgezogen, damit der Vergleich fair bleibt.</p>
+<p>Während ein Lauf aktiv ist, wird durch <strong>Klicken auf eine Kugel</strong> zur Zeile dieses Agenten in der Agentenliste gescrollt und diese hervorgehoben. Beim Schweben werden der Servername und die verstrichene Zeit angezeigt. Legendenchips unter den Kugeln fassen die Zählungen zusammen (läuft, wartet, pausiert, erledigt, fehlgeschlagen). Nach dem Lauf friert der Streifen im Endzustand ein.</p>
+<p>Der Streifen lässt sich von einem einzelnen Server bis hin zu großen Flotten skalieren – die Kugeln schrumpfen und packen sich in Reihen, wenn die Anzahl der Agenten wächst:</p>
+<h2 id="agentenzeilen-und-live-transkripte">Agentenzeilen und Live-Transkripte<a class="headerlink" href="#agentenzeilen-und-live-transkripte" title="Permanent link">&para;</a></h2>
+<p>Jeder Server verfügt über eine Zeile in der <strong>Agents</strong>-Liste, in der sein Status-Badge, die verstrichene Zeit und die Token-Anzahl angezeigt werden. <strong>Klicken Sie mit der linken Maustaste auf eine Zeile</strong>, um sie inline zu erweitern und das Live-Transkript des Agenten (Befehle, Ausgabe und Fortschritt) während der Ausführung anzusehen – kein zusätzliches Fenster erforderlich. Sehr lange Transkripte werden von vorne beschnitten, sodass immer die neueste Ausgabe sichtbar ist.</p>
+<p>Die Überschrift über den Zeilen summiert die gesamte Laufzeit: <strong>Σ Tokens</strong> aller Agenten plus der endgültigen kombinierten Antwort, gefolgt von den Kosten in Geld, wenn das KI-Profil ein <a href="../reference/settings/ai.html#token-quoten-verwaltung">Preis pro 1 M Tokens</a> (oder <code>local · no token costs</code> für ein lokales Profil) hat. Jeder Agentenaufruf und die kombinierte Antwort zählen ebenfalls zum Token-Kontingent des Profils — für interaktive Läufe und für <a href="#schwarmlaufe-planen-jobscheduler">geplante Schwarmläufe</a> gleichermaßen.</p>
+<p><strong>Klicken Sie mit der rechten Maustaste auf eine Zeile</strong>, um die Kontrolle pro Agent zu erhalten: <strong>Pause</strong>, <strong>Fortsetzen</strong>, <strong>Neustart</strong> und <strong>Stopp</strong> gelten nur für diesen Agenten. Durch den Neustart eines Agenten werden die anderen nicht gestört. seine Antwort wird im kombinierten Ergebnis ersetzt.</p>
+<p>Der Agent jedes Servers maskiert, was er dem Modell sendet, auf die gleiche Weise wie ein Terminal-Agent ausgeführt wird, mit dem eigenen Passwort des Servers; das Transkript und das Sitzungsjournal behalten den Originaltext bei (siehe <a href="ai-tools.html#maskieren-dessen-was-der-agent-sendet">Maskierung dessen, was der Agent sendet</a>).</p>
+<h2 id="session-journal-pro-lauf">Session-Journal pro Lauf<a class="headerlink" href="#session-journal-pro-lauf" title="Permanent link">&para;</a></h2>
+<p>Die <strong>Session-Journal</strong>-Kontrollkästchen in der Symbolleiste zeichnet ein <a href="session-journal.html">Session-Journal</a> für jeden Server bei jedem Lauf des Swarms auf: die Befehle jedes Agenten und deren Ausgabe, die Antwort des Agenten, das Ergebnis auf diesem Server sowie der kombinierte Bericht. Die Agenten führen ihre Befehle über eigene Exec-Kanäle aus, die niemals die Terminal-Tabs erreichen; daher sind diese Journale das einzige vollständige Protokoll dessen, was der Swarm getan hat. Der <strong>⚙</strong>-Button daneben öffnet dieselben Einstellungen wie das <a href="jobscheduler.html#sitzungsjournal-pro-ausfuhrung">Session-Journal pro Lauf</a> eines Jobs – KI-Zusammenfassungen (alle gespeicherten Läufe, nur fehlgeschlagene Läufe, aus), KI-Profil, immer oder nur fehlgeschlagene Läufe behalten, automatische Löschung, maximale Läufe und Speicherplatz, einen Lauf verwerfen, der dem vorherigen identisch ist. Die Einstellungen gelten für jeden Swarm-Tab; das Kontrollkästchen und ⚙ sind deaktiviert, solange ein Lauf aktiv ist.</p>
+<p>Das Umschalten des Kontrollkästchens beim ersten Mal zeigt die Kostenwarnung mit einer Schätzung der Tokens und Kosten pro Durchlauf. Während der Schwarm läuft, zeigt das Dashboard <em>Session-Journal: wird aufgezeichnet…</em>; danach meldet es, wie viele Journale behalten, verworfen oder identisch mit einem früheren Durchlauf waren, deren Journal-KI-Tokens und Kosten, sobald die Zusammenfassungen geschrieben sind, und <strong>Öffnen</strong> öffnet sie im Journal-Viewer. <strong>Planen…</strong> überträgt die Journaleinstellungen in den neuen Job.</p>
+<h2 id="steuerung-ausfuhren">Steuerung ausführen<a class="headerlink" href="#steuerung-ausfuhren" title="Permanent link">&para;</a></h2>
+<p>Die Symbolleiste bietet die gleichen vier Steuerelemente für den <strong>gesamten Schwarm</strong>: <strong>Pause</strong>, <strong>Fortsetzen</strong>, <strong>Neustart</strong> und <strong>Stop</strong>. Das Pausieren ist kooperativ – jeder Agent pausiert an seinem nächsten sicheren Kontrollpunkt (auf dem Abzeichen wird <em>Pause…</em> angezeigt, bis es wirksam wird), und verstrichene Timer bleiben während der Pause stehen.</p>
+<p>Das Schließen des Schwarm-Tabs stoppt einen laufenden Schwarm oder Skriptlauf wie <strong>Stopp</strong>, ganz gleich, ob Sie ihn mit seiner Schließen-Schaltfläche, <strong>Tab schließen</strong> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-w">W</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-w">W</kbd></span> auf macOS), <strong>Andere Tabs schließen</strong>, <strong>Tabs rechts davon schließen</strong> oder <strong>Alle Tabs schließen</strong> schließen, ein Projekt öffnen oder das Fenster schließen, sodass kein Agent mehr Befehle auf seinem Server ausführt, nachdem der Tab geschlossen ist.</p>
+<h2 id="schreibgeschutzter-modus-und-genehmigungen">Schreibgeschützter Modus und Genehmigungen<a class="headerlink" href="#schreibgeschutzter-modus-und-genehmigungen" title="Permanent link">&para;</a></h2>
+<p>Durch das Kontrollkästchen <strong>Schreibgeschützt</strong> bleibt jeder Agent auf nicht mutierende Befehle beschränkt. Wenn der schreibgeschützte Zugriff deaktiviert ist, entscheidet die <strong>Genehmigungsrichtlinie</strong>, wie systemverändernde Befehle bestätigt werden:</p>
+<table>
+<thead>
+<tr>
+<th>Politik</th>
+<th>Verhalten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Eine Genehmigung für alle</strong></td>
+<td>Der erste Agent, der eine Änderung benötigt, löst einen Dialog aus; <strong>Approve on all</strong> deckt jeden Server im Lauf ab</td>
+</tr>
+<tr>
+<td><strong>Pro Server</strong></td>
+<td>Die Änderungen jedes Servers werden einzeln genehmigt</td>
+</tr>
+</tbody>
+</table>
+<p>Der Genehmigungsdialog bietet außerdem die Option <strong>Schwarm abbrechen</strong>, um den gesamten Lauf zu stoppen.</p>
+<p>Der Agent jedes Servers sendet das globale KI-Memory und den Speicher seiner eigenen Verbindung, auf dieselbe Weise maskiert. Swarm-Ausführungen bieten niemals <a href="ai-tools.html#losungsoptionen">Lösungsoptionen</a>. Siehe <a href="ai-memory.html">KI-Memory</a>.</p>
+<h2 id="kombinierte-antwort-und-zeilendetails">Kombinierte Antwort- und Zeilendetails<a class="headerlink" href="#kombinierte-antwort-und-zeilendetails" title="Permanent link">&para;</a></h2>
+<p>Wenn alle Agenten fertig sind, kombiniert der Schwarm die Antworten pro Server in einer Markdown-Vergleichstabelle mit genau einer Zeile pro Server. Die letzte Spalte trägt immer den Titel <strong>"Fehler"</strong> und listet Abweichungen, fehlende Daten und Fehler (oder <code>-</code>, wenn es nichts zu melden gibt) auf, unabhängig von der Antwortsprache.</p>
+<p>Die Anfrage, die die Antworten zusammenführt, enthält die Antwort und den Ausgabeauszug jedes Servers; daher wird sie wie die eigenen Prompts der Agenten maskiert, bevor sie an ein Profil geht, das kein integriertes Modell und kein vertrauenswürdiger lokaler Endpunkt ist: die Verbindungspasswörter aller Server, die Ersetzungsregeln Ihrer Organisation und bekannte Tokenformate werden zu <code>***</code> (siehe <a href="ai-assistant.html#geheimnisse-vor-dem-senden-maskieren">Geheimnisse vor dem Senden maskieren</a>). Die Zeilen und die Tabelle, die angezeigt wird, wenn die KI nicht erreichbar ist, behalten den Originaltext, weil sie Ihren Computer nie verlassen.</p>
+<p>Die Anfrage, die die Antworten kombiniert, sendet nur das globale KI-Memory, nicht den Speicher einer Verbindung.</p>
+<p>Tabellenzellen sind oft zu klein für eine vollständige Befehlsausgabe – <strong>klicken Sie auf eine beliebige Tabellenzeile</strong>, um sie in einem separaten Fenster <em>Zeilendetails</em> mit lesbarem Layout, <strong>A− / A+</strong>-Schriftgrößenschaltflächen und einer Schaltfläche zum Kopieren in die Zwischenablage zu öffnen.</p>
+<h2 id="konversation-kopieren-exportieren-und-speichern">Konversation kopieren, exportieren und speichern<a class="headerlink" href="#konversation-kopieren-exportieren-und-speichern" title="Permanent link">&para;</a></h2>
+<p>Der Konversationskopf hat einen <strong>Kopieren</strong>-Button (ganze Konversation in die Zwischenablage) und ein <strong>Exportieren</strong>-Menü mit <strong>Plain Text</strong>, <strong>Markdown</strong> und <strong>PDF</strong>. <strong>Speichern</strong> speichert die Konversation als benannten Swarm-Chat; gespeicherte Swarm-Chats erscheinen im <strong>Swarm-Chats</strong>-Tab von <strong>KI &gt; Gespeicherte Chats...</strong> (siehe <a href="ai-assistant.html#ki-manager">KI-Manager</a>) und können später wieder geöffnet werden.</p>
+<h2 id="skripte-ohne-ki-ausfuhren">Skripte ohne KI ausführen<a class="headerlink" href="#skripte-ohne-ki-ausfuhren" title="Permanent link">&para;</a></h2>
+<p><strong>Skript ausführen…</strong> führt ein Snippet-Manager-Skript auf <strong>allen Schwarmzielen parallel aus – ohne KI-Beteiligung</strong>. Der Dialog bietet eine durchsuchbare Skriptauswahl (nach Name, Kategorie, Sprache oder ID), ein Parameterfeld (ein Parameter pro Zeile) und eine Live-Zusammenfassung; Die Schaltfläche <strong>Ausführen</strong> ist die einzige Bestätigung.</p>
+<p>Die Platzhalter des Skripts werden wie im Snippet-Manager aufgelöst; eine deklarierte Variable ohne gespeicherten Wert oder ein nicht deklarierter einfacher Name wie <code>${target}</code> stoppt die Ausführung, bevor sie beginnt, während Shell-Formen wie <code>${1:-default}</code> durchgelassen werden (siehe <a href="snippets.html#geplante-und-swarm-ausfuhrungen">Geplante und Swarm-Läufe</a>). Das Skript wird Base64-kodiert übertragen (keine Anführungszeichen oder Sonderzeichenprobleme) und auf dem Server dekodiert, wobei Parameter als <code>$1</code>, <code>$2</code>, … übergeben werden. Der Fortschritt erscheint in den gleichen Agent-Zeilen – erweitern Sie eine Zeile, um die Live-Ausgabe zu beobachten – und das Ergebnis ist eine pro Server Tabelle mit Exit-Code und Ausgabe. Nicht-POSIX-Shells (z. B. Windows-Ziele) werden mit einer <em>Übersprungen: Shell ist nicht POSIX</em>-Notiz übersprungen, während der Rest des Swarms fortgesetzt wird; unerreichbare Server werden als <em>Nicht verbunden</em> gemeldet. <strong>Stopp</strong> bricht einen laufenden Skriptlauf ab.</p>
+<h2 id="generieren-sie-einen-multi-server-workflow">Generieren Sie einen Multi-Server-Workflow<a class="headerlink" href="#generieren-sie-einen-multi-server-workflow" title="Permanent link">&para;</a></h2>
+<p>Die Schaltfläche <strong>Workflow</strong> verwandelt die aktuelle Schwarmaufgabe über das Dialogfeld <strong>Multiserver-Workflow generieren</strong> in ein einzelnes wiederverwendbares Multi-Server-Skript: Wählen Sie die Skriptsprache, die Hostlistenquelle (ausgewählte Verbindungen, manuelle Liste oder externe Hostdatei/Inventar) und Multi-Server-Härtungsoptionen (paralleles Fanout, pro-Host-Timeout, Wiederholung mit Backoff, aggregierter End-of-Run-Bericht, Jump-Host, sudo/become, Trockenlauf und mehr).</p>
+<p>Der Dialog beinhaltet:</p>
+<ul>
+<li><strong>Syntaxhervorhebung</strong> – das generierte Skript wird in einem vollständigen Editor mit Hervorhebung für die ausgewählte Sprache angezeigt.</li>
+<li><strong>Sichtbarer Fortschritt</strong> – eine Arbeitsanimation mit einem Live-Ablaufzähler (<em>Generierung… 0:42</em>), während die KI arbeitet, und der Gesamtdauer (<em>Fertig – dauerte 1:37</em>), wenn sie fertig ist.</li>
+<li><strong>Zusätzliche Anweisungen</strong> – ein dreizeiliges Feld für zusätzliche Anweisungen, denen die KI folgen muss, mit einem <strong>Verlauf</strong>-Menü Ihrer letzten 10 einzelnen Einträge.</li>
+<li><strong>In Snippets speichern</strong> – speichert das Skript im Snippet-Manager mit einem passenden, vorab ausgefüllten Skriptnamen und der richtigen Dateierweiterung.</li>
+<li><strong>Härtungsoptionen</strong> – dieselben pro Skript <a href="../reference/hardening-options.html">Härtungsoptionen</a> wie der Single-Host-Workflow-Generator (strikter Modus, Fehlerfallen, Idempotenz, Probelauf, <code>--help</code> und mehr) werden automatisch mit ihren All-On-Standardwerten auf das generierte Skript angewendet; In diesem Dialogfeld wird kein Bereich für sie angezeigt. Sie unterscheiden sich von den oben genannten Multiserver-Optionen.</li>
+<li><strong>Eingabe-Härtung</strong> – ein zusammenklappbares <a href="../reference/input-hardening.html">Eingabe-Härtung</a>-Panel fordert die KI auf, einen Eingabevalidierungs-Schutzblock in das generierte Skript einzubauen (Parameter-Zulassungslisten und Längenbeschränkungen, Dateiformatprüfungen, ein einstellbares <code>MAX_FILE_SIZE</code>-Limit, Sicherheitswarnungen im Protokoll des Skripts und eine <code>FORCE=1</code>/<code>--force</code>-Überschreibung). Die Größenprüfung verwendet Metadaten, bevor der Dateiinhalt gelesen wird, und <code>0</code> bedeutet unbegrenzt. Streng opt-in – das Master-Kontrollkästchen ist zu Beginn deaktiviert.</li>
+</ul>
+<h2 id="tab-aktivitatsanzeige">Tab-Aktivitätsanzeige<a class="headerlink" href="#tab-aktivitatsanzeige" title="Permanent link">&para;</a></h2>
+<p>Auf der Registerkarte „AI Swarm“ selbst wird ein farbiger Statuspunkt angezeigt, sodass Sie den Fortschritt von jeder anderen Registerkarte aus verfolgen können:</p>
+<table>
+<thead>
+<tr>
+<th>Punkt</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blau, pulsierend</td>
+<td>Schwarm läuft</td>
+</tr>
+<tr>
+<td>Bernsteinfarbener, schneller Puls</td>
+<td>Ein Agent <strong>wartet auf Ihre Eingabe</strong></td>
+</tr>
+<tr>
+<td>Violett, stetig</td>
+<td>Schwarm ist pausiert</td>
+</tr>
+<tr>
+<td>Grün, konstant</td>
+<td>Lauf beendet – bleibt bestehen, bis der nächste Lauf startet</td>
+</tr>
+</tbody>
+</table>
+<p>Wenn der Swarm-Tab nicht der ist, den Sie gerade betrachten, kann eine Desktop-Benachrichtigung ebenfalls melden, dass die Ausführung beendet wurde, ohne abgeschlossen zu werden, oder auf Ihre Genehmigung oder ein Passwort wartet; siehe <a href="terminal-notifications.html#laufe-von-ki-agent-und-ki-swarm">KI-Agent und KI-Swarm-Ausführungen</a>.</p>
+<h2 id="schwarmlaufe-planen-jobscheduler">Schwarmläufe planen (JobScheduler)<a class="headerlink" href="#schwarmlaufe-planen-jobscheduler" title="Permanent link">&para;</a></h2>
+<p>Schwarmläufe können unbeaufsichtigt als <a href="jobscheduler.html">JobScheduler</a>-Jobs mit dem Aktionstyp <strong>AI Swarm</strong> ausgeführt werden. Die Schaltfläche <strong>Schedule…</strong> in der Swarm-Symbolleiste ist der schnellste Weg: Sie öffnet den JobScheduler mit einem neuen Job, der auf der aktuellen Registerkarte vorab ausgefüllt ist – die ausgewählten Server, die aktuelle Eingabeaufforderung, das KI-Profil und die schreibgeschützte Einstellung. Der Job wird deaktiviert erstellt, sodass Sie den Zeitplan überprüfen können, bevor Sie ihn aktivieren.</p>
+<p>Geplante Schwarmjobs laufen völlig kopflos über SSH-Hintergrundsitzungen – es werden keine Terminal-Registerkarten geöffnet. Schwarmspezifische Berufsfelder:</p>
+<table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>KI-Profil</strong></td>
+<td>Das KI-Profil, das für alle Agenten im Lauf verwendet wird</td>
+</tr>
+<tr>
+<td><strong>KI-Eingabeaufforderung</strong></td>
+<td>Die Aufgabe wird an jeden Zielserver gesendet</td>
+</tr>
+<tr>
+<td><strong>Der KI-Agent kann den Server ohne Laufzeitbestätigung ändern</strong></td>
+<td>Genehmigen Sie systemverändernde Befehle ohne Dialog (bei unbeaufsichtigten Ausführungen muss niemand gefragt werden)</td>
+</tr>
+<tr>
+<td><strong>Schwarmparallelität</strong></td>
+<td>Wie viele Server gleichzeitig laufen (1–16, Standard 4)</td>
+</tr>
+<tr>
+<td><strong>Schwarm schreibgeschützt</strong></td>
+<td>Alle Agenten auf nicht mutierende Befehle beschränken (Standard: Ein)</td>
+</tr>
+</tbody>
+</table>
+<p>Ergebnisse landen an <strong>zwei Orten</strong>: das Job-<strong>journal</strong> zeichnet das Ergebnis pro Ausführung auf (mit dem <a href="jobscheduler.html#sitzungsjournal-pro-ausfuhrung">session journal des Jobs pro Ausführung</a>, auch ein vollständiges Journal pro Server), und das komplette Gespräch — einschließlich der kombinierten Vergleichstabelle — wird als <strong>gespeicherter Swarm-Chat</strong> gespeichert, sodass Sie es später aus <strong>KI &gt; Gespeicherte Chats...</strong>, im Tab <strong>Swarm-Chats</strong>, öffnen und die Ergebnis-Tabelle wie eine interaktive Ausführung durchklicken können. Die Master-Passwort- und Host-Key-Gates des Planers gelten wie bei anderen Jobtypen.</p>
+<div class="admonition tip">
+<p class="admonition-title">Empfohlener Arbeitsablauf: Interaktiv optimieren, dann planen</p>
+<p>Pünktliche Qualität entscheidet über die Ergebnisqualität. Führen Sie den Schwarm zunächst interaktiv aus, verfeinern Sie die Eingabeaufforderung, bis die Vergleichstabelle richtig aussieht, und klicken Sie dann auf <strong>Planen…</strong> – die abgestimmte Eingabeaufforderung und die Zielliste werden in den Job übernommen.</p>
+</div>
+<p>Typische Kombinationen von Schwarm + Scheduler:</p>
+<ul>
+<li><strong>Nachtlicher Flotten-Statusbericht</strong> — ein schreibgeschütztes Prompt wie <em>"Bericht über Festplattennutzung, fehlgeschlagene systemd-Units und ausstehende Sicherheitsupdates"</em> auf allen Produktionsservern jede Nacht; überprüfen Sie die kombinierte Tabelle jeden Morgen aus <strong>KI &gt; Gespeicherte Chats...</strong>.</li>
+<li><strong>Erkennung von Konfigurationsabweichungen</strong> – Abfrage der effektiven Einstellungen eines Dienstes auf jedem Host; Abweichungen fallen in den Zeilen pro Server und in der Spalte <em>Fehler</em> auf.</li>
+<li><strong>Bestandsaufnahme auf Patch-Ebene</strong> – Sammeln Sie Kernel- und Paketversionen in der gesamten Flotte in einem wöchentlichen Zeitplan und exportieren Sie die resultierende Tabelle.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Unbeaufsichtigte Änderungen</p>
+<p>Ein geplanter Schwarm mit <strong>Schreibgeschützt aus</strong> und <strong>Der KI-Agent kann den Server ohne Laufzeitbestätigung ändern</strong> ein ändert Systeme, ohne dass jemand zuschaut. Halten Sie geplante Schwärme schreibgeschützt, es sei denn, die Eingabeaufforderung ist absichtlich darauf ausgelegt (und interaktiv getestet), Änderungen vorzunehmen.</p>
+</div>
+<p>Die <a href="../reference/enterprise-policy.html#rulefeatures">Unternehmensrichtlinie</a> einer Organisation gilt auch für geplante Swarms: Ist der KI-Swarm oder der KI-Agent verweigert oder <code>ai-agent-execution</code> auf <code>read-only</code> gesetzt, endet der Job als blockiert, bevor er sich verbindet; bei <code>ai-agent-execution = "confirm"</code> wird jeder Agent, der einen serverändernden Befehl plant, gestoppt und als blockiert gezählt, selbst wenn die automatische Genehmigung aktiviert ist.</p>
+<h2 id="rollen-sie-den-snippetausfuhrung-durch">Rollen Sie den Snippetausführung durch.<a class="headerlink" href="#rollen-sie-den-snippetausfuhrung-durch" title="Permanent link">&para;</a></h2>
+<p>In der Run-Script-Diagrammsohle wählen Sie <strong>Rollierende Ausführung (erstes Ziel als Canary)</strong> und setzen Sie die Batchgröße ein. Optional können Sie eine Gesundheitsprüfung und einen Rollback-Schalenbefehl eingeben. Das erste Ziel läuft alleine, gefolgt von nur dann gebundenen parallelen Batch, wenn jede Ziel in der vorherigen Batch erfolgreich war. Eine Gesundheitsprüfung läuft nach einer erfolgreichen Skripts ausführung. Bei Skript- oder Gesundheitsprüfungsfehlern läuft das konfigurierte Rollback auf dem fehlenden Ziel und werden die verbleibenden Batch gesprungen. Die Ergebnis-Tabelle behält die Fehlzeichen und enthält die Gesundheitsprüfung und den Rollback-Ausgabewert.</p>
+<footer><a href="ai-agent-designs.html">← KI-Agent-Designs</a><a href="ai-memory.html">KI-Memory →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#der-schwarm-tab">Der Schwarm-Tab</a><a href="#statusstreifen">Statusstreifen</a><a href="#agentenzeilen-und-live-transkripte">Agentenzeilen und Live-Transkripte</a><a href="#session-journal-pro-lauf">Session-Journal pro Lauf</a><a href="#steuerung-ausfuhren">Steuerung ausführen</a><a href="#schreibgeschutzter-modus-und-genehmigungen">Schreibgeschützter Modus und Genehmigungen</a><a href="#kombinierte-antwort-und-zeilendetails">Kombinierte Antwort- und Zeilendetails</a><a href="#konversation-kopieren-exportieren-und-speichern">Konversation kopieren, exportieren und speichern</a><a href="#skripte-ohne-ki-ausfuhren">Skripte ohne KI ausführen</a><a href="#generieren-sie-einen-multi-server-workflow">Generieren Sie einen Multi-Server-Workflow</a><a href="#tab-aktivitatsanzeige">Tab-Aktivitätsanzeige</a><a href="#schwarmlaufe-planen-jobscheduler">Schwarmläufe planen (JobScheduler)</a><a href="#rollen-sie-den-snippetausfuhrung-durch">Rollen Sie den Snippetausführung durch.</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/ai-swarm.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

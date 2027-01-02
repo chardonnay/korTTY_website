@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Installation · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="getting-started/installation.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="current" href="installation.html">Installation</a>
+
+<a class="" href="building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="../features/connections.html">Verbindungen</a>
+
+<a class="" href="../features/terminal.html">Terminalsitzungen</a>
+
+<a class="" href="../features/shell-integration.html">Shell-Integration</a>
+
+<a class="" href="../features/terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="../features/highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="../features/command-palette.html">Befehlspalette</a>
+
+<a class="" href="../features/tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="../features/jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="../features/serial.html">Serielle Verbindungen</a>
+
+<a class="" href="../features/sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="../features/file-browser.html">Dateibrowser</a>
+
+<a class="" href="../features/snippets.html">Snippet-Manager</a>
+
+<a class="" href="../features/jobscheduler.html">JobScheduler</a>
+
+<a class="" href="../features/projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="" href="../features/teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="../features/ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="../features/local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="../features/rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="../features/ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="../features/ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="../features/ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="../features/ai-memory.html">KI-Memory</a>
+
+<a class="" href="../features/security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="../features/antivirus.html">Virenschutz</a>
+
+<a class="" href="../features/session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="../features/backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="../features/recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="../features/session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="../features/ascii-art.html">ASCII-Art</a>
+
+<a class="" href="../features/terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="../features/coding-agents.html">Coding-Agents</a>
+
+<a class="" href="../features/i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Erste Schritte</small>
+<h1 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link">&para;</a></h1>
+<p>korTTY läuft auf <strong>macOS, Windows und Linux</strong>. Die empfohlene Installation ist ein eigenständiges Paket von der <a href="https://github.com/chardonnay/korTTY/releases">GitHub Releases-Seite</a>; Diese Pakete enthalten die von korTTY benötigte Java-Laufzeitumgebung, sodass Benutzer Java nicht separat installieren müssen.</p>
+<h2 id="wahlen-sie-das-richtige-paket">Wählen Sie das richtige Paket<a class="headerlink" href="#wahlen-sie-das-richtige-paket" title="Permanent link">&para;</a></h2>
+<p>Jeder native Asset-Name enthält seine Prozessorarchitektur. Verwenden Sie <code>aarch64</code> oder <code>arm64</code> für ein natives ARM-Paket, wo eines aufgeführt ist, und <code>x86_64</code> für ein Intel- oder AMD-Paket. Windows ist die unten beschriebene Ausnahme.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">macOS</label><label for="__tabbed_1_2">Windows</label><label for="__tabbed_1_3">Linux</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Verwenden Sie die <code>aarch64</code>-Assets auf Apple Silicon und die <code>x86_64</code>-Assets auf einem Intel Mac. Das DMG bietet die normale Installationserfahrung; Die ZIP-Datei enthält das komplette portable <code>.app</code>-Bundle.</p>
+<p>korTTY verwendet einen Intervall-Timer, um die Fenster weiterhin zu aktualisieren, wenn der macOS-Anzeigetimer stehen bleibt. Um den nativen Timer für die Fehlerbehebung wiederherzustellen, starten Sie korTTY über das Terminal mit <code>JAVA_TOOL_OPTIONS="-Djavafx.animation.fullspeed=false" /Applications/korTTY.app/Contents/MacOS/korTTY</code>.</p>
+</div>
+<div class="tabbed-block">
+<p>Verwenden Sie die <code>x86_64</code>-Assets auf Intel/AMD-PCs und unter Windows auf ARM, wo Windows sie durch x64-Emulation ausführt. korTTY erkennt diese emulierte Windows-ARM-Kombination beim Start und verwendet den Software-Renderer von JavaFX, da die emulierte Direct3D-Pipeline Fenster leer lassen kann; Native x64-Systeme behalten das Hardware-Rendering bei. korTTY veröffentlicht derzeit kein natives Windows-ARM-Paket, da die angeheftete OpenJFX-Zeile keine nativen Windows-ARM-Pakete enthält. Das MSI ist das Installationsprogramm; Die ZIP-Datei enthält das vollständige tragbare Anwendungsverzeichnis, einschließlich <code>korTTY.exe</code> und seiner Laufzeit. Die ausführbare Datei in diesem Verzeichnis ist keine eigenständige Einzeldateianwendung.</p>
+</div>
+<div class="tabbed-block">
+<p>Verwenden Sie das Paket für Ihre Architektur und Distribution: DEB für Debian/Ubuntu, RPM für RPM-basierte Distributionen, Pacman <code>x86_64</code> für Arch Linux, Pacman <code>aarch64</code> für Arch Linux ARM, das Flatpak-Bundle für eine sandboxed Installation oder das ZIP/TAR-Archiv für eine portable Installation. Das Archiv enthält ein komplettes <code>jpackage</code> Anwendungs-Image-Verzeichnis; es ist keine Linux-<code>.AppImage</code> Datei.</p>
+</div>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Flatpak-Paket</p>
+<p>Das <code>.flatpak</code> Bundle führt korTTY in einer Flatpak-Sandbox auf dem Freedesktop 25.08 Runtime aus, die von Flathub stammt. Installieren Sie ein heruntergeladenes Bundle über ein Host-Terminal mit <code>flatpak install --user ./kortty-Linux-&lt;version&gt;-&lt;architecture&gt;.flatpak</code>.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Java-Archive und Signaturen</p>
+<p>Die dünne <code>korTTY-Java-&lt;version&gt;.jar</code> ist keine eigenständige ausführbare Datei. Die <code>.zip</code> und <code>.tar</code> Distributionen enthalten die Abhängigkeiten und Startskripte, jedoch keinen Java Runtime, sodass das Ziel ein JDK 25 benötigt. Linux-Pakete, Flatpak-Bundles, Pacman-Pakete und die Java-Archive kommen jeweils mit einer abgetrennten GPG-Signatur (<code>.sig</code>); der Signaturschlüssel <code>kortty-linux-signing-public.asc</code> wird mit derselben Version veröffentlicht.</p>
+</div>
+<h2 id="das-kortty-cli-befehl">Das <code>kortty-cli</code> Befehl<a class="headerlink" href="#das-kortty-cli-befehl" title="Permanent link">&para;</a></h2>
+<p>Jedes native Paket installiert einen zweiten Launcher, <code>kortty-cli</code>, neben der Anwendung: den Client für korTTYs Standard-off <a href="../reference/control-api.html">control API</a>. Er befindet sich im selben Verzeichnis wie der grafische Launcher — <code>korTTY.app/Contents/MacOS/kortty-cli</code> auf macOS, neben <code>korTTY.exe</code> auf Windows, <code>bin/kortty-cli</code> im Linux-Anwendungsverzeichnis — und nur das Arch-Paket platziert ihn auf Ihrem <code>PATH</code>, als <code>/usr/bin/kortty-cli</code>. Im Flatpak führen Sie es als <code>flatpak run --command=kortty-cli io.github.chardonnay.korTTY</code> aus. <code>kortty-cli --version</code> ist der einzige Befehl, der ohne laufendes korTTY funktioniert, sodass es die schnellste Möglichkeit ist, die Installation zu bestätigen. Siehe <a href="../reference/cli.html">Control CLI</a> für das plattformspezifische <code>PATH</code> Setup.</p>
+<h2 id="befehlszeilenoptionen">Befehlszeilenoptionen<a class="headerlink" href="#befehlszeilenoptionen" title="Permanent link">&para;</a></h2>
+<p>Administratoren können einen Wert für eine <a href="../reference/enterprise-policy.html">unternehmensrichtlinie</a> Datei verschlüsseln, ohne die Oberfläche zu starten: <code>korTTY --encrypt-policy-value</code> gibt eine <code>kortty-enc:v1:</code> Umschlag für den Richtlinien-Schlüssel aus. Übergeben Sie den Klartext als Argument oder lassen Sie ihn weg, um den Wert am Prompt einzugeben.</p>
+<h2 id="optionale-systemtools">Optionale Systemtools<a class="headerlink" href="#optionale-systemtools" title="Permanent link">&para;</a></h2>
+<p>Einige Funktionen rufen externe Programme nur auf, wenn Sie sie verwenden:</p>
+<table>
+<thead>
+<tr>
+<th>Merkmal</th>
+<th>Optionale Anforderung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JobScheduler Rsync</td>
+<td>Lokal <code>rsync</code> und <code>ssh</code> in <code>PATH</code> oder ein konfigurierter <code>rsync</code> Binärpfad</td>
+</tr>
+<tr>
+<td>Terminal-Videoexport</td>
+<td>Lokal <code>ffmpeg</code> in <code>PATH</code> oder ein in <strong>Tools → Video Manager</strong> konfigurierter Pfad</td>
+</tr>
+</tbody>
+</table>
+<h2 id="optional-integrierte-lokale-ki">Optional integrierte lokale KI<a class="headerlink" href="#optional-integrierte-lokale-ki" title="Permanent link">&para;</a></h2>
+<p>Das Basispaket korTTY enthält bewusst weder Modellgewichte noch eine native llama.cpp-Laufzeit. Wenn Sie die integrierte lokale KI aktivieren, werden verifizierte Laufzeitpakete aus dem öffentlichen Laufzeitkanal <a href="https://github.com/chardonnay/kortty-llama-runtimes">korTTY llama.cpp </a> unabhängig unter <code>~/.kortty/llm/runtime/</code> installiert und GGUF-Modelle werden unter <code>~/.kortty/llm/models/</code> heruntergeladen oder importiert (oder von einem von Ihnen gewählten Pfad referenziert). Jeder Laufzeitindex und jedes Laufzeitpaket wird mit dem öffentlichen Ed25519-Vertrauensstammverzeichnis verglichen, das in der korTTY-Quelle angeheftet ist. Dadurch bleibt das normale SSH-Client-Installationsprogramm klein und llama.cpp erhält kompatible stabile Updates, ohne die gesamte Anwendung zu ersetzen.</p>
+<table>
+<thead>
+<tr>
+<th>Plattform</th>
+<th>Laufzeitpakete</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>macOS arm64 / x86_64</td>
+<td>CPU und Metal</td>
+</tr>
+<tr>
+<td>Windows x86_64</td>
+<td>CPU und Vulkan</td>
+</tr>
+<tr>
+<td>Linux x86_64 / arm64</td>
+<td>CPU und Vulkan</td>
+</tr>
+</tbody>
+</table>
+<p>CUDA ist nicht Teil der ersten Laufzeitmatrix. Wählen Sie unter <strong>KI-Manager &gt; Lokale KI</strong> das bevorzugte Laufzeit-Backend aus: Auto/CPU/Metal unter macOS oder Auto/CPU/Vulkan unter Windows/Linux. Automatisch wählt Metal bei einer ersten macOS-Installation und CPU an anderer Stelle aus und behält dann das aktive Backend für Updates bei. Das Starten eines Modells, das für ein anderes unterstütztes GPU-Backend konfiguriert ist, bietet die Möglichkeit, das passende signierte Paket zu installieren. Laufzeit- und Modell-Downloads können mehrere Gigabyte groß sein. Überprüfen Sie daher vor der Installation den freien Speicherplatz und den verfügbaren RAM/VRAM.</p>
+<p>Öffnen Sie nach der Installation von korTTY <strong>KI &gt; KI-Manager &gt; Lokale Modelle &gt; Einrichtungsassistent</strong>. Es überprüft den Datenschutz, erkennt Speicher, empfiehlt Text-/Codierungs-/Einbettungs-GGUF-Modelle, zeigt die Repository-Lizenz und die genaue Größe an, überprüft den unveränderlichen Download, weist Rollen zu und führt einen echten lokalen Chat oder Einbettungsfunktionstest durch. Wenn keine Laufzeit aktiv ist, akzeptieren Sie die Installationsaufforderung für die signierte Laufzeit oder wählen Sie <strong>Laufzeit installieren</strong> auf derselben Registerkarte aus, bevor Sie einen GGUF importieren. Die Kontextlänge des Hubs bleibt sichtbar, während neue Modelle konservativ bei 4.096 Laufzeittokens beginnen, bis Sie <strong>Konfigurieren &gt; Kontextgröße</strong> ändern. Offizielle Pakete können Empfehlungen und Zuordnungen von Eingabeaufforderungsfamilien aus einem separaten signierten Katalog aktualisieren. Ein Build ohne dieses Katalog-Trust-Root bleibt mit seinem Offline-Bootstrap vollständig nutzbar. Siehe <a href="../features/local-models.html">Lokale Modelle mit llama.cpp</a> Und <a href="../features/rag.html">RAG-Wissensspeicher</a>.</p>
+<h2 id="erstellen-sie-ihr-eigenes-paket">Erstellen Sie Ihr eigenes Paket<a class="headerlink" href="#erstellen-sie-ihr-eigenes-paket" title="Permanent link">&para;</a></h2>
+<p>Für die Erstellung aus dem Quellcode sind ein vollständiges JDK und Plattform-Paketierungstools erforderlich. Die spezielle Anleitung behandelt die Thin JAR-, Java ZIP/TAR-Distributionen, eigenständige tragbare App-Images und native Installationsprogramme für jedes unterstützte Betriebssystem, einschließlich Intel macOS-Builds, Signierung und Beglaubigung.</p>
+<p><a class="md-button" href="building-packages.html">KorTTY-Pakete lokal erstellen →</a></p>
+<div class="admonition note">
+<p class="admonition-title">macOS Local Network-Datenschutz</p>
+<p>Wenn korTTY über den Gradle-Daemon gestartet wird, wird es als untergeordnetes Element eines Hintergrundprozesses ausgeführt, der keine Berechtigung für ein lokales Netzwerk hat, sodass die Verbindung zu LAN- oder privaten IP-Hosts möglicherweise fehlschlägt. Starten Sie für LAN-SSH das Paket <code>.app</code>, das beim ersten Start zum Zugriff auf das lokale Netzwerk auffordert, oder starten Sie korTTY als untergeordnetes Terminal von Terminal.</p>
+</div>
+<p><a class="md-button" href="first-launch.html">Weiter: Erster Start und Master-Passwort →</a></p>
+<footer><a href="../index.html">← Startseite</a><a href="building-packages.html">KorTTY-Pakete erstellen →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#wahlen-sie-das-richtige-paket">Wählen Sie das richtige Paket</a><a href="#das-kortty-cli-befehl">Das kortty-cli Befehl</a><a href="#befehlszeilenoptionen">Befehlszeilenoptionen</a><a href="#optionale-systemtools">Optionale Systemtools</a><a href="#optional-integrierte-lokale-ki">Optional integrierte lokale KI</a><a href="#erstellen-sie-ihr-eigenes-paket">Erstellen Sie Ihr eigenes Paket</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/installation.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.svg"><title>Teamarbeit (gemeinsame Verbindungen) · korTTY</title>
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'dark'}catch{}</script><link rel="stylesheet" href="../extra.css"><link rel="stylesheet" href="../walkthrough.css"><link rel="stylesheet" href="../favorites.css"></head>
+
+
+<body data-topic="features/teamwork.html" data-root="../" data-demo="-1">
+<header><div class="wrap bar">
+<a class="brand" href="../index.html"><b data-i="terminal"></b>korTTY</a><span class="division">Docs</span>
+<nav><a href="../index.html" class="">Übersicht</a><a href="../getting-started/installation.html">Erste Schritte</a><a href="../reference/menu.html">Referenz</a></nav>
+<button class="quick" data-search aria-label="Suche"><i data-i="search"></i><span>Suche</span></button>
+<button class="quick" id="openFavorites" aria-label="Favoriten" aria-haspopup="dialog"><i data-i="star"></i><span>Favoriten</span><b hidden></b></button>
+<a class="github" href="https://github.com/chardonnay/korTTY" aria-label="GitHub"><i data-i="github"></i></a>
+<button id="mode" aria-label="Farbschema wechseln" data-i="sun"></button>
+<button id="menu" aria-label="Kapitel einblenden" data-i="menu"></button>
+</div></header>
+<div class="guideScroll" tabindex="0">
+
+
+<main class="layout"><aside>
+<h4>Erste Schritte</h4>
+<a class="" href="../getting-started/installation.html">Installation</a>
+
+<a class="" href="../getting-started/building-packages.html">KorTTY-Pakete erstellen</a>
+
+<a class="" href="../getting-started/first-launch.html">Erster Start – Master-Passwort</a>
+
+<a class="" href="../getting-started/main-window.html">Übersicht des Hauptfensters</a>
+<h4>Referenz</h4>
+<a class="" href="../reference/menu.html">Menüreferenz</a>
+
+<a class="" href="../reference/keyboard-shortcuts.html">Tastaturkürzel</a>
+
+<a class="" href="../reference/architecture.html">Architektur</a>
+
+<a class="" href="../reference/config-files.html">Konfigurationsdateien</a>
+
+<a class="" href="../reference/enterprise-policy.html">Richtlinienkonfiguration</a>
+
+<a class="" href="../reference/control-api.html">Steuerungs-API</a>
+
+<a class="" href="../reference/cli.html">Steuerungs-CLI</a>
+
+<details ><summary>Einstellungen</summary>
+<a class="" href="../reference/settings/index.html">Einstellungsreferenz</a>
+
+<a class="" href="../reference/settings/appearance.html">Aussehen, Themen und Schriftart</a>
+
+<a class="" href="../reference/settings/colors.html">Farben</a>
+
+<a class="" href="../reference/settings/terminal.html">Terminal</a>
+
+<a class="" href="../reference/settings/messaging.html">Messaging</a>
+
+<a class="" href="../reference/settings/window.html">Fenster</a>
+
+<a class="" href="../reference/settings/keyboard.html">Tastatur</a>
+
+<a class="" href="../reference/settings/resources.html">Ressourcen</a>
+
+<a class="" href="../reference/settings/logging.html">Protokollierung</a>
+
+<a class="" href="../reference/settings/export.html">Exportieren</a>
+
+<a class="" href="../reference/settings/backup.html">Sicherung</a>
+
+<a class="" href="../reference/settings/updates.html">Aktualisierungen</a>
+
+<a class="" href="../reference/settings/security.html">Sicherheit</a>
+
+<a class="" href="../reference/settings/language.html">Sprache</a>
+
+<a class="" href="../reference/settings/translation.html">Übersetzung</a>
+
+<a class="" href="../reference/settings/video.html">Video</a>
+
+<a class="" href="../reference/settings/ai.html">KI</a>
+
+<a class="" href="../reference/settings/ai-skills.html">KI-Skills</a>
+
+<a class="" href="../reference/settings/sftp.html">SFTP-Manager</a>
+
+<a class="" href="../reference/settings/editor.html">Editor</a>
+
+<details ><summary>Snippet-Editor</summary>
+<a class="" href="../reference/settings/snippet-editor/index.html">Snippet-Editor</a>
+
+<a class="" href="../reference/hardening-options.html">Härtungsoptionen</a>
+
+<a class="" href="../reference/input-hardening.html">Eingabe-Härtung</a>
+
+<a class="" href="../reference/language-migration.html">Sprachvereinigung</a>
+</details>
+
+</details>
+
+<h4>Funktionen</h4>
+<a class="" href="connections.html">Verbindungen</a>
+
+<a class="" href="terminal.html">Terminalsitzungen</a>
+
+<a class="" href="shell-integration.html">Shell-Integration</a>
+
+<a class="" href="terminal-notifications.html">Terminal-Benachrichtigungen</a>
+
+<a class="" href="highlighting.html">Hervorhebung von Schlüsselwörtern</a>
+
+<a class="" href="command-palette.html">Befehlspalette</a>
+
+<a class="" href="tunnels.html">SSH-Tunnel (Portweiterleitung)</a>
+
+<a class="" href="jump-server.html">Jump-Server (Bastion Host)</a>
+
+<a class="" href="serial.html">Serielle Verbindungen</a>
+
+<a class="" href="sftp.html">SFTP-Dateimanager</a>
+
+<a class="" href="file-browser.html">Dateibrowser</a>
+
+<a class="" href="snippets.html">Snippet-Manager</a>
+
+<a class="" href="jobscheduler.html">JobScheduler</a>
+
+<a class="" href="projects.html">Projekte (Arbeitsbereiche)</a>
+
+<a class="current" href="teamwork.html">Teamarbeit (gemeinsame Verbindungen)</a>
+
+<a class="" href="ai-assistant.html">KI-Assistent</a>
+
+<a class="" href="local-models.html">Lokale Modelle (llama.cpp und MLX)</a>
+
+<a class="" href="rag.html">RAG-Wissensspeicher</a>
+
+<a class="" href="ai-tools.html">Terminal-KI-Agent und -Tools</a>
+
+<a class="" href="ai-agent-designs.html">KI-Agent-Designs</a>
+
+<a class="" href="ai-swarm.html">KI-Schwarm</a>
+
+<a class="" href="ai-memory.html">KI-Memory</a>
+
+<a class="" href="security.html">Sicherheit – Anmeldeinformationen, Schlüssel und Verschlüsselung</a>
+
+<a class="" href="antivirus.html">Virenschutz</a>
+
+<a class="" href="session-isolation.html">Sitzungs-Isolation</a>
+
+<a class="" href="backup.html">Sichern und wiederherstellen</a>
+
+<a class="" href="recording.html">Terminalaufzeichnung</a>
+
+<a class="" href="session-journal.html">Sitzungsjournal</a>
+
+<a class="" href="ascii-art.html">ASCII-Art</a>
+
+<a class="" href="terminal-effect-plugins.html">Terminaleffekt-Plugins</a>
+
+<a class="" href="coding-agents.html">Coding-Agents</a>
+
+<a class="" href="i18n.html">Sprachen und dynamische Übersetzung</a>
+<h4>Über korTTY</h4>
+<a class="" href="../about/release-notes.html">Versionshinweise</a>
+
+<a class="" href="../about/feedback.html">Feedback und Support</a>
+
+<a class="" href="../about/anonymous-data.html">Anonyme Daten zur Applikationsoptimierung</a>
+
+</aside>
+<article><small>Funktionen</small>
+<h1 id="teamarbeit-gemeinsame-verbindungen">Teamarbeit (gemeinsame Verbindungen)<a class="headerlink" href="#teamarbeit-gemeinsame-verbindungen" title="Permanent link">&para;</a></h1>
+<p>Teilen Sie SSH-Verbindungen mit Ihrem Team, indem Sie sie aus einem Git-Repository oder einer gemeinsamen Datei synchronisieren. Teamwork-Quellen werden zusammen mit Ihren lokalen Verbindungen in den Connection-Manager geladen, automatisch synchron gehalten und sicher von Inline-Passwörtern bereinigt, sodass die Anmeldedaten ausschließlich aus Ihrem lokalen verschlüsselten Speicher stammen. Die Synchronisation erfolgt einseitig: korTTY liest von einer Quelle und schreibt niemals zurück.</p>
+<p><img alt="Teamwork sync" src="../assets/diagrams/teamwork-sync-flow.svg" /></p>
+<h2 id="ubersicht">Übersicht<a class="headerlink" href="#ubersicht" title="Permanent link">&para;</a></h2>
+<p>Teamwork ermöglicht es Teams, eine zentrale Bibliothek von Verbindungskonfigurationen zu verwalten:</p>
+<ul>
+<li><strong>Git-Repositorys</strong> – Klonen Sie ein Git-Repository, das eine <code>kortty-teamwork-connections.xml</code>-Datei (oder eine ältere Datei <code>connections.xml</code>) enthält, und bleiben Sie mit diesem synchron.</li>
+<li><strong>Gemeinsame Dateien</strong> — Verbindungen aus einem lokalen oder Netzwerkpfad laden. korTTY liest die Datei nur.</li>
+<li><strong>Automatischer Synchronisierung</strong> — Hintergrund-Synchronisierung in einem konfigurierbaren Intervall überprüft nach Aktualisierungen.</li>
+<li><strong>Sicherheit der Anmeldeinformationen</strong> — Gemeinsame Verbindungen enthalten keine Passwörter direkt; lediglich Anmeldeinformationen-IDs und SSH-Schlüssel-Referenzen.</li>
+<li><strong>Local-Überwachungen</strong> — Ihre lokalen Anmeldeinformationen und SSH-Schlüssel werden mit den gemeinsamen Verbindungsbestimmungen kombiniert.</li>
+<li><strong>Einweg-Synchronisation</strong> — korTTY pusht nie in ein Repository oder schreibt in eine gemeinsame Datei. Gemeinsame Verbindungen werden in der Quelle selbst geändert und kommen mit der nächsten Synchronisation.</li>
+</ul>
+<h2 id="einrichten-von-teamwork-quellen">Einrichten von Teamwork-Quellen<a class="headerlink" href="#einrichten-von-teamwork-quellen" title="Permanent link">&para;</a></h2>
+<p>Öffnen Sie <strong>Teamarbeit → Teamarbeit-Einstellungen…</strong> (oder <strong>Konfiguration → Globale Einstellungen… → Teamarbeit</strong>) zur Konfiguration der Quellen.</p>
+<h3 id="fugen-sie-eine-quelle-hinzu">Fügen Sie eine Quelle hinzu<a class="headerlink" href="#fugen-sie-eine-quelle-hinzu" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Klicken Sie auf <strong>Hinzufügen</strong>, um eine neue Quelle zu erstellen.</li>
+<li>Wählen Sie die Quelle <strong>Typ</strong>:</li>
+<li><strong>Git</strong> — Aus einem HTTPS-, SSH- oder git://-URL-Link klonen.</li>
+<li><strong>Gemeinsames Datei</strong> — Lesen aus einem lokalen oder Netzwerkpfad (z. B. <code>file:///mnt/share/connections.xml</code> oder <code>//host/share/connections.xml</code>).</li>
+<li>Geben Sie den <strong>Standort</strong> ein:</li>
+<li>Für Git: die Klon-URL.</li>
+<li>Für freigegebene Dateien: ein lokaler/Netzwerk-Dateipfad (kann ein file://-URI oder ein UNC-Pfad sein).</li>
+<li>Legen Sie das <strong>Prüfintervall</strong> fest (1–1440 Minuten; Standard: 15).</li>
+<li>Klicken Sie zum Speichern auf <strong>OK</strong>.</li>
+</ol>
+<h3 id="quellen-verwalten">Quellen verwalten<a class="headerlink" href="#quellen-verwalten" title="Permanent link">&para;</a></h3>
+<p>Im Dialogfeld „Teamwork-Einstellungen“ werden alle Quellen mit Typ, Standort und Synchronisierungsintervall aufgelistet:</p>
+<table>
+<thead>
+<tr>
+<th>Spalte</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geben Sie</td>
+<td>ein <strong>Git</strong> oder <strong>Shared File</strong></td>
+</tr>
+<tr>
+<td>Standort</td>
+<td>Repository-URL oder Dateipfad</td>
+</tr>
+<tr>
+<td>Intervall</td>
+<td>Minuten zwischen Synchronisierungsprüfungen</td>
+</tr>
+<tr>
+<td>Aktiviert</td>
+<td>Umschalten zum Aktivieren/Deaktivieren ohne Löschen</td>
+</tr>
+</tbody>
+</table>
+<p>Verwenden Sie die Schaltflächen, um:
+- <strong>Hinzufügen</strong> – Erstellen Sie eine neue Quelle.
+- <strong>Bearbeiten</strong> – Ändern Sie die ausgewählte Quelle.
+- <strong>Entfernen</strong> – Die ausgewählte Quelle löschen.
+- <strong>Aktivieren/Deaktivieren</strong> – Schaltet den aktivierten Status für die ausgewählten Quellen um.</p>
+<p>Legen Sie unten das <strong>Standardprüfintervall</strong> fest (gilt für neue Quellen, die keins angeben).</p>
+<h2 id="so-funktioniert-die-synchronisierung">So funktioniert die Synchronisierung<a class="headerlink" href="#so-funktioniert-die-synchronisierung" title="Permanent link">&para;</a></h2>
+<h3 id="hintergrundsynchronisierung">Hintergrundsynchronisierung<a class="headerlink" href="#hintergrundsynchronisierung" title="Permanent link">&para;</a></h3>
+<p>Sobald Sie die Teamwork-Einstellungen gespeichert haben:</p>
+<ol>
+<li>KorTTY startet einen Hintergrundsynchronisierungsthread.</li>
+<li>Alle N Minuten (basierend auf dem Mindestintervall zwischen aktivierten Quellen) geschieht Folgendes:</li>
+<li>Zieht/klont jede Quelle (Git) oder liest die Datei (Shared File).</li>
+<li>Lädt die XML-Verbindungen.</li>
+<li>Ersetzt die zwischengespeicherte Kopie jeder abgerufenen Quelle und aktualisiert den Connection-Manager.</li>
+<li>Wenn eine Quellaktualisierung fehlschlägt, wird die vorherige zwischengespeicherte Version beibehalten.</li>
+</ol>
+<p>Durch das Speichern der Teamwork-Einstellungen wird sofort einmal synchronisiert. Ein geändertes Prüfintervall gilt ab dem nächsten Start von korTTY.</p>
+<h3 id="manuelle-synchronisierung">Manuelle Synchronisierung<a class="headerlink" href="#manuelle-synchronisierung" title="Permanent link">&para;</a></h3>
+<p>Verwenden Sie <strong>Teamwork → Teamwork-Einstellungen…</strong> und klicken Sie auf <strong>OK</strong>, um sofort eine Synchronisierung auszulösen.</p>
+<h3 id="versionsverfolgung">Versionsverfolgung<a class="headerlink" href="#versionsverfolgung" title="Permanent link">&para;</a></h3>
+<p>Bei jeder Synchronisierung wird ein Versionstoken aufgezeichnet:
+- <strong>Git</strong> – Der aktuelle Commit-Hash.
+- <strong>Freigegebene Datei</strong> – Der zuletzt geänderte Zeitstempel der Datei.</p>
+<p>Wenn sich das Versions-Token einer gemeinsamen Verbindung zwischen Synchronisationen ändert, wurde eine neue Version abgerufen. Bei jeder erfolgreichen Synchronisation ersetzt korTTY seine zwischengespeicherte Kopie der Quelle durch die gerade abgerufene Version; es werden keine lokalen Änderungen zusammengeführt. Für eine Git-Quelle setzt korTTY sein eigenes Klon auf den Remote-Branch zurück, sodass alles, was innerhalb dieses Klons geändert wurde, verworfen wird. Lokale Überschreibungen betreffen ausschließlich Anmeldeinformationen und SSH-Schlüssel (siehe <a href="#lokale-uberschreibungen">Lokale Überschreibungen</a>).</p>
+<h2 id="gemeinsam-genutztes-verbindungsdateiformat">Gemeinsam genutztes Verbindungsdateiformat<a class="headerlink" href="#gemeinsam-genutztes-verbindungsdateiformat" title="Permanent link">&para;</a></h2>
+<p>Erstellen Sie eine <code>kortty-teamwork-connections.xml</code>-Datei (oder <code>connections.xml</code> für Abwärtskompatibilität) im Stammverzeichnis Ihres Git-Repositorys oder Ihrer freigegebenen Datei:</p>
+<div class="language-xml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nt">&lt;connections&gt;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">&lt;connection</span><span class="w"> </span><span class="na">id=</span><span class="s">"prod-web-1"</span><span class="nt">&gt;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="nt">&lt;name&gt;</span>Prod<span class="w"> </span>Web<span class="w"> </span>Server<span class="w"> </span>1<span class="nt">&lt;/name&gt;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="nt">&lt;host&gt;</span>web1.example.com<span class="nt">&lt;/host&gt;</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="nt">&lt;port&gt;</span>22<span class="nt">&lt;/port&gt;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="nt">&lt;username&gt;</span>deploy<span class="nt">&lt;/username&gt;</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="nt">&lt;group&gt;</span>Production/Web<span class="nt">&lt;/group&gt;</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="nt">&lt;authMethod&gt;</span>SSH_KEY<span class="nt">&lt;/authMethod&gt;</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="nt">&lt;sshKeyId&gt;</span>key-prod-deploy<span class="nt">&lt;/sshKeyId&gt;</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="nt">&lt;credentialId&gt;</span>cred-prod-user<span class="nt">&lt;/credentialId&gt;</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">  </span><span class="nt">&lt;/connection&gt;</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="nt">&lt;/connections&gt;</span>
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Inline-Geheimnisse nicht einbeziehen</p>
+<p>Teamwork-Verbindungen dürfen <strong>nicht</strong> <code>encryptedPassword</code>, <code>privateKeyPath</code> oder <code>privateKeyPassphrase</code> enthalten. Stattdessen:
+- Verwenden Sie <code>credentialId</code>, um auf gespeicherte Anmeldeinformationen in <strong>Sicherheit → Anmeldeinformationen…</strong> zu verweisen.
+- Verwenden Sie <code>sshKeyId</code>, um auf einen gespeicherten SSH-Schlüssel in <strong>Sicherheit → SSH-Schlüssel…</strong> zu verweisen.</p>
+</div>
+<p>Wenn in der freigegebenen Datei Inline-Geheimnisse gefunden werden, entfernt KorTTY diese automatisch (sie werden nicht geladen).</p>
+<h2 id="teamwork-verbindungen-nutzen">Teamwork-Verbindungen nutzen<a class="headerlink" href="#teamwork-verbindungen-nutzen" title="Permanent link">&para;</a></h2>
+<p>Sobald eine Quelle synchronisiert ist:</p>
+<ol>
+<li>Öffnen Sie <strong>Verbindungen verwalten…</strong> (oder drücken Sie <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-m">M</kbd></span>).</li>
+<li>Wählen Sie <strong>Teamwork-Verbindungen</strong> in der Bibliothek links aus.</li>
+<li>Doppelklicken Sie auf eine Teamwork-Verbindung, um sich zu verbinden.</li>
+<li><strong>Nur lesen</strong> — Teamwork-Verbindungen sind nur lesbar, und korTTY schreibt Änderungen niemals an eine Quelle zurück: <strong>Bearbeiten</strong> steht für sie nicht zur Verfügung, eine Verbindung kann nicht in einen anderen Ordner gezogen werden, und ein Rechtsklick auf einen Ordner oder eine leere Fläche öffnet kein Menü, sodass es keine Möglichkeit gibt, Ordner hinzuzufügen, umzubenennen oder zu löschen oder deren Host-Key-Verifizierung zu lockern. Um eine geteilte Verbindung zu ändern, bearbeiten Sie sie im Repository oder in der gemeinsamen Datei; die Änderung wird mit der nächsten Synchronisierung übernommen.</li>
+</ol>
+<p>Teamwork-Verbindungen erscheinen auch in den allgemeinen Listen des Connection-Manager (<strong>Alle Verbindungen</strong>, <strong>Favoriten</strong>, <strong>Zuletzt verwendet</strong>, <strong>Gerade offen</strong> und die Tags), mit einem kleinen Personensymbol markiert und ebenfalls nur lesbar; siehe <a href="connections.html#bibliothek">Bibliothek</a>.</p>
+<p>Die <a href="command-palette.html#verbinden">Befehlspalette</a> listet die Teamwork-Verbindungen ebenfalls auf, gekennzeichnet mit <strong>Geteilt (Teamwork)</strong>, sodass Sie sich auch verbinden können, indem Sie <code>@</code> und einen Teil eines Namens eingeben.</p>
+<p>Eine gemeinsame Verbindung kann auch die Terminaleinstellungen tragen, die die Datei ihr gibt, wie z. B. ihre <a href="connections.html#tab-farbe">Tabfarbe</a> und <a href="connections.html#einfugeschutz">Einfüge-Schutz</a>. Ihre eigene Sitzungsisolierung kann ihre Sitzungen nur strenger machen als Ihr Ordner oder die Einstellungen, wie unter <a href="session-isolation.html#eine-stufe-wahlen">Auswahl eines Levels</a> beschrieben.</p>
+<p>Das Löschen einer Teamarbeit-Verbindung blendet sie nur auf diesem Computer aus, auch in der Befehlspalette; die Quelle wird nicht verändert. In der Gruppe <strong>Teamarbeit</strong> in der Symbolleiste des Connection-Manager stellt <strong>Gelöschte wiederherstellen</strong> ausgeblendete Verbindungen wieder her und <strong>Aktualisieren</strong> lädt die Liste aus der letzten Synchronisierung neu, ohne die Quelle erneut abzurufen.</p>
+<h3 id="lokale-uberschreibungen">Lokale Überschreibungen<a class="headerlink" href="#lokale-uberschreibungen" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Die Referenzen für Anmeldeinformationen und SSH-Schlüssel (<code>credentialId</code>, <code>sshKeyId</code>) einer geteilten Verbindung werden aus Ihrem lokalen Speicher aufgelöst.</li>
+<li>Für geteilte Verbindungen, die keine der beiden angeben, wählen Sie <strong>Anmeldung für alle Teamwork-Verbindungen</strong> oberhalb der Liste, während in der Bibliothek <strong>Teamwork-Verbindungen</strong> ausgewählt ist: ein gespeichertes Anmeldezeichen, ein SSH-Schlüssel oder ein <strong>Temporärer SSH-Key</strong>. Ein gespeichertes Anmeldezeichen mit einem Benutzernamen verwendet diesen; bei einem SSH-Schlüssel oder einem temporären Schlüssel ersetzt ein optionaler <strong>Standard-Benutzername (SSH-Schlüssel)</strong> den Benutzernamen aus der Quelle.</li>
+<li>Wenn lokal keine Anmeldeinformationen oder Schlüssel gefunden werden, werden Sie beim Herstellen der Verbindung aufgefordert, diese anzugeben.</li>
+<li>Nur die Authentifizierung, einschließlich des Benutzernamens, kann lokal überschrieben werden. Host, Port, Gruppe und die übrigen Verbindungsparameter stammen immer aus der Quelle.</li>
+</ul>
+<h3 id="quellen-unterscheiden">Quellen unterscheiden<a class="headerlink" href="#quellen-unterscheiden" title="Permanent link">&para;</a></h3>
+<p>Verbindungen aus jeder aktivierten Quelle werden gemeinsam unter <strong>Teamwork-Verbindungen</strong> angezeigt, angeordnet nach den in den gemeinsamen Dateien definierten Gruppen. Die Liste zeigt nicht an, aus welcher Quelle eine Verbindung stammt – nur der Inspektor benennt sie für die ausgewählte Verbindung. Weisen Sie jeder Quelle eigene Gruppennamen zu, wenn Ihr Team sie voneinander unterscheiden muss.</p>
+<h2 id="git-repository-setup">Git-Repository-Setup<a class="headerlink" href="#git-repository-setup" title="Permanent link">&para;</a></h2>
+<p>So teilen Sie Verbindungen über Git:</p>
+<ol>
+<li>Erstellen Sie ein Repository (z. B. <code>ssh-connections</code>).</li>
+<li>Fügen Sie eine <code>kortty-teamwork-connections.xml</code>-Datei mit Ihren Verbindungsdefinitionen zum Stammverzeichnis hinzu.</li>
+<li>Commit und Push.</li>
+<li>Teilen Sie die Repository-URL (HTTPS oder SSH) mit den Teammitgliedern.</li>
+<li>Teammitglieder fügen die URL unter <strong>Teamwork → Teamwork-Einstellungen… → Hinzufügen</strong> hinzu.</li>
+</ol>
+<h3 id="ssh-im-vergleich-zu-https">SSH im Vergleich zu HTTPS<a class="headerlink" href="#ssh-im-vergleich-zu-https" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>HTTPS</strong> – Funktioniert ohne SSH-Schlüsseleinrichtung; Möglicherweise ist ein GitHub Personal Access Token oder ein Benutzername/Passwort erforderlich (bewahren Sie das Token sicher auf).</li>
+<li><strong>SSH</strong> – Erfordert <code>git</code> und einen lokalen SSH-Schlüssel in <code>~/.ssh/id_rsa</code> (oder konfiguriert in <code>ssh-add</code>).</li>
+</ul>
+<h3 id="beispiel-repository-layout">Beispiel-Repository-Layout<a class="headerlink" href="#beispiel-repository-layout" title="Permanent link">&para;</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>ssh-connections/
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>├── kortty-teamwork-connections.xml
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>├── .gitignore
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>└── README.md
+</span></code></pre></div>
+<h3 id="versionstoken">Versionstoken<a class="headerlink" href="#versionstoken" title="Permanent link">&para;</a></h3>
+<p>korTTY verwendet automatisch den Commit-Hash des überwachten Branches als Versionstoken. Um zu sehen, welche Version Ihr Team verwendet, führen Sie aus:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>git<span class="w"> </span>log<span class="w"> </span>-1<span class="w"> </span>--pretty<span class="o">=</span>%H
+</span></code></pre></div>
+<h2 id="einrichtung-einer-freigegebenen-datei">Einrichtung einer freigegebenen Datei<a class="headerlink" href="#einrichtung-einer-freigegebenen-datei" title="Permanent link">&para;</a></h2>
+<p>So teilen Sie Verbindungen über eine Datei:</p>
+<ol>
+<li>Exportieren Sie Ihre Verbindungen in eine Datei: <strong>Verbindungen → Exportieren… → Verbindungen auswählen → Speichern als <code>.xml</code></strong>.</li>
+<li>Platzieren Sie die Datei auf einem freigegebenen Netzwerkpfad (z. B. <code>//server/share/connections.xml</code>).</li>
+<li>Geben Sie Teammitgliedern Lesezugriff auf die Datei. korTTY liest sie nur, daher benötigt ausschließlich derjenige, der die Datei pflegt, Schreibzugriff.</li>
+<li>Teammitglieder fügen den Dateipfad unter <strong>Teamwork → Teamwork-Einstellungen… → Hinzufügen</strong> hinzu.</li>
+</ol>
+<h3 id="beispielpfade">Beispielpfade<a class="headerlink" href="#beispielpfade" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Plattform</th>
+<th>Pfadformat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows (Netzwerkfreigabe)</td>
+<td><code>//server/share/connections.xml</code> oder <code>file:////server/share/connections.xml</code></td>
+</tr>
+<tr>
+<td>Linux/macOS (NFS-Mount)</td>
+<td><code>/mnt/teamshare/connections.xml</code> oder <code>file:///mnt/teamshare/connections.xml</code></td>
+</tr>
+<tr>
+<td>SMB/CIFS (gemountet)</td>
+<td><code>/Volumes/teamshare/connections.xml</code> (macOS)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sicherheitsuberlegungen">Sicherheitsüberlegungen<a class="headerlink" href="#sicherheitsuberlegungen" title="Permanent link">&para;</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Anmeldeinformationen sind nur lokal</p>
+<p>Gemeinsame Verbindungen übertragen keine Passwörter oder Schlüsselpassphrasen. Ihr lokaler verschlüsselter Speicher (Master-Passwort geschützt) enthält die tatsächlichen Geheimnisse. Teammitglieder müssen ihre eigenen Anmeldeinformationen lokal eingerichtet haben.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Git-Repositorys sollten keine Geheimnisse speichern</p>
+<p>Übergeben Sie niemals Passwörter, SSH-Schlüsselinhalte oder API-Tokens an das Teamwork-Repository. Verwenden Sie nur Anmeldeinformations-IDs und Schlüsselreferenzen.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Dateiberechtigungen</p>
+<p>Für gemeinsam genutzte Dateien auf Netzwerkpfaden geben Sie nur Teammitgliedern Lesezugriff und nur demjenigen, der die Datei pflegt, Schreibzugriff. Stellen Sie sicher, dass der Pfad nicht für alle lesbar ist. Wer die Datei ändern oder in den überwachten Git-Branch pushen kann, entscheidet, welche Hosts, Sprungserver und Tunnel die geteilten Verbindungen auf jedem Computer des Teammitglieds verwenden.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Prüfpfad</p>
+<p>Für die Git-basierte Zusammenarbeit liefert der Commit-Verlauf eine Prüfliste. korTTY übernimmt, was immer sich im verfolgten Branch bei der nächsten Synchronisation befindet, sodass Sie Änderungen prüfen, bevor sie in diesen Branch gepusht werden.</p>
+</div>
+<h2 id="fehlerbehebung">Fehlerbehebung<a class="headerlink" href="#fehlerbehebung" title="Permanent link">&para;</a></h2>
+<h3 id="quelle-wird-nicht-synchronisiert">Quelle wird nicht synchronisiert<a class="headerlink" href="#quelle-wird-nicht-synchronisiert" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Öffnen Sie <strong>Teamwork → Teamwork-Einstellungen…</strong>.</li>
+<li>Stellen Sie sicher, dass die Quelle <strong>Aktiviert</strong> ist.</li>
+<li>Überprüfen Sie, ob der <strong>Standort</strong> korrekt und zugänglich ist:</li>
+<li><strong>Git</strong> – Führen Sie <code>git clone &lt;url&gt;</code> zum Testen manuell aus.</li>
+<li><strong>Freigegebene Datei</strong> – Stellen Sie sicher, dass die Datei vorhanden und auf Ihrem Computer lesbar ist.</li>
+<li>Klicken Sie auf <strong>OK</strong>, um eine manuelle Synchronisierung auszulösen.</li>
+<li>Überprüfen Sie das Anwendungsprotokoll (<code>~/.kortty/kortty.log</code>) auf Fehler.</li>
+</ol>
+<h3 id="verbindungen-werden-angezeigt-aber-anmeldeinformationen-fehlen">Verbindungen werden angezeigt, aber Anmeldeinformationen fehlen<a class="headerlink" href="#verbindungen-werden-angezeigt-aber-anmeldeinformationen-fehlen" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Öffnen Sie <strong>Sicherheit → Anmeldeinformationen…</strong> und <strong>Sicherheit → SSH-Schlüssel…</strong>.</li>
+<li>Stellen Sie sicher, dass die Anmeldeinformations-IDs oder SSH-Schlüssel-IDs in den gemeinsam genutzten Verbindungen lokal vorhanden sind.</li>
+<li>Wenn sie fehlen, fügen Sie sie manuell hinzu oder bitten Sie Ihren Teamadministrator, die IDs bereitzustellen.</li>
+</ol>
+<h3 id="dateipfad-wird-nicht-erkannt-windowsunc">Dateipfad wird nicht erkannt (Windows/UNC)<a class="headerlink" href="#dateipfad-wird-nicht-erkannt-windowsunc" title="Permanent link">&para;</a></h3>
+<p>Verwenden Sie Schrägstriche oder das URI-Format „file://“:</p>
+<ul>
+<li><code>//server/share/connections.xml</code> ✓</li>
+<li><code>\\server\share\connections.xml</code> ✗ (Backslashes werden möglicherweise nicht richtig analysiert)</li>
+<li><code>file:////server/share/connections.xml</code> ✓ (UNC-Notation)</li>
+</ul>
+<footer><a href="projects.html">← Projekte (Arbeitsbereiche)</a><a href="ai-assistant.html">KI-Assistent →</a></footer></article>
+<section class="toc"><h4>Auf dieser Seite</h4><a href="#ubersicht">Übersicht</a><a href="#einrichten-von-teamwork-quellen">Einrichten von Teamwork-Quellen</a><a href="#so-funktioniert-die-synchronisierung">So funktioniert die Synchronisierung</a><a href="#gemeinsam-genutztes-verbindungsdateiformat">Gemeinsam genutztes Verbindungsdateiformat</a><a href="#teamwork-verbindungen-nutzen">Teamwork-Verbindungen nutzen</a><a href="#git-repository-setup">Git-Repository-Setup</a><a href="#einrichtung-einer-freigegebenen-datei">Einrichtung einer freigegebenen Datei</a><a href="#sicherheitsuberlegungen">Sicherheitsüberlegungen</a><a href="#fehlerbehebung">Fehlerbehebung</a><button class="quick" data-search><i data-i="spark"></i>KI fragen</button></section>
+</main>
+</div>
+<dialog><form><i data-i="search"></i><input maxlength="1500" aria-label="Suchanfrage" placeholder="Was möchtest du wissen?" autocomplete="off"><button type="button" aria-label="Schließen" data-i="close"></button></form>
+<div class="options"><button id="askAI"><i data-i="spark"></i>KI fragen</button><span id="hint"></span></div><div id="results"></div></dialog>
+<dialog id="favorites" aria-labelledby="favTitle">
+<div class="favTop"><i data-i="star"></i><h2 id="favTitle">Favoriten</h2><button aria-label="Schließen" id="favClose" data-i="close"></button></div>
+<div id="favLibrary">
+<label class="favFilter"><i data-i="search"></i><input id="favQuery" type="search" placeholder="Namen, Notizen und Abschnitte suchen" aria-label="Favoriten durchsuchen" autocomplete="off"></label>
+<button id="favPage"></button>
+<button id="favUnlock" hidden>Tresor entsperren …</button>
+<button id="favSync" hidden title="Privaten Ordner zum Abgleich wählen. Auf beiden Geräten dasselbe persönliche Master-Passwort verwenden.">Sync einrichten …</button>
+<button id="favStop" hidden>Sync ausschalten</button>
+<div id="favAuto" hidden role="status"></div>
+<div id="favPrivacy">Nur in diesem Browser für diese Website gespeichert, unverschlüsselt. Beim Löschen der Websitedaten gehen Favoriten und Notizen verloren.</div>
+<div id="favList"></div>
+</div>
+<form id="favEditor" hidden>
+<div id="favSource"></div>
+<label>Name<input id="favName" required maxlength="160" autocomplete="off"></label>
+<label>Notiz <span>optional</span><textarea rows="5" id="favNote" maxlength="8000" placeholder="Was möchtest du dir merken?"></textarea></label>
+<div class="favActions"><button type="button" id="favDelete">Entfernen</button><button type="button" id="favCancel">Abbrechen</button><button type="submit" id="favSave">Speichern</button></div>
+</form>
+<p id="favStatus" role="status"></p>
+</dialog>
+<script src="../index-data.js" defer></script><script src="../app.js" defer></script>
+<script defer src="../favorites.js"></script>
+<script defer src="../assets/ui/flows.js"></script>
+
+<script src="../assets/ui/teamwork.js" defer></script>
+<script src="../walkthrough.js" defer></script><script src="../zoom.js" defer></script></body></html>
